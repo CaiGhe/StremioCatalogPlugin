@@ -127,24 +127,6 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt0118375",
-      "type": "series",
-      "name": "Ông Vua Đồi Gió",
-      "poster": "https://image.tmdb.org/t/p/w500/lvf0q6kX0NCjFp7VxEuC6ArBa42.jpg",
-      "description": "Lấy bối cảnh tại bang Texas, loạt phim hoạt hình này xoay quanh cuộc sống của Hank Hill — một nhân viên bán khí propane tận tâm. Anh sống cùng vợ Peggy tự tin thái quá (giáo viên thay thế dạy tiếng Tây Ban Nha), cậu con trai Bobby mơ làm danh hài, và cô cháu gái ngây thơ Luanne. Hank có quan điểm bảo thủ về Chúa, gia đình và đất nước, nhưng các giá trị đó thường xuyên bị thử thách bởi những tình huống oái oăm mà anh, gia đình và nhóm bạn nhậu hàng xóm gặp phải.",
-      "releaseInfo": "1997",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0101188",
-      "type": "series",
-      "name": "Rugrats",
-      "poster": "https://image.tmdb.org/t/p/w500/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
-      "description": "Focuses on a group of toddlers, most prominently Tommy, Chuckie, Phil, Lil, and Angelica, and their day-to-day lives, usually involving common life experiences that become adventures in the babies' imaginations. Adults in the series are almost always unaware of what the children are up to; however, this only provides more room for the babies to explore and discover their surroundings.",
-      "releaseInfo": "1991",
-      "imdbRating": "7.4"
-    },
-    {
       "id": "tt1710308",
       "type": "series",
       "name": "Chương Trình Thường Nhật",
@@ -154,6 +136,15 @@
       "imdbRating": "8.6"
     },
     {
+      "id": "tt0118375",
+      "type": "series",
+      "name": "Ông Vua Đồi Gió",
+      "poster": "https://image.tmdb.org/t/p/w500/lvf0q6kX0NCjFp7VxEuC6ArBa42.jpg",
+      "description": "Lấy bối cảnh tại bang Texas, loạt phim hoạt hình này xoay quanh cuộc sống của Hank Hill — một nhân viên bán khí propane tận tâm. Anh sống cùng vợ Peggy tự tin thái quá (giáo viên thay thế dạy tiếng Tây Ban Nha), cậu con trai Bobby mơ làm danh hài, và cô cháu gái ngây thơ Luanne. Hank có quan điểm bảo thủ về Chúa, gia đình và đất nước, nhưng các giá trị đó thường xuyên bị thử thách bởi những tình huống oái oăm mà anh, gia đình và nhóm bạn nhậu hàng xóm gặp phải.",
+      "releaseInfo": "1997",
+      "imdbRating": "7.6"
+    },
+    {
       "id": "tt1305826",
       "type": "series",
       "name": "Giờ Phiêu Lưu",
@@ -161,6 +152,15 @@
       "description": "Cậu bé Finn và anh bạn Jake, chú chó biết thay đổi hình dạng, có một loạt những cuộc phiêu lưu kì ảo khi chu du khắp Xứ Ooo hậu tận thế.",
       "releaseInfo": "2010",
       "imdbRating": "8.7"
+    },
+    {
+      "id": "tt0101188",
+      "type": "series",
+      "name": "Rugrats",
+      "poster": "https://image.tmdb.org/t/p/w500/wmsINbZuEBLNP2Z26Xffx5NHJpW.jpg",
+      "description": "Focuses on a group of toddlers, most prominently Tommy, Chuckie, Phil, Lil, and Angelica, and their day-to-day lives, usually involving common life experiences that become adventures in the babies' imaginations. Adults in the series are almost always unaware of what the children are up to; however, this only provides more room for the babies to explore and discover their surroundings.",
+      "releaseInfo": "1991",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt0235918",
@@ -199,15 +199,6 @@
       "imdbRating": "5.8"
     },
     {
-      "id": "tt6741278",
-      "type": "series",
-      "name": "BẤT KHẢ CHIẾN BẠI",
-      "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
-      "description": "Invincible là series hoạt hình siêu anh hùng dành cho người lớn được chuyển thể từ truyện tranh cùng tên của Skybound/Image Comic do Robert Kirkman sáng tác. Phim được lên kế hoạch kéo dài trong 3 mùa và sẽ phát sóng thông qua nền tảng Amazon Prime Video.\n\nInvincible là câu chuyện xoay quanh Mark Grayson, con trai của anh hùng mạnh nhất hành tinh - Omni-Man. Sau khi vừa tròn 17 tuổi, Mark bắt đầu thức tỉnh sức mạnh của riêng mình. Dưới sự giám hộ của Omni-Man, Mark dấn thân vào con đường trở thành siêu anh hùng và đối đầu với thử thách cam go.",
-      "releaseInfo": "2021",
-      "imdbRating": "8.7"
-    },
-    {
       "id": "tt0458290",
       "type": "series",
       "name": "Chiến Tranh Giữa Các Vì Sao: Cuộc Chiến Vô Tính",
@@ -215,6 +206,15 @@
       "description": "Nhà sản xuất điều hành George Lucas và Lucasfilm Animation giới thiệu loạt phim mang tính đột phá này lấy bối cảnh giữa Tập I và Ill của câu chuyện Chiến tranh giữa các vì sao. Các anh hùng Jedi Yoda, Anakin, Obi-Wan và người mới Ahsoka chiến đấu chống lại phe ly khai độc ác do Bá tước Dooku, sát thủ Asajj Ventress và tướng cơ khí Grievous lãnh đạo. Mỗi tập phim là một cuộc phiêu lưu đầy hành động giới thiệu các nhân vật mới và khám phá các hành tinh mới khi Jedi và những người lính nhân bản dũng cảm của họ bảo vệ thiên hà Star Wars.",
       "releaseInfo": "2008",
       "imdbRating": "8.5"
+    },
+    {
+      "id": "tt6741278",
+      "type": "series",
+      "name": "BẤT KHẢ CHIẾN BẠI",
+      "poster": "https://image.tmdb.org/t/p/w500/4tblBrslcKSifMVZ3TmtT2ukMor.jpg",
+      "description": "Invincible là series hoạt hình siêu anh hùng dành cho người lớn được chuyển thể từ truyện tranh cùng tên của Skybound/Image Comic do Robert Kirkman sáng tác. Phim được lên kế hoạch kéo dài trong 3 mùa và sẽ phát sóng thông qua nền tảng Amazon Prime Video.\n\nInvincible là câu chuyện xoay quanh Mark Grayson, con trai của anh hùng mạnh nhất hành tinh - Omni-Man. Sau khi vừa tròn 17 tuổi, Mark bắt đầu thức tỉnh sức mạnh của riêng mình. Dưới sự giám hộ của Omni-Man, Mark dấn thân vào con đường trở thành siêu anh hùng và đối đầu với thử thách cam go.",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7"
     },
     {
       "id": "tt0437745",
@@ -235,6 +235,15 @@
       "imdbRating": "6.9"
     },
     {
+      "id": "tt0086815",
+      "type": "series",
+      "name": "Thomas & Friends",
+      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
+      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience.",
+      "releaseInfo": "1984",
+      "imdbRating": "6.5"
+    },
+    {
       "id": "tt27502465",
       "type": "series",
       "name": "LEGO Ninjago: Những Con Rồng Trỗi Dậy",
@@ -242,6 +251,15 @@
       "description": "Hai thiếu niên đến từ hai thế giới khác nhau sử dụng sức mạnh Ninja mới được phát hiện để bảo vệ rồng khỏi những kẻ hung ác muốn sử dụng sinh khí cho mục đích xấu xa.",
       "releaseInfo": "2023",
       "imdbRating": "7.9"
+    },
+    {
+      "id": "tt1641384",
+      "type": "series",
+      "name": "Young Justice",
+      "poster": "https://image.tmdb.org/t/p/w500/fn2wMnrPWIjDMnxIf0H89ZtDehK.jpg",
+      "description": "Teenage superheroes strive to prove themselves as members of the Justice League.",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6"
     },
     {
       "id": "tt3559124",
@@ -253,13 +271,13 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt0086815",
+      "id": "tt1486217",
       "type": "series",
-      "name": "Thomas & Friends",
-      "poster": "https://image.tmdb.org/t/p/w500/wrFb5dE2yxUjz3a5V7PEXPPzsFU.jpg",
-      "description": "Thomas & Friends is a British children's television series, which had its first broadcast on the ITV network on 4 September 1984. It is based on The Railway Series of books by the Reverend Wilbert Awdry and his son, Christopher Awdry. These books deal with the adventures of a group of anthropomorphised locomotives and road vehicles who live on the fictional Island of Sodor. The books were based on stories Wilbert told to entertain his son, Christopher during his recovery from measles. From Series one to four, many of the stories are based on events from Awdry's personal experience.",
-      "releaseInfo": "1984",
-      "imdbRating": "6.5"
+      "name": "Archer",
+      "poster": "https://image.tmdb.org/t/p/w500/vhnrkTGYPqcB63ALcSJm0WoaKHT.jpg",
+      "description": "Smart-mouthed superspy Sterling Archer and his dysfunctional team of secret agents turn dangerous missions into messy misadventures around the globe.",
+      "releaseInfo": "2009",
+      "imdbRating": "8.6"
     },
     {
       "id": "tt0198254",
@@ -298,15 +316,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt1486217",
-      "type": "series",
-      "name": "Archer",
-      "poster": "https://image.tmdb.org/t/p/w500/vhnrkTGYPqcB63ALcSJm0WoaKHT.jpg",
-      "description": "Smart-mouthed superspy Sterling Archer and his dysfunctional team of secret agents turn dangerous missions into messy misadventures around the globe.",
-      "releaseInfo": "2009",
-      "imdbRating": "8.6"
-    },
-    {
       "id": "tt3398228",
       "type": "series",
       "name": "BoJack Horseman",
@@ -332,15 +341,6 @@
       "description": "The Plastic Man Comedy/Adventure Show is an animated television series produced by Ruby-Spears Productions from 1979 to 1981; it was shown right after Super Friends on the ABC Network. It featured various adventures of the DC Comics superhero Plastic Man. The show features many adventures in different segments: Plastic Man, Baby Plas, Plastic Family, Mighty Man and Yukk, Fangface and Fangpuss, and Rickety Rocket. The show was repackaged by Arlington Television into 130 half-hour episodes, and released into national, first-run-off-network daily syndication in 1984. The Plastic Man Comedy Show was produced and directed by Steve Whiting and featured a live-action \"Plastic Man\", played by Taylor Marks.",
       "releaseInfo": "1979",
       "imdbRating": "6.4"
-    },
-    {
-      "id": "tt1641384",
-      "type": "series",
-      "name": "Young Justice",
-      "poster": "https://image.tmdb.org/t/p/w500/fn2wMnrPWIjDMnxIf0H89ZtDehK.jpg",
-      "description": "Teenage superheroes strive to prove themselves as members of the Justice League.",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6"
     },
     {
       "id": "tt0105941",
@@ -424,6 +424,15 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Thị Trấn Bí Ẩn",
+      "poster": "https://image.tmdb.org/t/p/w500/jVYrMpiMi5Dqug5kXQeJr0X3GTW.jpg",
+      "description": "Bộ phim kể về những cuộc phiêu lưu của hai anh em sinh đôi Dipper và Mabel Pines (12 tuổi), khi mà bố mẹ cho họ đến chơi với chú Stan ở một thị trấn của Gravity Falls, Oregon. \"Grunkle\" Stan sống và làm việc tại Lều Bí Ẩn, một cái bẫy du lịch nơi thu phí chỉ cho một cái nhìn tại bảo tàng kỳ lạ nhất thế giới này; nhưng Dipper và Mabel biết thật sự là một thứ kì lạ gì đó đang xảy ra và họ phải dựa vào nhau để sống trong thị trấn không quen thuộc ấy.",
+      "releaseInfo": "2012",
+      "imdbRating": "8.9"
+    },
+    {
       "id": "tt11126994",
       "type": "series",
       "name": "Arcane",
@@ -496,15 +505,6 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt1865718",
-      "type": "series",
-      "name": "Thị Trấn Bí Ẩn",
-      "poster": "https://image.tmdb.org/t/p/w500/jVYrMpiMi5Dqug5kXQeJr0X3GTW.jpg",
-      "description": "Bộ phim kể về những cuộc phiêu lưu của hai anh em sinh đôi Dipper và Mabel Pines (12 tuổi), khi mà bố mẹ cho họ đến chơi với chú Stan ở một thị trấn của Gravity Falls, Oregon. \"Grunkle\" Stan sống và làm việc tại Lều Bí Ẩn, một cái bẫy du lịch nơi thu phí chỉ cho một cái nhìn tại bảo tàng kỳ lạ nhất thế giới này; nhưng Dipper và Mabel biết thật sự là một thứ kì lạ gì đó đang xảy ra và họ phải dựa vào nhau để sống trong thị trấn không quen thuộc ấy.",
-      "releaseInfo": "2012",
-      "imdbRating": "8.9"
-    },
-    {
       "id": "tt0259141",
       "type": "series",
       "name": "Jackie Chan Adventures",
@@ -521,6 +521,15 @@
       "description": "A young boy takes his mother's place in a group of gemstone-based beings, and must learn to control his powers.",
       "releaseInfo": "2013",
       "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0401747",
+      "type": "series",
+      "name": "Red vs. Blue",
+      "poster": "https://image.tmdb.org/t/p/w500/ieGCVoyOkOo6jNPM9v1L6jGiM0N.jpg",
+      "description": "In the distant future, two groups of soldiers battle for control of the least desirable piece of real estate in the known universe: a box canyon in the middle of nowhere.",
+      "releaseInfo": "2003",
+      "imdbRating": "8.4"
     },
     {
       "id": "tt2758770",
@@ -566,15 +575,6 @@
       "description": "Four turtles fall into the sewers and are befriended by Hamato Yoshi a Japanese man sent to New York who was forced to live in the sewers. One day he sees a strange green glow which transforms the four turtles into human-like creatures. Hamato (now Master Splinter) changes into a giant rat from the green glow and teaches the turtles the skills of the ninja as they team up with news reporter April O'Neil to battle against Yoshi's arch enemy Shredder and Krang, an alien warlord from Dimension X.",
       "releaseInfo": "1987",
       "imdbRating": "7.9"
-    },
-    {
-      "id": "tt0401747",
-      "type": "series",
-      "name": "Red vs. Blue",
-      "poster": "https://image.tmdb.org/t/p/w500/ieGCVoyOkOo6jNPM9v1L6jGiM0N.jpg",
-      "description": "In the distant future, two groups of soldiers battle for control of the least desirable piece of real estate in the known universe: a box canyon in the middle of nowhere.",
-      "releaseInfo": "2003",
-      "imdbRating": "8.4"
     },
     {
       "id": "tt0292800",
@@ -667,15 +667,6 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0118360",
-      "type": "series",
-      "name": "Johnny Bravo",
-      "poster": "https://image.tmdb.org/t/p/w500/obbdeoOk8XSXzJrWGiBbaeMMSMl.jpg",
-      "description": "Johnny Bravo tells the story of a biceps-bulging, karate-chopping free spirit who believes he is a gift from God to the women of the earth. Unfortunately for Johnny, everyone else sees him as a narcissistic Mama's boy with big muscles and even bigger hair. In short, he is the quintessential guy who 'just doesn't get it.' No matter what he does, or where he finds himself, he always winds up being his own worst enemy.",
-      "releaseInfo": "1997",
-      "imdbRating": "7.2"
-    },
-    {
       "id": "tt2930604",
       "type": "series",
       "name": "Star Wars Rebels",
@@ -683,6 +674,15 @@
       "description": "Set between the events of Star Wars: Episodes III and IV, the story unfolds during a dark time when the evil Galactic Empire is tightening its grip of power on the galaxy. Imperial forces have occupied a remote planet and are ruining the lives of its people. The motley but clever crew of the starship Ghost — cowboy Jedi Kanan, ace pilot Hera, street-smart teenager Ezra, the “muscle” Zeb, warrior firebrand Sabine, and cantankerous old astromech droid Chopper — is among a select few who are brave enough to stand against the Empire. Together, they will face threatening new villains, encounter colorful adversaries, embark on thrilling adventures, and become heroes with the power to ignite a rebellion.",
       "releaseInfo": "2014",
       "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0118360",
+      "type": "series",
+      "name": "Johnny Bravo",
+      "poster": "https://image.tmdb.org/t/p/w500/obbdeoOk8XSXzJrWGiBbaeMMSMl.jpg",
+      "description": "Johnny Bravo tells the story of a biceps-bulging, karate-chopping free spirit who believes he is a gift from God to the women of the earth. Unfortunately for Johnny, everyone else sees him as a narcissistic Mama's boy with big muscles and even bigger hair. In short, he is the quintessential guy who 'just doesn't get it.' No matter what he does, or where he finds himself, he always winds up being his own worst enemy.",
+      "releaseInfo": "1997",
+      "imdbRating": "7.2"
     },
     {
       "id": "tt5531466",
