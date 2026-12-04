@@ -1,6 +1,258 @@
 {
   "metas": [
     {
+      "id": "tt0085809",
+      "type": "movie",
+      "name": "Koyaanisqatsi",
+      "poster": "https://image.tmdb.org/t/p/w500/6zCNciRcob8lwuydVXgq0esla8L.jpg",
+      "description": "Takes us to locations all around the US and shows us the heavy toll that modern technology is having on humans and the earth. The visual tone poem contains neither dialogue nor a vocalized narration: its tone is set by the juxtaposition of images and the exceptional music by Philip Glass.",
+      "releaseInfo": "1983",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt14539726",
+      "type": "movie",
+      "name": "Phá vỡ ranh giới: Cứu lấy hành tinh của chúng ta",
+      "poster": "https://image.tmdb.org/t/p/w500/kRs7kdlw06DVkxOVidWloqZ3HCw.jpg",
+      "description": "David Attenborough và nhà khoa học Johan Rockström phân tích sự sụp đổ của đa dạng sinh học trên Trái Đất và cuộc khủng hoảng này vẫn có thể được ngăn chặn như thế nào.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt1009432",
+      "type": "movie",
+      "name": "The Dark Side of Porn: The Real Animal Farm",
+      "poster": "https://image.tmdb.org/t/p/w500/gwQwfHmUm170V14LpLg3f6GN6N9.jpg",
+      "description": "A look at the story behind the bestiality tape ANIMAL FARM. From its production in early 70's Denmark, to when it was smuggled to the UK and distributed in 1981.",
+      "releaseInfo": "2006",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt1016268",
+      "type": "movie",
+      "name": "Enron: The Smartest Guys in the Room",
+      "poster": "https://image.tmdb.org/t/p/w500/zezeOElCxlPui9SFGj5ToZ4W1Nh.jpg",
+      "description": "A documentary about the Enron corporation, its faulty and corrupt business practices, and how they led to its fall.",
+      "releaseInfo": "2005",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt14992922",
+      "type": "movie",
+      "name": "Kẻ Lừa Đảo Trên Tinder",
+      "poster": "https://image.tmdb.org/t/p/w500/iLUSFjdavIf0SrP7ldoQ1xomQVC.jpg",
+      "description": "Giả làm trùm kim cương giàu có và sang chảnh, gã dụ dỗ phụ nữ trên mạng sau đó lừa họ hàng triệu đô la. Giờ thì một số nạn nhân đang lên kế hoạch trả đũa.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0103767",
+      "type": "movie",
+      "name": "Vô Ngã",
+      "poster": "https://image.tmdb.org/t/p/w500/ldEuJQ4z7zEvL7iXraESWBUfQcz.jpg",
+      "description": "Không có câu chuyện thông thường, bộ phim này trình bày những thước phim về con người, địa điểm và mọi thứ từ khắp nơi trên thế giới. Từ những thành phố hỗn loạn đến những vùng đất hoang vu cằn cỗi, bộ phim đưa người xem trên toàn cầu chứng kiến nhiều cảnh tượng khác nhau trong cả lĩnh vực tự nhiên và công nghệ. Đi sâu vào các trại tập trung trước đây, tác phẩm không né tránh mặt tối của nhân loại, và cuối cùng cho thấy phần nào thế giới được kết nối với nhau bởi cả bi kịch và sự sống động của cuộc sống.",
+      "releaseInfo": "1992",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt2215719",
+      "type": "movie",
+      "name": "Katy Perry: Part of Me",
+      "poster": "https://image.tmdb.org/t/p/w500/yPW5Lmptt7z8rCYtVYjkpyjI3SY.jpg",
+      "description": "Giving fans unprecedented access to the real life of the music sensation, Katy Perry: Part of Me exposes the hard work, dedication and phenomenal talent of a girl who remained true to herself and her vision in order to achieve her dreams. Featuring rare behind-the-scenes interviews, personal moments between Katy and her friends, and all-access footage of rehearsals, choreography, Katy’s signature style and more, Katy Perry: Part of Me reveals the singer’s unwavering belief that if you can be yourself, then you can be anything.",
+      "releaseInfo": "2012",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt7905466",
+      "type": "movie",
+      "name": "They Shall Not Grow Old",
+      "poster": "https://image.tmdb.org/t/p/w500/yMGfJeTXUdIjOqjS0jJfjgYEuYC.jpg",
+      "description": "A documentary about World War I with never-before-seen footage to commemorate the centennial of Armistice Day, and the end of the war.",
+      "releaseInfo": "2018",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt31064841",
+      "type": "movie",
+      "name": "Piece by Piece",
+      "poster": "https://image.tmdb.org/t/p/w500/fmOPcP8WRvm8cok4Hz3REwD7rlJ.jpg",
+      "description": "A unique cinematic experience that invites audiences on a vibrant journey through the life of cultural icon Pharrell Williams. Told through the lens of LEGO® animation, turn up the volume on your imagination and witness the evolution of one of music's most innovative minds.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt28756876",
+      "type": "movie",
+      "name": "Einstein và trái bom",
+      "poster": "https://image.tmdb.org/t/p/w500/hWRKHXKfu2WJGICdVpKZ0jEKsbp.jpg",
+      "description": "Chuyện gì xảy ra sau khi Einstein trốn khỏi Đức Quốc xã? Qua phim tư liệu và lời chia sẻ của chính ông, bộ phim tài liệu chính kịch này đào sâu tâm trí của thiên tài bị dằn vặt.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt16026684",
+      "type": "movie",
+      "name": "Beyond Infinity: Buzz and the Journey to Lightyear",
+      "poster": "https://image.tmdb.org/t/p/w500/mnp0INIjyWt4AziWmTHgPk9IFoE.jpg",
+      "description": "Explore the evolution of Buzz Lightyear from toy to human in the making of Pixar’s Lightyear. Dive into the origin and cultural impact of everyone’s favorite Space Ranger, the art of designing a new “human Buzz,” and the challenges faced by the Lightyear crew along the way.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt21374850",
+      "type": "movie",
+      "name": "All the Beauty and the Bloodshed",
+      "poster": "https://image.tmdb.org/t/p/w500/cvO51xxtIUHc5w5ZgFsigiFaUaO.jpg",
+      "description": "The life of internationally renowned artist and activist Nan Goldin is told through her slideshows, intimate interviews, ground-breaking photography, and rare footage of her personal fight to hold the Sackler family accountable for the overdose crisis.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt1116184",
+      "type": "movie",
+      "name": "Jackass 3D",
+      "poster": "https://image.tmdb.org/t/p/w500/uPirN07su7LFixyZyLrNMMQ9u1E.jpg",
+      "description": "Johnny Knoxville, Bam Margera, Steve-O, Wee Man and the rest of their fearless and foolhardy friends take part in another round of outrageous pranks and stunts. In addition to standing in the path of a charging bull, launching themselves into the air and crashing through various objects, the guys perform in segments such as \"Sweatsuit Cocktail,\" \"Beehive Tetherball\" and \"Lamborghini Tooth Pull.\"",
+      "releaseInfo": "2010",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0361596",
+      "type": "movie",
+      "name": "Fahrenheit 9/11",
+      "poster": "https://image.tmdb.org/t/p/w500/9Fha6OFqFBL9bPRLJPhJFmAwib6.jpg",
+      "description": "Michael Moore's view on how the Bush administration allegedly used the tragic events on 9/11 to push forward its agenda for unjust wars in Afghanistan and Iraq.",
+      "releaseInfo": "2004",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt11245776",
+      "type": "movie",
+      "name": "Skin: A History of Nudity in the Movies",
+      "poster": "https://image.tmdb.org/t/p/w500/zjQNcvUianPh2qx98hYttIVaeYa.jpg",
+      "description": "The definitive documentary on the history of nudity in feature films from the early silent days to the present, studying the changes in morality that led to the use of nudity in films while emphasizing the political, sociological and artistic changes that shaped that history. Skin will also study the gender inequality in presenting nude images in motion pictures and will follow the revolution that has created nude gender equality in feature films today.",
+      "releaseInfo": "2020",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt43677301",
+      "type": "movie",
+      "name": "The Odyssey: The Making of an Epic",
+      "poster": "https://image.tmdb.org/t/p/w500/nEWsCyE488tG85P8Cg3HbVbMvqQ.jpg",
+      "description": "Go behind the scenes of Christopher Nolan's mythic action epic, The Odyssey. This special documentary explores the monumental undertaking of adapting Homer’s foundational saga for the big screen, charting a grueling 91-day principal photography schedule across six countries. From the revolutionary use of brand-new IMAX film technology to the massive coordination of over 5,300 custom-designed costumes, discover how a star-studded cast led by Matt Damon, Tom Holland, and Anne Hathaway brought the dangerous, timeless world of ancient Greek gods and monsters to life.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt2545118",
+      "type": "movie",
+      "name": "Cá đen",
+      "poster": "https://image.tmdb.org/t/p/w500/kCk4mDFE96Mn1AYfEcbxkIiw7ND.jpg",
+      "description": "Bộ phim tài liệu hấp dẫn này kể về cuộc đời của Tilikum, chú cá voi sát thủ trình diễn đã gây ra cái chết của vài người trong thời gian bị nuôi nhốt.",
+      "releaseInfo": "2013",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt4329810",
+      "type": "movie",
+      "name": "QT8: The First Eight",
+      "poster": "https://image.tmdb.org/t/p/w500/rGPwMYUeygsUAmo0NS8IPlhQEfH.jpg",
+      "description": "A detailed account of the life and artistic career of legendary filmmaker Quentin Tarantino, from his early days as a video club manager to the scandalous fall in disgrace of producer Harvey Weinstein. A story about how to shoot eight great movies and become an icon of modern pop culture.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt39150288",
+      "type": "movie",
+      "name": "Chinh Phục Cột Mốc Cuối Cùng: K2 Giữa Mùa Đông - The Last First: Winter K2",
+      "poster": "https://image.tmdb.org/t/p/w500/3tVlpbM5fBdH2NKwJmb04JMcwM9.jpg",
+      "description": "Cuộc đua lịch sử để tiên phong lên đỉnh K2 vào mùa đông đã biến thành thảm kịch, phơi bày tham vọng, cái tôi và khát vọng vinh quang cũng có thể chết chóc như chính ngọn núi ấy.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt8637504",
+      "type": "movie",
+      "name": "Disclosure",
+      "poster": "https://image.tmdb.org/t/p/w500/2MB2FPNxdSlykbH7ghBltoBYnTH.jpg",
+      "description": "An investigation of how Hollywood's fabled stories have deeply influenced how Americans feel about transgender people, and how transgender people have been taught to feel about themselves.",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt2515086",
+      "type": "movie",
+      "name": "One Direction: This Is Us",
+      "poster": "https://image.tmdb.org/t/p/w500/b720e7DW3nqRJaUH9xpTtvYhnUj.jpg",
+      "description": "\"One Direction: This Is Us\" is a captivating and intimate all-access look at life on the road for the global music phenomenon. Weaved with stunning live concert footage, this inspiring feature film tells the remarkable story of Niall, Zayn, Liam, Harry and Louis' meteoric rise to fame, from their humble hometown beginnings and competing on the X-Factor, to conquering the world and performing at London’s famed O2 Arena. Hear it from the boys themselves and see through their own eyes what it's really like to be One Direction.",
+      "releaseInfo": "2013",
+      "imdbRating": "4.5"
+    },
+    {
+      "id": "tt26420234",
+      "type": "movie",
+      "name": "Music by John Williams",
+      "poster": "https://image.tmdb.org/t/p/w500/dIZ3SzuT3YuAWX1fjdxDevbwQBX.jpg",
+      "description": "His unforgettable scores are an essential part of some of the most beloved movies of our time, over a career that spans decades. See and hear maestro John Williams' own story, with insights from filmmakers, musicians, and others he has inspired, complete with rare behind-the-scenes looks at the making of movie history.",
+      "releaseInfo": "2024",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt39847629",
+      "type": "movie",
+      "name": "Lorne",
+      "poster": "https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
+      "description": "An unprecedented, behind-the-scenes glimpse at the man who built the inimitable empire of comedy, shaping television and culture for generations. The documentary features exclusive footage, archival treasures, and candid interviews with the show’s most iconic cast members and writers including Tina Fey, Maya Rudolph, John Mulaney, Andy Samberg, Conan O’Brien, Chris Rock and many more.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt9850386",
+      "type": "movie",
+      "name": "The Bee Gees: How Can You Mend a Broken Heart",
+      "poster": "https://image.tmdb.org/t/p/w500/yyodIRVfyXXC9Z4Lq3b1u9ZqL4E.jpg",
+      "description": "The story of the triumphs and hurdles of brothers Barry, Maurice, and Robin Gibb, otherwise known as the Bee Gees. The iconic trio, who found early fame in the 1960s, went on to write over 1,000 songs and have 20 No. 1 hits throughout their career, transcending more than five decades of changing tastes and styles.",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt36548443",
+      "type": "movie",
+      "name": "Phía sau bức màn: Cậu bé mất tích – Bóng tối đầu tiên",
+      "poster": "https://image.tmdb.org/t/p/w500/7jQIbTMx2BlZrYGyOS94YUNcGjV.jpg",
+      "description": "Hãy khám phá hậu trường cùng dàn diễn viên và đoàn làm phim của \"Stranger Things: The First Shadow\" – vở kịch sân khấu trực tiếp đoạt giải thưởng, góp phần mở rộng vũ trụ Hawkins.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt1278293",
+      "type": "movie",
+      "name": "9to5: Days in Porn",
+      "poster": "https://image.tmdb.org/t/p/w500/vCcXRri6Rrb2nZ0eDXPU3JKrpaS.jpg",
+      "description": "9to5 - Days in Porn focuses on the people behind a controversial and multi-billion dollar industry \"The Adult Entertainment industry\". It depicts their stories, each one different, unadorned and authentic, without glorification or prejudice. It delivers deep insight into their personal lives - from glamorous to grotesque - strange, fascinating, offensive, absurd and sometimes funny moments all at once.",
+      "releaseInfo": "2008",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt39150120",
+      "type": "movie",
+      "name": "The AI Doc: Or How I Became an Apocaloptimist",
+      "poster": "https://image.tmdb.org/t/p/w500/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
+      "description": "A father-to-be tries to figure out what is happening with all this AI insanity, and explores the most powerful technology humanity has ever created... and what's at stake if we get it wrong.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt5895028",
+      "type": "movie",
+      "name": "Lần sửa đổi thứ 13",
+      "poster": "https://image.tmdb.org/t/p/w500/tcKNWD6IFPPsvkpvyZ548naz0is.jpg",
+      "description": "Các học giả, nhà hoạt động và chính trị gia phân tích tình trạng gia tăng tội phạm người Mỹ gốc Phi và bùng nổ nhà tù ở Mỹ trong một bộ phim tài liệu đáng suy ngẫm.",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2"
+    },
+    {
       "id": "tt7214762",
       "type": "movie",
       "name": "Jim & Andy: The Great Beyond - Featuring a Very Special, Contractually Obligated Mention of Tony Clifton",
@@ -10,30 +262,83 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt24529122",
+      "id": "tt37674426",
       "type": "movie",
-      "name": "Avatar: The Deep Dive - A Special Edition of 20/20",
-      "poster": "https://image.tmdb.org/t/p/w500/pzZGqIyrrSqIfrkPLJnN1tvCGnV.jpg",
-      "description": "An inside look at one of the most anticipated movie sequels ever with James Cameron and cast.",
-      "releaseInfo": "2022",
+      "name": "Số điện thoại lạ: Bê bối tin nhắn trung học",
+      "poster": "https://image.tmdb.org/t/p/w500/nu3LtgefE2lsgYw1hxHZFoBXk9U.jpg",
+      "description": "Những tin nhắn thô tục và khiêu khích đổ dồn vào điện thoại của một thiếu nữ và bạn trai. Là ai gửi chúng và tại sao? Bộ phim tài liệu bất ngờ này sẽ hé lộ câu trả lời gây sốc.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt12987894",
+      "type": "movie",
+      "name": "Án Mạng Nước Mỹ: Gia Đình Hàng Xóm",
+      "poster": "https://image.tmdb.org/t/p/w500/jjs3hE3mQlVGTX3u5ZH2EJBJpf3.jpg",
+      "description": "Bằng những cảnh quay trực tiếp chưa chỉnh sửa, phim tài liệu này điều tra sự biến mất của Shanann Watts và các con của cô, cùng những sự kiện khủng khiếp xảy ra sau đó.",
+      "releaseInfo": "2020",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt44322266",
+      "type": "movie",
+      "name": "Bước Ngoặt: Thế Hệ 11 Tháng 9",
+      "poster": "https://image.tmdb.org/t/p/w500/fSPbxVI1q5sCS4fegzoFByzE749.jpg",
+      "description": "Qua những cuộc phỏng vấn gần gũi, các bản ghi âm cá nhân và thước phim đã được giải mật, bộ phim tài liệu này hé lộ những dư âm mà vụ 11/9 vẫn để lại sau 25 năm.",
+      "releaseInfo": "2026",
       "imdbRating": "6.3"
     },
     {
-      "id": "tt11893274",
+      "id": "tt39792948",
       "type": "movie",
-      "name": "Downfall: The Case Against Boeing",
-      "poster": "https://image.tmdb.org/t/p/w500/LRPi6b6gpDyKuveut38S8R38NI.jpg",
-      "description": "Investigators reveal how Boeing’s alleged priority of profit over safety could have contributed to two catastrophic crashes within months of each other.",
-      "releaseInfo": "2022",
+      "name": "Louis Theroux: Bên trong cộng đồng nam giới",
+      "poster": "https://image.tmdb.org/t/p/w500/ouOvRvsgF37yEx3D6ZLWyuxZFjE.jpg",
+      "description": "Với khả năng tiếp cận hiếm có và góc nhìn không né tránh, nhà làm phim tài liệu danh tiếng điều tra một mạng lưới đề cao nam tính cực đoan và những người ảnh hưởng gây tranh cãi.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt6752848",
+      "type": "movie",
+      "name": "Bombshell: The Hedy Lamarr Story",
+      "poster": "https://image.tmdb.org/t/p/w500/7kZonXfPuXZzwZIu9f7YPQmFXWQ.jpg",
+      "description": "The life and career of the hailed Hollywood movie star and underappreciated genius inventor, Hedy Lamarr.",
+      "releaseInfo": "2018",
       "imdbRating": "7.4"
     },
     {
-      "id": "tt0497116",
+      "id": "tt5804038",
       "type": "movie",
-      "name": "An Inconvenient Truth",
-      "poster": "https://image.tmdb.org/t/p/w500/zrYT5UHE2UIsofwkv6KK2Tsu5a.jpg",
-      "description": "A documentary on Al Gore's campaign to make the issue of global warming a recognized problem worldwide.",
-      "releaseInfo": "2006",
+      "name": "I Am Not Your Negro",
+      "poster": "https://image.tmdb.org/t/p/w500/zwd0Zti7BvY1mO0mTPzM0fRrtc6.jpg",
+      "description": "Working from the text of James Baldwin’s unfinished final novel, director Raoul Peck creates a meditation on what it means to be Black in the United States.",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt0100332",
+      "type": "movie",
+      "name": "Paris Is Burning",
+      "poster": "https://image.tmdb.org/t/p/w500/90rCWH41mj9hjHUEy2SOHfuAOl3.jpg",
+      "description": "Where does voguing come from, and what, exactly, is throwing shade? This landmark documentary provides a vibrant snapshot of the 1980s through the eyes of New York City's African American and Latinx Harlem drag-ball scene. Made over seven years, PARIS IS BURNING offers an intimate portrait of rival fashion \"houses,\" from fierce contests for trophies to house mothers offering sustenance in a world rampant with homophobia, transphobia, racism, AIDS, and poverty. Featuring legendary voguers, drag queens, and trans women — including Willi Ninja, Pepper LaBeija, Dorian Corey, and Venus Xtravaganza.",
+      "releaseInfo": "1991",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt9203832",
+      "type": "movie",
+      "name": "Quả Cầu Lửa: Những Vị Khách Từ Vũ Trụ - Fireball: Visitors from Darker Worlds",
+      "poster": "https://image.tmdb.org/t/p/w500/7oW0EgMvEiQSndQi9WnW4XmcW5k.jpg",
+      "description": "Werner Herzog và Clive Oppenheimer mang đến một hành trình xuyên Trái Đất và vũ trụ để khám phá cách các thiên thạch, sao băng hay những vụ va chạm lớn đánh thức trí tò mò của chúng ta về các thế giới khác và nhìn nhận lại vận mệnh của mình.",
+      "releaseInfo": "2020",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt14447458",
+      "type": "movie",
+      "name": "Jazz Và Cuộc Đời Của Louis Armstrong - Louis Armstrong's Black & Blues",
+      "poster": "https://image.tmdb.org/t/p/w500/oPklB4Ba2wJu2x1dn1chWl3J5uA.jpg",
+      "description": "Những bản ghi âm và tư liệu chưa từng được tiết lộ kể về cuộc đời của Louis Armstrong theo quan điểm của ông. Từ một hiện hượng âm nhạc, đến nhà hoạt động nhân quyền, đến nghệ sĩ nổi tiếng thế giới, bộ phim này cho ta thấy rõ những khía cạnh của Armstrong mà ít ai biết được.",
+      "releaseInfo": "2022",
       "imdbRating": "7.4"
     },
     {
@@ -46,418 +351,6 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt21098288",
-      "type": "movie",
-      "name": "Marvel Studios Assembled: The Making of Doctor Strange in the Multiverse of Madness",
-      "poster": "https://image.tmdb.org/t/p/w500/eIzPe62s12uHsIPhGWY1yp68DY9.jpg",
-      "description": "Join visionary director Sam Raimi and the cast of the film as they recount their experiences bringing Marvel’s darkest story to life.  From world-building to universe-building, hear first hand accounts from the cast and crew on what it took to design, create and make each universe unique and believable.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt33510831",
-      "type": "movie",
-      "name": "Band of Brothers: Legacy",
-      "poster": "https://image.tmdb.org/t/p/w500/n29MsV1m2OCbDp6PLeHxziOVOLG.jpg",
-      "description": "This tribute to the groundbreaking series that helped preserve the story of Easy Company and deepened public appreciation for the sacrifices of the Greatest Generation features new interviews with cast members Damian Lewis, Ron Livingston, Michael Cudlitz, Capt. Dale Dye, USMC (Ret.), David Schwimmer, and more. Through personal reflections and behind-the-scenes stories, participants revisit the experience of making the series and explore its lasting cultural resonance, and also includes never-before-seen archival footage and photographs of Easy Company and World War II.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt7905466",
-      "type": "movie",
-      "name": "They Shall Not Grow Old",
-      "poster": "https://image.tmdb.org/t/p/w500/yMGfJeTXUdIjOqjS0jJfjgYEuYC.jpg",
-      "description": "A documentary about World War I with never-before-seen footage to commemorate the centennial of Armistice Day, and the end of the war.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt7133092",
-      "type": "movie",
-      "name": "Spielberg",
-      "poster": "https://image.tmdb.org/t/p/w500/2AAvIR2PHoxNITgLDOkXXlWLlua.jpg",
-      "description": "A documentary on the life and career of one of the most influential film directors of all time, Steven Spielberg.",
-      "releaseInfo": "2017",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt39150120",
-      "type": "movie",
-      "name": "The AI Doc: Or How I Became an Apocaloptimist",
-      "poster": "https://image.tmdb.org/t/p/w500/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
-      "description": "A father-to-be tries to figure out what is happening with all this AI insanity, and explores the most powerful technology humanity has ever created... and what's at stake if we get it wrong.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt0317910",
-      "type": "movie",
-      "name": "The Fog of War",
-      "poster": "https://image.tmdb.org/t/p/w500/m1dEnkrdJGBSLeAyJepuGrU9sNI.jpg",
-      "description": "Former corporate whiz kid Robert McNamara was the controversial Secretary of Defense in the Kennedy and Johnson administrations, during the height of the Vietnam War. Augmented by archival footage and cabinet conversation recordings, Errol Morris gives the conflicted McNamara a platform on which he attempts to confront his and the U.S. government's actions in Southeast Asia in light of the horrors of modern warfare, the end of ideology and the punitive judgment of history.",
-      "releaseInfo": "2003",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt4329810",
-      "type": "movie",
-      "name": "QT8: The First Eight",
-      "poster": "https://image.tmdb.org/t/p/w500/rGPwMYUeygsUAmo0NS8IPlhQEfH.jpg",
-      "description": "A detailed account of the life and artistic career of legendary filmmaker Quentin Tarantino, from his early days as a video club manager to the scandalous fall in disgrace of producer Harvey Weinstein. A story about how to shoot eight great movies and become an icon of modern pop culture.",
-      "releaseInfo": "2019",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt4257858",
-      "type": "movie",
-      "name": "Going Clear: Scientology and the Prison of Belief",
-      "poster": "https://image.tmdb.org/t/p/w500/zWHQYR9srde9nZjU6Dot8qTjoni.jpg",
-      "description": "The film profiles eight former members of the Church of Scientology, shining a light on how they attract true believers and the things they do in the name of religion.",
-      "releaseInfo": "2015",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0100332",
-      "type": "movie",
-      "name": "Paris Is Burning",
-      "poster": "https://image.tmdb.org/t/p/w500/90rCWH41mj9hjHUEy2SOHfuAOl3.jpg",
-      "description": "Where does voguing come from, and what, exactly, is throwing shade? This landmark documentary provides a vibrant snapshot of the 1980s through the eyes of New York City's African American and Latinx Harlem drag-ball scene. Made over seven years, PARIS IS BURNING offers an intimate portrait of rival fashion \"houses,\" from fierce contests for trophies to house mothers offering sustenance in a world rampant with homophobia, transphobia, racism, AIDS, and poverty. Featuring legendary voguers, drag queens, and trans women — including Willi Ninja, Pepper LaBeija, Dorian Corey, and Venus Xtravaganza.",
-      "releaseInfo": "1991",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt21860836",
-      "type": "movie",
-      "name": "Obi-Wan Kenobi: Sự Trở Lại Của Jedi",
-      "poster": "https://image.tmdb.org/t/p/w500/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
-      "description": "This special explores the return of Obi-Wan Kenobi and Anakin Skywalker to the screen, as well as Ewan McGregor and Hayden Christensen to their classic roles. Director Deborah Chow leads the cast and crew as they create new heroes and villains that live alongside new incarnations of beloved Star Wars characters, and an epic story that dramatically bridges the saga films.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt35291758",
-      "type": "movie",
-      "name": "Melania",
-      "poster": "https://image.tmdb.org/t/p/w500/ba6Silct0Y4pyvrSv0Tj0Urmx9f.jpg",
-      "description": "Offering unprecedented access to the 20 days leading up to the 2025 Presidential Inauguration — through the eyes of the First Lady-elect herself — step inside Melania Trump's world as she orchestrates inauguration plans, navigates the complexities of the White House transition, and reenters public life with her family. With exclusive footage capturing critical meetings, private conversations, and never-before-seen environments, Mrs. Trump returns to one of the world's most powerful roles.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt22695080",
-      "type": "movie",
-      "name": "Encanto tại Hollywood Bowl",
-      "poster": "https://image.tmdb.org/t/p/w500/sa3Ku5yNVjp8NloWxJoI9dQjvOi.jpg",
-      "description": "Step into Casa Madrigal for a special concert spectacular as the original voice cast of Disney Animation's Oscar®-winning \"Encanto,\" Stephanie Beatriz, Adassa, Carolina Gaitán, Jessica Darrow, Diane Guerrero, Mauro Castillo, Angie Cepeda and Olga Merediz, along with special guests including Colombian superstar Carlos Vives, reunites for \"Encanto at the Hollywood Bowl.\" This unprecedented concert experience gives you a front-row seat to the musical extravaganza celebrating the global phenomenon.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt26420234",
-      "type": "movie",
-      "name": "Music by John Williams",
-      "poster": "https://image.tmdb.org/t/p/w500/dIZ3SzuT3YuAWX1fjdxDevbwQBX.jpg",
-      "description": "His unforgettable scores are an essential part of some of the most beloved movies of our time, over a career that spans decades. See and hear maestro John Williams' own story, with insights from filmmakers, musicians, and others he has inspired, complete with rare behind-the-scenes looks at the making of movie history.",
-      "releaseInfo": "2024",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt10147546",
-      "type": "movie",
-      "name": "HOMECOMING: Phim của Beyoncé",
-      "poster": "https://image.tmdb.org/t/p/w500/nKdP4K3Bj3qnjtDCq9lTg7UOHVy.jpg",
-      "description": "Bộ phim là cái nhìn gần gũi và sâu sắc về buổi diễn nổi tiếng ở Coachella năm 2018 của Beyoncé, hé lộ con đường đầy cảm xúc từ ý tưởng sáng tạo đến trào lưu văn hóa.",
-      "releaseInfo": "2019",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0361596",
-      "type": "movie",
-      "name": "Fahrenheit 9/11",
-      "poster": "https://image.tmdb.org/t/p/w500/9Fha6OFqFBL9bPRLJPhJFmAwib6.jpg",
-      "description": "Michael Moore's view on how the Bush administration allegedly used the tragic events on 9/11 to push forward its agenda for unjust wars in Afghanistan and Iraq.",
-      "releaseInfo": "2004",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0261024",
-      "type": "movie",
-      "name": "Live Aid",
-      "poster": "https://image.tmdb.org/t/p/w500/bK0KMcbe3LMIoCIBiIAlIRONJKL.jpg",
-      "description": "Live Aid was held on 13 July 1985, simultaneously in Wembley Stadium in London, England, and the John F. Kennedy Stadium in Philadelphia, United States. It was one of the largest scale satellite link-ups and television broadcasts of all time: watched live by an estimated global audience of 1.9 billion, across 150 nations. \"It's twelve noon in London, seven AM in Philadelphia, and around the world it's time for Live Aid...!\"",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt14539726",
-      "type": "movie",
-      "name": "Phá vỡ ranh giới: Cứu lấy hành tinh của chúng ta",
-      "poster": "https://image.tmdb.org/t/p/w500/kRs7kdlw06DVkxOVidWloqZ3HCw.jpg",
-      "description": "David Attenborough và nhà khoa học Johan Rockström phân tích sự sụp đổ của đa dạng sinh học trên Trái Đất và cuộc khủng hoảng này vẫn có thể được ngăn chặn như thế nào.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt36163614",
-      "type": "movie",
-      "name": "Iron Maiden: Burning Ambition",
-      "poster": "https://image.tmdb.org/t/p/w500/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
-      "description": "With unprecedented access to the official archives and intimate recollections from the band, both current and past,  Iron Maiden: Burning Ambition invites fans to experience one of the most iconic journeys in music history.  Spanning five decades, this electrifying documentary charts the band’s rise from the pubs of East London to the world’s biggest stadiums. Featuring exclusive interviews with band members and contributors such as Javier Bardem, Lars Ulrich and Chuck D, as well as all-new animated sequences of the band's legendary mascot, Eddie, the film offers a rare and intimate look at Iron Maiden’s uncompromising vision and unwavering connection with their truly global army of fans.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt28240284",
-      "type": "movie",
-      "name": "To End All War: Oppenheimer & the Atomic Bomb",
-      "poster": "https://image.tmdb.org/t/p/w500/xwkYWcs8aypUtk3xDRUh0ndo4GA.jpg",
-      "description": "Explore how one man's relentless drive and invention of the atomic bomb changed the nature of war forever, led to the deaths of hundreds of thousands of people and unleashed mass hysteria.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt1510985",
-      "type": "movie",
-      "name": "Never Sleep Again: The Elm Street Legacy",
-      "poster": "https://image.tmdb.org/t/p/w500/wjo0erw7vqzI3gGfbapCkZjxehV.jpg",
-      "description": "For decades, Freddy Krueger has slashed his way through the dreams of countless youngsters, scaring up over half a billion dollars at the box office across eight terrifying, spectacular films.",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt39163238",
-      "type": "movie",
-      "name": "When a Witness Recants",
-      "poster": "https://image.tmdb.org/t/p/w500/jWHwiwbLAjLCg9WZlE1eMKvV5Nr.jpg",
-      "description": "In 1983, author Ta-Nehisi Coates learned that a 14-year-old boy was murdered in his Baltimore middle school. Upon revisiting the case, he uncovers the truth: Three innocent teenagers were wrongfully convicted and spent 36 years in prison — creating a lasting impact on the accused, the witnesses, and their community.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt28486633",
-      "type": "movie",
-      "name": "Đường Hầm Bồ Câu - The Pigeon Tunnel",
-      "poster": "https://image.tmdb.org/t/p/w500/vCduam1W2na6VjO0TDqhONmeUoD.jpg",
-      "description": "Diễn viên đoạt giải Oscar là Errol Morris vén tấm màn về cuộc đời và sự nghiệp của David Cornwell, cựu điệp viên vốn nổi danh trên văn đàn với cái tên John le Carré.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt1116184",
-      "type": "movie",
-      "name": "Jackass 3D",
-      "poster": "https://image.tmdb.org/t/p/w500/uPirN07su7LFixyZyLrNMMQ9u1E.jpg",
-      "description": "Johnny Knoxville, Bam Margera, Steve-O, Wee Man and the rest of their fearless and foolhardy friends take part in another round of outrageous pranks and stunts. In addition to standing in the path of a charging bull, launching themselves into the air and crashing through various objects, the guys perform in segments such as \"Sweatsuit Cocktail,\" \"Beehive Tetherball\" and \"Lamborghini Tooth Pull.\"",
-      "releaseInfo": "2010",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt37108970",
-      "type": "movie",
-      "name": "Always Lalisa",
-      "poster": "https://image.tmdb.org/t/p/w500/o2s3QoaBQCbGQd72d7dgLbuJE0z.jpg",
-      "description": "Đằng sau ánh hào quang của một siêu sao toàn cầu là hành trình đi tìm chính mình.  Always Lalisa đưa khán giả bước vào một năm đặc biệt trong cuộc đời LISA – khi cô tạm rời Blackpink để lần đầu tiên thực sự bước đi trên con đường solo, đối diện với những câu hỏi chưa từng có lời giải: Nếu không có Blackpink, LISA là ai? Và cô muốn trở thành ai?  Từ những khoảnh khắc trong phòng thu khi cô tạo nên album solo đầu tay Alter Ego, đến bước ngoặt diễn xuất trong The White Lotus và màn trình diễn solo tại Coachella 2025, bộ phim hé lộ hành trình phía sau những sân khấu rực rỡ – nơi LISA phải đối mặt với áp lực, sự kỳ vọng và ánh nhìn không ngừng của thế giới.  Sinh ra tại Thái Lan, rời quê nhà từ năm 14 tuổi để theo đuổi giấc mơ K-pop tại Hàn Quốc, LISA đã đi một chặng đường dài để trở thành biểu tượng toàn cầu. Nhưng khi tự mình bước ra khỏi vùng an toàn, cô phải học cách viết lại câu chuyện của chính mình – bằng âm nhạc, bằng những lựa chọn táo bạo và bằng chính con người thật của mình.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0386032",
-      "type": "movie",
-      "name": "Sicko",
-      "poster": "https://image.tmdb.org/t/p/w500/8PxUhW78Oy4DWZNRyUkKYmhGUaH.jpg",
-      "description": "A documentary about the corrupt health care system in The United States whose main goal is to make profit even if it means losing people’s lives. \"The more people you deny health insurance, the more money we make\" is the business model for health care providers in America.",
-      "releaseInfo": "2007",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt30321133",
-      "type": "movie",
-      "name": "Will & Harper",
-      "poster": "https://image.tmdb.org/t/p/w500/1xbYcoEb9gqezNnLgjWcZI5Hlsl.jpg",
-      "description": "Khi Harper, bạn tốt của Will Ferrell, công khai mình là người chuyển giới nữ, họ thực hiện chuyến đi phượt để gắn kết và giới thiệu lại với đất nước về con người thật của Harper.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt2870648",
-      "type": "movie",
-      "name": "Amy",
-      "poster": "https://image.tmdb.org/t/p/w500/qL0RepWSNUuZoeDXfyhqowVYhrn.jpg",
-      "description": "A documentary on the life of Amy Winehouse, the immensely talented yet doomed songstress. We see her from her teen years, where she already showed her singing abilities, to her finding success and then her downward spiral into alcoholism and drugs.",
-      "releaseInfo": "2015",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt1232207",
-      "type": "movie",
-      "name": "Capitalism: A Love Story",
-      "poster": "https://image.tmdb.org/t/p/w500/zJBkIPakBXdu3cEgGqKCPHUNXVE.jpg",
-      "description": "Michael Moore comes home to the issue he's been examining throughout his career: the disastrous impact of corporate dominance on the everyday lives of Americans (and by default, the rest of the world).",
-      "releaseInfo": "2009",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt39389429",
-      "type": "movie",
-      "name": "Hannah Montana 20th Anniversary Special",
-      "poster": "https://image.tmdb.org/t/p/w500/2BZ0bij5ORSvfDepCDD8CqVcpaG.jpg",
-      "description": "Filmed in front of a live studio audience and hosted by Alex Cooper of 'Call Her Daddy' fame, Miley Cyrus reflects on the creation and impact of the series with never-before-seen archival footage, all the while interacting and reminiscing on some of the show's most memorable sets 'brought back to life' — including the Stewart family living room and the legendary Hannah Montana closet.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt40792117",
-      "type": "movie",
-      "name": "Vụ đụng xe thảm khốc",
-      "poster": "https://image.tmdb.org/t/p/w500/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
-      "description": "Thiếu nữ nọ lao xe vào một tòa nhà, khiến bạn trai và bạn của anh thiệt mạng. Tưởng chỉ là tai nạn thương tâm, nhưng hóa ra lại là một vụ án mạng trong bộ phim tài liệu này.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt1278293",
-      "type": "movie",
-      "name": "9to5: Days in Porn",
-      "poster": "https://image.tmdb.org/t/p/w500/vCcXRri6Rrb2nZ0eDXPU3JKrpaS.jpg",
-      "description": "9to5 - Days in Porn focuses on the people behind a controversial and multi-billion dollar industry \"The Adult Entertainment industry\". It depicts their stories, each one different, unadorned and authentic, without glorification or prejudice. It delivers deep insight into their personal lives - from glamorous to grotesque - strange, fascinating, offensive, absurd and sometimes funny moments all at once.",
-      "releaseInfo": "2008",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt4229236",
-      "type": "movie",
-      "name": "Cobain: Montage of Heck",
-      "poster": "https://image.tmdb.org/t/p/w500/hQEkK4WnTtQXIp5QOnVTsK3xYRM.jpg",
-      "description": "Hailed as one of the most innovative and intimate documentaries of all time, experience Kurt Cobain like never before in the only ever fully authorized portrait of the famed music icon. Academy Award nominated filmmaker Brett Morgen expertly blends Cobain's personal archive of art, music, never seen before movies, animation and revelatory interviews from his family and closest friends.",
-      "releaseInfo": "2015",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt14372240",
-      "type": "movie",
-      "name": "Năm Trái Đất Thay Đổi - The Year Earth Changed",
-      "poster": "https://image.tmdb.org/t/p/w500/yjxIJZUy0UsGbBc1PorEPF08TJB.jpg",
-      "description": "Dẫn chuyện bởi David Attenborough, cùng theo dõi những thước phim chưa từng công bố về cuộc sống của nhân loại trong thời kỳ phong tỏa, mở ra cơ hội cho thiên nhiên phục hồi, phát triển. Muôn loài như tìm thấy nhịp sống khi chúng ta sống chậm lại.",
-      "releaseInfo": "2021",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt31510396",
-      "type": "movie",
-      "name": "Phi Đội Máy Bay Cảm Tử 100 - The Bloody Hundredth",
-      "poster": "https://image.tmdb.org/t/p/w500/988qdV46zzs3OYOR1TpGlr4qI7a.jpg",
-      "description": "Gặp gỡ các phi công ngoài đời thực, những người đã truyền cảm hứng cho bộ phim Bá Chủ Bầu Trời khi họ chia sẻ những sự kiện đau buồn và biến đổi của Nhóm ném bom 100.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt31037863",
-      "type": "movie",
-      "name": "A Hero's Journey: The Making of Percy Jackson and the Olympians",
-      "poster": "https://image.tmdb.org/t/p/w500/mHbiXDWetNGTeWGJRXwSRJBDVqM.jpg",
-      "description": "Alongside a passionate cast and crew, follow Walker Scobell, Leah Sava Jeffries and Aryan Simhadri as they step into worlds fit for gods, battle unforgettable creatures, and perform legendary stunts.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt14992922",
-      "type": "movie",
-      "name": "Kẻ Lừa Đảo Trên Tinder",
-      "poster": "https://image.tmdb.org/t/p/w500/iLUSFjdavIf0SrP7ldoQ1xomQVC.jpg",
-      "description": "Giả làm trùm kim cương giàu có và sang chảnh, gã dụ dỗ phụ nữ trên mạng sau đó lừa họ hàng triệu đô la. Giờ thì một số nạn nhân đang lên kế hoạch trả đũa.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt35076584",
-      "type": "movie",
-      "name": "Ladies & Gentlemen... 50 Years of SNL Music",
-      "poster": "https://image.tmdb.org/t/p/w500/wiIfy2MXau1VPdi6z0Z0oYYT7ne.jpg",
-      "description": "Untold stories behind the culture-defining and newsmaking musical performances, sketches and cameos of the past 50 years.",
-      "releaseInfo": "2025",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt2545118",
-      "type": "movie",
-      "name": "Cá đen",
-      "poster": "https://image.tmdb.org/t/p/w500/kCk4mDFE96Mn1AYfEcbxkIiw7ND.jpg",
-      "description": "Bộ phim tài liệu hấp dẫn này kể về cuộc đời của Tilikum, chú cá voi sát thủ trình diễn đã gây ra cái chết của vài người trong thời gian bị nuôi nhốt.",
-      "releaseInfo": "2013",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt44825373",
-      "type": "movie",
-      "name": "SCTV: The Greatest Show You've Never Heard Of",
-      "poster": "https://image.tmdb.org/t/p/w500/vBqVyTpzv5RzHSsQdu8ECxAqSvd.jpg",
-      "description": "The rise, fall, and enduring legacy of Second City Television, one of the most influential sketch comedy series in television history. Through intimate interviews with surviving members of its cast and an emotional reunion in Toronto, it explores the creative partnership that transformed a small Canadian television production into a cultural phenomenon that launched some of comedy's most celebrated icons.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt31064841",
-      "type": "movie",
-      "name": "Piece by Piece",
-      "poster": "https://image.tmdb.org/t/p/w500/fmOPcP8WRvm8cok4Hz3REwD7rlJ.jpg",
-      "description": "A unique cinematic experience that invites audiences on a vibrant journey through the life of cultural icon Pharrell Williams. Told through the lens of LEGO® animation, turn up the volume on your imagination and witness the evolution of one of music's most innovative minds.",
-      "releaseInfo": "2024",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt1313104",
-      "type": "movie",
-      "name": "The Cove",
-      "poster": "https://image.tmdb.org/t/p/w500/nzYxqvA4bqVy2LYkPrlppumruJv.jpg",
-      "description": "The Cove tells the amazing true story of how an elite team of individuals, films makers and free divers embarked on a covert mission to penetrate the hidden cove in Japan, shining light on a dark and deadly secret. The shocking discoveries were only the tip of the iceberg.",
-      "releaseInfo": "2009",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt9577852",
-      "type": "movie",
-      "name": "Rolling Thunder Revue: A Bob Dylan Story by Martin Scorsese",
-      "poster": "https://image.tmdb.org/t/p/w500/ixxELBgYj9OH8hz0XCrcZOJpIx9.jpg",
-      "description": "Part documentary, part concert film, part fever dream, this film captures the troubled spirit of America in 1975 and the joyous music that Dylan performed during the fall of that year.",
-      "releaseInfo": "2019",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt14512538",
-      "type": "movie",
-      "name": "Roadrunner: Một bộ phim về Anthony Bourdain",
-      "poster": "https://image.tmdb.org/t/p/w500/fSIxSilGIoo9x4OZbzxT1QJ9B5e.jpg",
-      "description": "Bộ phim tài liệu này xoay quanh cuộc đời của biểu tượng ẩm thực Anthony Bourdain, đồng thời khám phá cá tính phóng khoáng cùng tinh thần phiêu lưu mạo hiểm của ông.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt49241977",
-      "type": "movie",
-      "name": "Wolves Up Close with Bertie Gregory",
-      "poster": "https://image.tmdb.org/t/p/w500/fopmDU345HPkMC9iUaNQEY0uRkk.jpg",
-      "description": "Reconnecting with a pack of wolves he has followed for seven years, Bertie sets out to capture one of the Arctic's most dangerous and rarely filmed hunts: wolves taking on a bull moose, prey roughly ten times their size. Led by Kona, a striking white breeding male, the pack faces a critical winter as dwindling food supplies, an encroaching rival wolf and an aging leader threaten its survival.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt9203832",
-      "type": "movie",
-      "name": "Quả Cầu Lửa: Những Vị Khách Từ Vũ Trụ - Fireball: Visitors from Darker Worlds",
-      "poster": "https://image.tmdb.org/t/p/w500/7oW0EgMvEiQSndQi9WnW4XmcW5k.jpg",
-      "description": "Werner Herzog và Clive Oppenheimer mang đến một hành trình xuyên Trái Đất và vũ trụ để khám phá cách các thiên thạch, sao băng hay những vụ va chạm lớn đánh thức trí tò mò của chúng ta về các thế giới khác và nhìn nhận lại vận mệnh của mình.",
-      "releaseInfo": "2020",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt2125501",
-      "type": "movie",
-      "name": "Electric Boogaloo: The Wild, Untold Story of Cannon Films",
-      "poster": "https://image.tmdb.org/t/p/w500/2MXCjEXZzLXQrgERXb8kRwiSsg2.jpg",
-      "description": "A documentary about the rise and fall of the Cannon Film Group, the legendary independent film company helmed by Israeli cousins Menahem Golan and Yoram Globus.",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4"
-    },
-    {
       "id": "tt0298810",
       "type": "movie",
       "name": "The Concert for New York City",
@@ -467,13 +360,22 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt36153259",
+      "id": "tt4572820",
       "type": "movie",
-      "name": "Meet the Pickles: The Making of \"Win or Lose\"",
-      "poster": "https://image.tmdb.org/t/p/w500/oeAPEyLslHV9BzeQvdLHPOUOZ7v.jpg",
-      "description": "Discover how Pixar brought its first long-form original series to life. This behind-the-scenes documentary introduces the scrappy filmmaking team that drew from personal experiences to create this ambitious and stylistically unique series that follows a middle-school softball team, the Pickles, in the week leading up to the big championship game.",
+      "name": "For the Love of Spock",
+      "poster": "https://image.tmdb.org/t/p/w500/1pDgqNx9GdW82QJU4Rc6egT3YAG.jpg",
+      "description": "The life of Mr. Spock, as well as that of Leonard Nimoy, the actor who played him for almost fifty years, written and directed by his son: Adam.",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt37674658",
+      "type": "movie",
+      "name": "Stiller & Meara: Giữ Trọn Ký Ức - Stiller & Meara: Nothing Is Lost",
+      "poster": "https://image.tmdb.org/t/p/w500/56IuEiSnFpQZHFc9n7KzbH0uQL0.jpg",
+      "description": "Ben Stiller kể lại câu chuyện về bố mẹ mình, hai biểu tượng hài kịch Jerry Stiller và Anne Meara, khám phá ảnh hưởng của họ đối với văn hóa đại chúng và gia đình, nơi ranh giới giữa sự sáng tạo, gia đình, cuộc sống và nghệ thuật thường mờ nhạt.",
       "releaseInfo": "2025",
-      "imdbRating": "7.2"
+      "imdbRating": "7.1"
     },
     {
       "id": "tt3591568",
@@ -485,265 +387,22 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt1016268",
+      "id": "tt26315895",
       "type": "movie",
-      "name": "Enron: The Smartest Guys in the Room",
-      "poster": "https://image.tmdb.org/t/p/w500/zezeOElCxlPui9SFGj5ToZ4W1Nh.jpg",
-      "description": "A documentary about the Enron corporation, its faulty and corrupt business practices, and how they led to its fall.",
-      "releaseInfo": "2005",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt7681902",
-      "type": "movie",
-      "name": "Won't You Be My Neighbor?",
-      "poster": "https://image.tmdb.org/t/p/w500/8qE8NZjiP2M884baH0VoLF828Vp.jpg",
-      "description": "For more than thirty years, and through his television program, Fred Rogers (1928-2003), host, producer, writer and pianist, accompanied by his puppets and his many friends, spoke directly to young children about some of life's most important issues.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt0369866",
-      "type": "movie",
-      "name": "Raw Iron: The Making of 'Pumping Iron'",
-      "poster": "https://image.tmdb.org/t/p/w500/3bnb5ZxjgNTnWZkKR0jKLEZU9P2.jpg",
-      "description": "A documentary on the making of \"Pumping Iron\" to celebrate its 25th anniversary. Aired on Cinemax.",
-      "releaseInfo": "2002",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt37674426",
-      "type": "movie",
-      "name": "Số điện thoại lạ: Bê bối tin nhắn trung học",
-      "poster": "https://image.tmdb.org/t/p/w500/nu3LtgefE2lsgYw1hxHZFoBXk9U.jpg",
-      "description": "Những tin nhắn thô tục và khiêu khích đổ dồn vào điện thoại của một thiếu nữ và bạn trai. Là ai gửi chúng và tại sao? Bộ phim tài liệu bất ngờ này sẽ hé lộ câu trả lời gây sốc.",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt0102015",
-      "type": "movie",
-      "name": "Hearts of Darkness: A Filmmaker's Apocalypse",
-      "poster": "https://image.tmdb.org/t/p/w500/nVMCtL3r2nj4fySihDDvamaVkfx.jpg",
-      "description": "A chronicle of the production problems — including bad weather, actors' health, war near the filming locations, and more — which plagued the filming of Apocalypse Now, increasing costs and nearly destroying the life and career of Francis Ford Coppola.",
-      "releaseInfo": "1991",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt39163347",
-      "type": "movie",
-      "name": "Once Upon a Time in Harlem",
-      "poster": "https://image.tmdb.org/t/p/w500/9eukk5gby8NZCwraiC7mloZmasP.jpg",
-      "description": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt18376122",
-      "type": "movie",
-      "name": "Pamela, một chuyện tình",
-      "poster": "https://image.tmdb.org/t/p/w500/zkVnRwZWbrd55P3Tx7BZZQ1gU89.jpg",
-      "description": "Thông qua video và nhật ký riêng, Pamela Anderson chia sẻ câu chuyện về hành trình nổi tiếng, những chuyện tình trắc trở và vụ bê bối về đoạn băng sex tai tiếng.",
+      "name": "Marvel Studios Assembled: The Making of Black Panther: Wakanda Forever",
+      "poster": "https://image.tmdb.org/t/p/w500/mYTPKWO7a4mHKLyksJgB8CMq9Qx.jpg",
+      "description": "Follow the production of “Black Panther: Wakanda Forever” as the cast and crew take on the incredible challenge of remembering T’Challa with a chapter befitting the late king. Through intimate behind-the-scenes footage and interviews, watch Shuri take on the mantel of Wakanda’s hero and face a new foe from the ocean’s depths in Namor.",
       "releaseInfo": "2023",
-      "imdbRating": "7.2"
+      "imdbRating": "7.4"
     },
     {
-      "id": "tt20201450",
+      "id": "tt0497116",
       "type": "movie",
-      "name": "Norm Macdonald: Không có gì đặc biệt",
-      "poster": "https://image.tmdb.org/t/p/w500/jwQJSMxMn4aIlgNzHIp8HRKIKcF.jpg",
-      "description": "Trong chương trình hài đặc biệt cuối cùng, Norm Macdonald trăn trở về sòng bạc, việc ăn thịt đồng loại, di chúc sống và lý do bạn phải sẵn sàng trước mọi biến cố.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt2531318",
-      "type": "movie",
-      "name": "The Beatles: Eight Days a Week - The Touring Years",
-      "poster": "https://image.tmdb.org/t/p/w500/A6q7Jy4vXgXXoCoHX4lpCaKvcMV.jpg",
-      "description": "The Beatles stormed through Europe's music scene in 1963, and, in 1964, they conquered America. Their groundbreaking world tours changed global youth culture forever and, arguably, invented mass entertainment as we know it today. All the while, the group were composing and recording a series of extraordinarily successful singles and albums. However the relentless pressure of such unprecedented fame, that in 1966 became uncontrollable turmoil, led to the decision to stop touring. In the ensuing years The Beatles were then free to focus on a series of albums that changed the face of recorded music.",
-      "releaseInfo": "2016",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0416716",
-      "type": "movie",
-      "name": "Empire of Dreams: The Story of the Star Wars Trilogy",
-      "poster": "https://image.tmdb.org/t/p/w500/xq0MPT1lLxfznTRaAbInxWT2wfh.jpg",
-      "description": "From the earliest versions of the script to the blockbuster debuts, explore the creation of the Star Wars Trilogy.",
-      "releaseInfo": "2004",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt0846789",
-      "type": "movie",
-      "name": "The Secret",
-      "poster": "https://image.tmdb.org/t/p/w500/yDpyYUrVAgyWYADeYbGY4vWKjZV.jpg",
-      "description": "Interviews with leading authors, philosophers and scientists, with an in-depth discussion of the Law of Attraction. The audience is shown how they can learn and use 'The Secret' in their everyday lives.",
+      "name": "An Inconvenient Truth",
+      "poster": "https://image.tmdb.org/t/p/w500/zrYT5UHE2UIsofwkv6KK2Tsu5a.jpg",
+      "description": "A documentary on Al Gore's campaign to make the issue of global warming a recognized problem worldwide.",
       "releaseInfo": "2006",
-      "imdbRating": "5.6"
-    },
-    {
-      "id": "tt6752848",
-      "type": "movie",
-      "name": "Bombshell: The Hedy Lamarr Story",
-      "poster": "https://image.tmdb.org/t/p/w500/7kZonXfPuXZzwZIu9f7YPQmFXWQ.jpg",
-      "description": "The life and career of the hailed Hollywood movie star and underappreciated genius inventor, Hedy Lamarr.",
-      "releaseInfo": "2018",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt1239460",
-      "type": "movie",
-      "name": "Thank You, Mr. President: Helen Thomas at the White House",
-      "poster": "https://image.tmdb.org/t/p/w500/rjJhXFH82LZPuXQiXkEExRe0G1g.jpg",
-      "description": "This documentary profiles iconic journalist Helen Thomas who has held a front-row seat at White House press conferences for more than 60 years.",
-      "releaseInfo": "2008",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt11245776",
-      "type": "movie",
-      "name": "Skin: A History of Nudity in the Movies",
-      "poster": "https://image.tmdb.org/t/p/w500/zjQNcvUianPh2qx98hYttIVaeYa.jpg",
-      "description": "The definitive documentary on the history of nudity in feature films from the early silent days to the present, studying the changes in morality that led to the use of nudity in films while emphasizing the political, sociological and artistic changes that shaped that history. Skin will also study the gender inequality in presenting nude images in motion pictures and will follow the revolution that has created nude gender equality in feature films today.",
-      "releaseInfo": "2020",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt0379557",
-      "type": "movie",
-      "name": "Touching the Void",
-      "poster": "https://image.tmdb.org/t/p/w500/fsydA5H8FSDaYlYWddfMpMpDUX.jpg",
-      "description": "The true story of Joe Simpson and Simon Yates' disastrous and nearly-fatal mountain climb of 6,344m Siula Grande in the Cordillera Huayhuash in the Peruvian Andes in 1985.",
-      "releaseInfo": "2003",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt2113683",
-      "type": "movie",
-      "name": "I Know That Voice",
-      "poster": "https://image.tmdb.org/t/p/w500/y5aSllFoF11fVu945IUZtR4h37l.jpg",
-      "description": "Filmmaker Lawrence Shapiro discusses voice-over acting with the talented people behind the characters.",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt30215084",
-      "type": "movie",
-      "name": "This Is Me…Now",
-      "poster": "https://image.tmdb.org/t/p/w500/nEMSjYpT0B7uxNwu1kEU8fTycs4.jpg",
-      "description": "An intimate, fantastical and narrative-driven reflection of Jennifer Lopez's journey of self-healing and self-love in an immersive world where music and visuals intertwine, revealing the challenges faced and the triumphs achieved.",
-      "releaseInfo": "2024",
-      "imdbRating": "4.0"
-    },
-    {
-      "id": "tt0427312",
-      "type": "movie",
-      "name": "Grizzly Man",
-      "poster": "https://image.tmdb.org/t/p/w500/zuZWpcuye25rpsiZ4XzsAvmLDHG.jpg",
-      "description": "Follows the story of \"Grizzly Man\" Timothy Treadwell and what the thirteen summers in a National Park in Alaska were like in his attempt to protect the grizzly bears. The film is full of unique images and a look into the spirit of a man who sacrificed himself for nature.",
-      "releaseInfo": "2005",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt36548443",
-      "type": "movie",
-      "name": "Phía sau bức màn: Cậu bé mất tích – Bóng tối đầu tiên",
-      "poster": "https://image.tmdb.org/t/p/w500/7jQIbTMx2BlZrYGyOS94YUNcGjV.jpg",
-      "description": "Hãy khám phá hậu trường cùng dàn diễn viên và đoàn làm phim của \"Stranger Things: The First Shadow\" – vở kịch sân khấu trực tiếp đoạt giải thưởng, góp phần mở rộng vũ trụ Hawkins.",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt35628853",
-      "type": "movie",
-      "name": "Titan: Thảm họa OceanGate",
-      "poster": "https://image.tmdb.org/t/p/w500/p4Ow9akkF6MbH450fWbDg0JFS3x.jpg",
-      "description": "Tàu lặn du lịch Titan của OceanGate bị nổ tung năm 2023 trong chuyến lặn sâu thám hiểm tàu Titanic. Bộ phim tài liệu này thuật lại cách một tầm nhìn táo bạo kết thúc trong bi kịch.",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt4128102",
-      "type": "movie",
-      "name": "Marvel: 75 Years, from Pulp to Pop!",
-      "poster": "https://image.tmdb.org/t/p/w500/biud0bsRfQryGBfcTXN2ep6ODwM.jpg",
-      "description": "In celebration of the publisher's 75th anniversary, the hour-long special will take a detailed look at the company's journey from fledgling comics publisher to multi-media juggernaut. Hosted by Emily VanCamp (S.H.I.E.L.D. Agent Sharon Carter), the documentary-style feature will include interviews with comic book icons, pop culture authorities, and Hollywood stars.  The special also promises an \"extraordinary peek into Marvel's future!\" Might Marvel release the first official footage from next year's Avengers: Age of Ultron or Ant-Man? If they do, you'll know about it here.",
-      "releaseInfo": "2014",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt0118147",
-      "type": "movie",
-      "name": "When We Were Kings",
-      "poster": "https://image.tmdb.org/t/p/w500/yBkZK1JZOOJ3q5Jj1H9UP9T8YuV.jpg",
-      "description": "It's 1974. Muhammad Ali is 32 and thought by many to be past his prime. George Foreman is ten years younger and the heavyweight champion of the world. Promoter Don King wants to make a name for himself and offers both fighters five million dollars apiece to fight one another, and when they accept, King has only to come up with the money. He finds a willing backer in Mobutu Sese Suko, the dictator of Zaire, and the \"Rumble in the Jungle\" is set, including a musical festival featuring some of America's top black performers, like James Brown and B.B. King.",
-      "releaseInfo": "1996",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt18258584",
-      "type": "movie",
-      "name": "Jackass 4.5",
-      "poster": "https://image.tmdb.org/t/p/w500/bl686OSeMQOvs90IQAgt8QipCsB.jpg",
-      "description": "Qua những đoạn phim ấn tượng chưa từng thấy, hãy chứng kiến quá trình quay những pha mạo hiểm đỉnh cao được coi như lần cuối của đội Jackass.",
-      "releaseInfo": "2022",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt2215719",
-      "type": "movie",
-      "name": "Katy Perry: Part of Me",
-      "poster": "https://image.tmdb.org/t/p/w500/yPW5Lmptt7z8rCYtVYjkpyjI3SY.jpg",
-      "description": "Giving fans unprecedented access to the real life of the music sensation, Katy Perry: Part of Me exposes the hard work, dedication and phenomenal talent of a girl who remained true to herself and her vision in order to achieve her dreams. Featuring rare behind-the-scenes interviews, personal moments between Katy and her friends, and all-access footage of rehearsals, choreography, Katy’s signature style and more, Katy Perry: Part of Me reveals the singer’s unwavering belief that if you can be yourself, then you can be anything.",
-      "releaseInfo": "2012",
-      "imdbRating": "6.0"
-    },
-    {
-      "id": "tt21374850",
-      "type": "movie",
-      "name": "All the Beauty and the Bloodshed",
-      "poster": "https://image.tmdb.org/t/p/w500/cvO51xxtIUHc5w5ZgFsigiFaUaO.jpg",
-      "description": "The life of internationally renowned artist and activist Nan Goldin is told through her slideshows, intimate interviews, ground-breaking photography, and rare footage of her personal fight to hold the Sackler family accountable for the overdose crisis.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0436078",
-      "type": "movie",
-      "name": "The Aristocrats",
-      "poster": "https://image.tmdb.org/t/p/w500/Ag25aONVwWspQAuEPwNKmwUOvce.jpg",
-      "description": "One hundred superstar comedians tell the same very, VERY dirty, filthy joke--one shared privately by comics since Vaudeville.",
-      "releaseInfo": "2005",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt2014338",
-      "type": "movie",
-      "name": "Side by Side",
-      "poster": "https://image.tmdb.org/t/p/w500/qeeQ7rfTAXNYh4EqqdolFLkNwKM.jpg",
-      "description": "Since the invention of cinema, the standard format for recording moving images has been film. Over the past two decades, a new form of digital filmmaking has emerged, creating a groundbreaking evolution in the medium. Keanu Reeves explores the development of cinema and the impact of digital filmmaking via in-depth interviews with Hollywood masters, such as James Cameron, David Fincher, David Lynch, Christopher Nolan, Martin Scorsese, George Lucas, Steven Soderbergh, and many more.",
-      "releaseInfo": "2012",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt15085794",
-      "type": "movie",
-      "name": "Untold: Deal with the Devil",
-      "poster": "https://image.tmdb.org/t/p/w500/gjjM0z1tRY5S4KjxXVNp7BRTOxG.jpg",
-      "description": "Christy Martin broke boundaries and noses as she rose in the boxing world, but her public persona belied personal demons, abuse and a threat on her life.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt12144858",
-      "type": "movie",
-      "name": "One World: Together at Home",
-      "poster": "https://image.tmdb.org/t/p/w500/xTgE5tbXTK6loONkHn1Reh8keJ6.jpg",
-      "description": "A global broadcast & digital special organized by Global Citizen and the World Health Organization featuring comedians, musicians, and actors to raise funds in support of front line health workers in the global response to COVID-19.",
-      "releaseInfo": "2020",
-      "imdbRating": "6.1"
     },
     {
       "id": "tt35931046",
@@ -755,92 +414,21 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt6322922",
+      "id": "tt30321133",
       "type": "movie",
-      "name": "An Inconvenient Sequel: Truth to Power",
-      "poster": "https://image.tmdb.org/t/p/w500/2WauUg4DcUxng5nwhisu7UFZq4Z.jpg",
-      "description": "A decade after An Inconvenient Truth brought climate change into the heart of popular culture comes the riveting and rousing follow-up that shows just how close we are to a real energy revolution. Vice President Al Gore continues his tireless fight, traveling around the world training an army of climate champions and influencing international climate policy. Cameras follow him behind the scenes—in moments private and public, funny and poignant—as he pursues the empowering notion that while the stakes have never been higher, the perils of climate change can be overcome with human ingenuity and passion.",
-      "releaseInfo": "2017",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt43677301",
-      "type": "movie",
-      "name": "The Odyssey: The Making of an Epic",
-      "poster": "https://image.tmdb.org/t/p/w500/nEWsCyE488tG85P8Cg3HbVbMvqQ.jpg",
-      "description": "Go behind the scenes of Christopher Nolan's mythic action epic, The Odyssey. This special documentary explores the monumental undertaking of adapting Homer’s foundational saga for the big screen, charting a grueling 91-day principal photography schedule across six countries. From the revolutionary use of brand-new IMAX film technology to the massive coordination of over 5,300 custom-designed costumes, discover how a star-studded cast led by Matt Damon, Tom Holland, and Anne Hathaway brought the dangerous, timeless world of ancient Greek gods and monsters to life.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt43676563",
-      "type": "movie",
-      "name": "Novak Djokovic: The Wolf in Winter",
-      "poster": "https://image.tmdb.org/t/p/w500/4VvaFy9Z5C879akw3XJ31XK4lWO.jpg",
-      "description": "He's conquered every title in tennis, including an Olympic gold. So why is Novak Djokovic still playing? The Wolf in Winter embeds with the greatest tennis player of all time as he returned to the Australian Open in 2025, capturing the obsession, the preparation, and the fire that won't go out even when there's nothing left to prove.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt8760684",
-      "type": "movie",
-      "name": "Tàu Du Hành Vũ Trụ Apollo 11",
-      "poster": "https://image.tmdb.org/t/p/w500/woLMRroHyoTGoXyxdEeBJEYBFtu.jpg",
-      "description": "Tàu Du Hành Vũ Trụ Apollo 11 là một bộ phim Mỹ năm 2019 được biên tập, sản xuất và đạo diễn bởi Todd Douglas Miller. Nó tập trung vào nhiệm vụ Apollo 11 năm 1969, chuyến bay vũ trụ đầu tiên đưa con người lên Mặt trăng ...",
-      "releaseInfo": "2019",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt14447458",
-      "type": "movie",
-      "name": "Jazz Và Cuộc Đời Của Louis Armstrong - Louis Armstrong's Black & Blues",
-      "poster": "https://image.tmdb.org/t/p/w500/oPklB4Ba2wJu2x1dn1chWl3J5uA.jpg",
-      "description": "Những bản ghi âm và tư liệu chưa từng được tiết lộ kể về cuộc đời của Louis Armstrong theo quan điểm của ông. Từ một hiện hượng âm nhạc, đến nhà hoạt động nhân quyền, đến nghệ sĩ nổi tiếng thế giới, bộ phim này cho ta thấy rõ những khía cạnh của Armstrong mà ít ai biết được.",
-      "releaseInfo": "2022",
+      "name": "Will & Harper",
+      "poster": "https://image.tmdb.org/t/p/w500/1xbYcoEb9gqezNnLgjWcZI5Hlsl.jpg",
+      "description": "Khi Harper, bạn tốt của Will Ferrell, công khai mình là người chuyển giới nữ, họ thực hiện chuyến đi phượt để gắn kết và giới thiệu lại với đất nước về con người thật của Harper.",
+      "releaseInfo": "2024",
       "imdbRating": "7.4"
     },
     {
-      "id": "tt34966650",
+      "id": "tt10147546",
       "type": "movie",
-      "name": "It's Never Over, Jeff Buckley",
-      "poster": "https://image.tmdb.org/t/p/w500/rrKe8bC6UKFKvfZHvbwA9Bq5hkR.jpg",
-      "description": "Rising musician Jeff Buckley had only released one album when he died suddenly in 1997. Now, never-before-seen footage, exclusive voice messages, and accounts from those closest to him offer a portrait of the captivating singer.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0072272",
-      "type": "movie",
-      "name": "That's Entertainment!",
-      "poster": "https://image.tmdb.org/t/p/w500/uao9fRNFxBXC6mqA8WyO01RU4dJ.jpg",
-      "description": "Various MGM stars from yesterday present their favorite musical moments from the studio's 50 year history.",
-      "releaseInfo": "1974",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt2049636",
-      "type": "movie",
-      "name": "Unity",
-      "poster": "https://image.tmdb.org/t/p/w500/pXskMoxwrtGdPXqB9AJgWzjWaIR.jpg",
-      "description": "Despite the advent of science, literature, technology, philosophy, religion, and so on -- none of these has assuaged humankind from killing one another, the animals, and nature. UNITY is a film about why we can't seem to get along, even after thousands and thousands of years.",
-      "releaseInfo": "2015"
-    },
-    {
-      "id": "tt7689964",
-      "type": "movie",
-      "name": "RBG",
-      "poster": "https://image.tmdb.org/t/p/w500/vIenhDe9DuvxODJOIpMjBheYlcS.jpg",
-      "description": "Justice Ruth Bader Ginsburg now 84, and still inspired by the lawyers who defended free speech during the Red Scare, Ginsburg refuses to relinquish her passionate duty, steadily fighting for equal rights for all citizens under the law. Through intimate interviews and unprecedented access to Ginsburg’s life outside the court, RBG tells the electric story of Ginsburg’s consuming love affairs with both the Constitution and her beloved husband Marty—and of a life’s work that led her to become an icon of justice in the highest court in the land.",
-      "releaseInfo": "2018",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt4572820",
-      "type": "movie",
-      "name": "For the Love of Spock",
-      "poster": "https://image.tmdb.org/t/p/w500/1pDgqNx9GdW82QJU4Rc6egT3YAG.jpg",
-      "description": "The life of Mr. Spock, as well as that of Leonard Nimoy, the actor who played him for almost fifty years, written and directed by his son: Adam.",
-      "releaseInfo": "2016",
+      "name": "HOMECOMING: Phim của Beyoncé",
+      "poster": "https://image.tmdb.org/t/p/w500/nKdP4K3Bj3qnjtDCq9lTg7UOHVy.jpg",
+      "description": "Bộ phim là cái nhìn gần gũi và sâu sắc về buổi diễn nổi tiếng ở Coachella năm 2018 của Beyoncé, hé lộ con đường đầy cảm xúc từ ý tưởng sáng tạo đến trào lưu văn hóa.",
+      "releaseInfo": "2019",
       "imdbRating": "7.6"
     },
     {
@@ -853,6 +441,338 @@
       "imdbRating": "5.7"
     },
     {
+      "id": "tt35291758",
+      "type": "movie",
+      "name": "Melania",
+      "poster": "https://image.tmdb.org/t/p/w500/ba6Silct0Y4pyvrSv0Tj0Urmx9f.jpg",
+      "description": "Offering unprecedented access to the 20 days leading up to the 2025 Presidential Inauguration — through the eyes of the First Lady-elect herself — step inside Melania Trump's world as she orchestrates inauguration plans, navigates the complexities of the White House transition, and reenters public life with her family. With exclusive footage capturing critical meetings, private conversations, and never-before-seen environments, Mrs. Trump returns to one of the world's most powerful roles.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt32308418",
+      "type": "movie",
+      "name": "Cách Cướp Ngân Hàng",
+      "poster": "https://image.tmdb.org/t/p/w500/vhBQOgig0bXCXIgHHyO8ipG47J9.jpg",
+      "description": "Trong bộ phim tài liệu về tội phạm có thật này, một kẻ nổi loạn cuốn hút vào những năm 1990 ở Seattle tiến hành chuỗi vụ cướp ngân hàng chưa từng có tiền lệ giống như trong phim.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt0261024",
+      "type": "movie",
+      "name": "Live Aid",
+      "poster": "https://image.tmdb.org/t/p/w500/bK0KMcbe3LMIoCIBiIAlIRONJKL.jpg",
+      "description": "Live Aid was held on 13 July 1985, simultaneously in Wembley Stadium in London, England, and the John F. Kennedy Stadium in Philadelphia, United States. It was one of the largest scale satellite link-ups and television broadcasts of all time: watched live by an estimated global audience of 1.9 billion, across 150 nations. \"It's twelve noon in London, seven AM in Philadelphia, and around the world it's time for Live Aid...!\"",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt22695080",
+      "type": "movie",
+      "name": "Encanto tại Hollywood Bowl",
+      "poster": "https://image.tmdb.org/t/p/w500/sa3Ku5yNVjp8NloWxJoI9dQjvOi.jpg",
+      "description": "Step into Casa Madrigal for a special concert spectacular as the original voice cast of Disney Animation's Oscar®-winning \"Encanto,\" Stephanie Beatriz, Adassa, Carolina Gaitán, Jessica Darrow, Diane Guerrero, Mauro Castillo, Angie Cepeda and Olga Merediz, along with special guests including Colombian superstar Carlos Vives, reunites for \"Encanto at the Hollywood Bowl.\" This unprecedented concert experience gives you a front-row seat to the musical extravaganza celebrating the global phenomenon.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt7133092",
+      "type": "movie",
+      "name": "Spielberg",
+      "poster": "https://image.tmdb.org/t/p/w500/2AAvIR2PHoxNITgLDOkXXlWLlua.jpg",
+      "description": "A documentary on the life and career of one of the most influential film directors of all time, Steven Spielberg.",
+      "releaseInfo": "2017",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt32322559",
+      "type": "movie",
+      "name": "The Lion King at the Hollywood Bowl",
+      "poster": "https://image.tmdb.org/t/p/w500/q0amPqVnEC3uG9H34PSBr8IaVLP.jpg",
+      "description": "In honor of “The Lion King's” 30th Anniversary, the Hollywood Bowl transforms into the Pride Lands for an immersive concert event. This music event celebrates the franchise's evolution, from the 1994 animated film to the Tony Award-winning musical, and the 2019 and 2024 live-action films, honoring the music and characters that made it a global phenomenon.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt4229236",
+      "type": "movie",
+      "name": "Cobain: Montage of Heck",
+      "poster": "https://image.tmdb.org/t/p/w500/hQEkK4WnTtQXIp5QOnVTsK3xYRM.jpg",
+      "description": "Hailed as one of the most innovative and intimate documentaries of all time, experience Kurt Cobain like never before in the only ever fully authorized portrait of the famed music icon. Academy Award nominated filmmaker Brett Morgen expertly blends Cobain's personal archive of art, music, never seen before movies, animation and revelatory interviews from his family and closest friends.",
+      "releaseInfo": "2015",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt7681902",
+      "type": "movie",
+      "name": "Won't You Be My Neighbor?",
+      "poster": "https://image.tmdb.org/t/p/w500/8qE8NZjiP2M884baH0VoLF828Vp.jpg",
+      "description": "For more than thirty years, and through his television program, Fred Rogers (1928-2003), host, producer, writer and pianist, accompanied by his puppets and his many friends, spoke directly to young children about some of life's most important issues.",
+      "releaseInfo": "2018",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt4257858",
+      "type": "movie",
+      "name": "Going Clear: Scientology and the Prison of Belief",
+      "poster": "https://image.tmdb.org/t/p/w500/zWHQYR9srde9nZjU6Dot8qTjoni.jpg",
+      "description": "The film profiles eight former members of the Church of Scientology, shining a light on how they attract true believers and the things they do in the name of religion.",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0386032",
+      "type": "movie",
+      "name": "Sicko",
+      "poster": "https://image.tmdb.org/t/p/w500/8PxUhW78Oy4DWZNRyUkKYmhGUaH.jpg",
+      "description": "A documentary about the corrupt health care system in The United States whose main goal is to make profit even if it means losing people’s lives. \"The more people you deny health insurance, the more money we make\" is the business model for health care providers in America.",
+      "releaseInfo": "2007",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0317910",
+      "type": "movie",
+      "name": "The Fog of War",
+      "poster": "https://image.tmdb.org/t/p/w500/m1dEnkrdJGBSLeAyJepuGrU9sNI.jpg",
+      "description": "Former corporate whiz kid Robert McNamara was the controversial Secretary of Defense in the Kennedy and Johnson administrations, during the height of the Vietnam War. Augmented by archival footage and cabinet conversation recordings, Errol Morris gives the conflicted McNamara a platform on which he attempts to confront his and the U.S. government's actions in Southeast Asia in light of the horrors of modern warfare, the end of ideology and the punitive judgment of history.",
+      "releaseInfo": "2003",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt3165608",
+      "type": "movie",
+      "name": "Justin Bieber's Believe",
+      "poster": "https://image.tmdb.org/t/p/w500/WxwzHNSumoYLP15QppvomGJJYr.jpg",
+      "description": "A backstage and on-stage look at Justin Bieber during his rise to super stardom.",
+      "releaseInfo": "2013",
+      "imdbRating": "1.6"
+    },
+    {
+      "id": "tt33022710",
+      "type": "movie",
+      "name": "Ocean with David Attenborough",
+      "poster": "https://image.tmdb.org/t/p/w500/oAKzcqUCP3EK7rgAx9Jj8Futv8O.jpg",
+      "description": "David Attenborough takes viewers on a breathtaking journey showing there is nowhere more vital for our survival, more full of life, wonder, or surprise, than the ocean. Through spectacular sequences featuring coral reefs, kelp forests and the open ocean, Attenborough shares why a healthy ocean keeps the entire planet stable and flourishing.",
+      "releaseInfo": "2025",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt15085794",
+      "type": "movie",
+      "name": "Untold: Deal with the Devil",
+      "poster": "https://image.tmdb.org/t/p/w500/gjjM0z1tRY5S4KjxXVNp7BRTOxG.jpg",
+      "description": "Christy Martin broke boundaries and noses as she rose in the boxing world, but her public persona belied personal demons, abuse and a threat on her life.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt21098288",
+      "type": "movie",
+      "name": "Marvel Studios Assembled: The Making of Doctor Strange in the Multiverse of Madness",
+      "poster": "https://image.tmdb.org/t/p/w500/eIzPe62s12uHsIPhGWY1yp68DY9.jpg",
+      "description": "Join visionary director Sam Raimi and the cast of the film as they recount their experiences bringing Marvel’s darkest story to life.  From world-building to universe-building, hear first hand accounts from the cast and crew on what it took to design, create and make each universe unique and believable.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt39163347",
+      "type": "movie",
+      "name": "Once Upon a Time in Harlem",
+      "poster": "https://image.tmdb.org/t/p/w500/9eukk5gby8NZCwraiC7mloZmasP.jpg",
+      "description": "A decade after his death, genre-defying filmmaker William Greaves has one last trick up his sleeve with what he considered the most important event he captured on film: a 1972 party he engineered with the living luminaries of the Harlem Renaissance.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt10741846",
+      "type": "movie",
+      "name": "Rita Moreno: Just a Girl Who Decided to Go for It",
+      "poster": "https://image.tmdb.org/t/p/w500/gWZsBiQtmxN94hXdXfo0PfMMJzT.jpg",
+      "description": "Rita Moreno defied both her humble upbringing and relentless racism to become one of a select group who have won an Emmy, Grammy, Oscar and Tony Award. Over a seventy year career, she has paved the way for Hispanic-American performers by refusing to be pigeonholed into one-dimensional stereotypes.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0102015",
+      "type": "movie",
+      "name": "Hearts of Darkness: A Filmmaker's Apocalypse",
+      "poster": "https://image.tmdb.org/t/p/w500/nVMCtL3r2nj4fySihDDvamaVkfx.jpg",
+      "description": "A chronicle of the production problems — including bad weather, actors' health, war near the filming locations, and more — which plagued the filming of Apocalypse Now, increasing costs and nearly destroying the life and career of Francis Ford Coppola.",
+      "releaseInfo": "1991",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt5275892",
+      "type": "movie",
+      "name": "O.J.: Made in America",
+      "poster": "https://image.tmdb.org/t/p/w500/nFmg2G4IJ0x9mALXkYFN8Gw0Dw5.jpg",
+      "description": "A chronicle of the rise and fall of O.J. Simpson, whose high-profile murder trial exposed the extent of American racial tensions, revealing a fractured and divided nation.",
+      "releaseInfo": "2016",
+      "imdbRating": "8.9"
+    },
+    {
+      "id": "tt0416716",
+      "type": "movie",
+      "name": "Empire of Dreams: The Story of the Star Wars Trilogy",
+      "poster": "https://image.tmdb.org/t/p/w500/xq0MPT1lLxfznTRaAbInxWT2wfh.jpg",
+      "description": "From the earliest versions of the script to the blockbuster debuts, explore the creation of the Star Wars Trilogy.",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt13374694",
+      "type": "movie",
+      "name": "The Story of Everything",
+      "poster": "https://image.tmdb.org/t/p/w500/vajGff87GT6JfCi45K4bPquLbom.jpg",
+      "description": "A cinematic exploration of the cosmos that reveals the hidden hand behind our universe. From the precise laws that govern the stars to the intricate patterns found in every living cell, the film traces evidence of intentional design throughout nature. Whether examining distant star-forming clouds or the spiral structure of DNA, we discover a consistent signature woven into the fabric of existence.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.6"
+    },
+    {
+      "id": "tt37108970",
+      "type": "movie",
+      "name": "Always Lalisa",
+      "poster": "https://image.tmdb.org/t/p/w500/o2s3QoaBQCbGQd72d7dgLbuJE0z.jpg",
+      "description": "Đằng sau ánh hào quang của một siêu sao toàn cầu là hành trình đi tìm chính mình.  Always Lalisa đưa khán giả bước vào một năm đặc biệt trong cuộc đời LISA – khi cô tạm rời Blackpink để lần đầu tiên thực sự bước đi trên con đường solo, đối diện với những câu hỏi chưa từng có lời giải: Nếu không có Blackpink, LISA là ai? Và cô muốn trở thành ai?  Từ những khoảnh khắc trong phòng thu khi cô tạo nên album solo đầu tay Alter Ego, đến bước ngoặt diễn xuất trong The White Lotus và màn trình diễn solo tại Coachella 2025, bộ phim hé lộ hành trình phía sau những sân khấu rực rỡ – nơi LISA phải đối mặt với áp lực, sự kỳ vọng và ánh nhìn không ngừng của thế giới.  Sinh ra tại Thái Lan, rời quê nhà từ năm 14 tuổi để theo đuổi giấc mơ K-pop tại Hàn Quốc, LISA đã đi một chặng đường dài để trở thành biểu tượng toàn cầu. Nhưng khi tự mình bước ra khỏi vùng an toàn, cô phải học cách viết lại câu chuyện của chính mình – bằng âm nhạc, bằng những lựa chọn táo bạo và bằng chính con người thật của mình.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt31037863",
+      "type": "movie",
+      "name": "A Hero's Journey: The Making of Percy Jackson and the Olympians",
+      "poster": "https://image.tmdb.org/t/p/w500/mHbiXDWetNGTeWGJRXwSRJBDVqM.jpg",
+      "description": "Alongside a passionate cast and crew, follow Walker Scobell, Leah Sava Jeffries and Aryan Simhadri as they step into worlds fit for gods, battle unforgettable creatures, and perform legendary stunts.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt5929776",
+      "type": "movie",
+      "name": "Trước Trận Lụt",
+      "poster": "https://image.tmdb.org/t/p/w500/2fFTLaLbm8Ak7JBSYQ8Mb3jcFx9.jpg",
+      "description": "Xem xét biến đổi khí hậu ảnh hưởng như thế nào đến môi trường của chúng ta và xã hội có thể làm gì để ngăn chặn sự diệt vong của các loài, hệ sinh thái và cộng đồng bản địa có nguy cơ tuyệt chủng trên khắp hành tinh.",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt3088036",
+      "type": "movie",
+      "name": "No Half Measures: Creating the Final Season of Breaking Bad",
+      "poster": "https://image.tmdb.org/t/p/w500/uI6dU5hbhskkgA7TQL0qq74ALjR.jpg",
+      "description": "A documentary about the making of season five of the acclaimed AMC series Breaking Bad.",
+      "releaseInfo": "2013",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt21860836",
+      "type": "movie",
+      "name": "Obi-Wan Kenobi: Sự Trở Lại Của Jedi",
+      "poster": "https://image.tmdb.org/t/p/w500/vQGgvXjoMZf8x1m3BHsMxVXPyck.jpg",
+      "description": "This special explores the return of Obi-Wan Kenobi and Anakin Skywalker to the screen, as well as Ewan McGregor and Hayden Christensen to their classic roles. Director Deborah Chow leads the cast and crew as they create new heroes and villains that live alongside new incarnations of beloved Star Wars characters, and an epic story that dramatically bridges the saga films.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt2113683",
+      "type": "movie",
+      "name": "I Know That Voice",
+      "poster": "https://image.tmdb.org/t/p/w500/y5aSllFoF11fVu945IUZtR4h37l.jpg",
+      "description": "Filmmaker Lawrence Shapiro discusses voice-over acting with the talented people behind the characters.",
+      "releaseInfo": "2014",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt28240284",
+      "type": "movie",
+      "name": "To End All War: Oppenheimer & the Atomic Bomb",
+      "poster": "https://image.tmdb.org/t/p/w500/xwkYWcs8aypUtk3xDRUh0ndo4GA.jpg",
+      "description": "Explore how one man's relentless drive and invention of the atomic bomb changed the nature of war forever, led to the deaths of hundreds of thousands of people and unleashed mass hysteria.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt2014338",
+      "type": "movie",
+      "name": "Side by Side",
+      "poster": "https://image.tmdb.org/t/p/w500/qeeQ7rfTAXNYh4EqqdolFLkNwKM.jpg",
+      "description": "Since the invention of cinema, the standard format for recording moving images has been film. Over the past two decades, a new form of digital filmmaking has emerged, creating a groundbreaking evolution in the medium. Keanu Reeves explores the development of cinema and the impact of digital filmmaking via in-depth interviews with Hollywood masters, such as James Cameron, David Fincher, David Lynch, Christopher Nolan, Martin Scorsese, George Lucas, Steven Soderbergh, and many more.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt1239460",
+      "type": "movie",
+      "name": "Thank You, Mr. President: Helen Thomas at the White House",
+      "poster": "https://image.tmdb.org/t/p/w500/rjJhXFH82LZPuXQiXkEExRe0G1g.jpg",
+      "description": "This documentary profiles iconic journalist Helen Thomas who has held a front-row seat at White House press conferences for more than 60 years.",
+      "releaseInfo": "2008",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt1159961",
+      "type": "movie",
+      "name": "Waking Sleeping Beauty",
+      "poster": "https://image.tmdb.org/t/p/w500/hywGLq5tMOuKwXfOhYUzoqNNAnU.jpg",
+      "description": "By the mid-1980s, the fabled animation studios of Walt Disney had fallen on hard times. The artists were polarized between newcomers hungry to innovate and old timers not yet ready to relinquish control. These conditions produced a series of box-office flops and pessimistic forecasts: maybe the best days of animation were over. Maybe the public didn't care. Only a miracle or a magic spell could produce a happy ending. Waking Sleeping Beauty is no fairy tale. It's the true story of how Disney regained its magic with a staggering output of hits - \"Little Mermaid,\" \"Beauty and the Beast ,\" \"Aladdin,\" \"The Lion King,\" and more - over a 10-year period.",
+      "releaseInfo": "2010",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt1510985",
+      "type": "movie",
+      "name": "Never Sleep Again: The Elm Street Legacy",
+      "poster": "https://image.tmdb.org/t/p/w500/wjo0erw7vqzI3gGfbapCkZjxehV.jpg",
+      "description": "For decades, Freddy Krueger has slashed his way through the dreams of countless youngsters, scaring up over half a billion dollars at the box office across eight terrifying, spectacular films.",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt34570789",
+      "type": "movie",
+      "name": "Marvel Studios Assembled: The Making of Deadpool & Wolverine",
+      "poster": "https://image.tmdb.org/t/p/w500/3dQyDFxTY6o3v67ncYCExog6aPH.jpg",
+      "description": "Hugh Jackman, Ryan Reynolds, and director Shawn Levy sit down and spill the proverbial beans about how \"Deadpool & Wolverine\" was conceived, carried to term, and then birthed.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt9883832",
+      "type": "movie",
+      "name": "Moonage Daydream",
+      "poster": "https://image.tmdb.org/t/p/w500/xr4EYd4WHr3Z6MXIYR3tEzP6yuT.jpg",
+      "description": "A cinematic odyssey featuring never-before-seen footage exploring David Bowie's creative and musical journey.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt43676563",
+      "type": "movie",
+      "name": "Novak Djokovic: The Wolf in Winter",
+      "poster": "https://image.tmdb.org/t/p/w500/4VvaFy9Z5C879akw3XJ31XK4lWO.jpg",
+      "description": "He's conquered every title in tennis, including an Olympic gold. So why is Novak Djokovic still playing? The Wolf in Winter embeds with the greatest tennis player of all time as he returned to the Australian Open in 2025, capturing the obsession, the preparation, and the fire that won't go out even when there's nothing left to prove.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt6322922",
+      "type": "movie",
+      "name": "An Inconvenient Sequel: Truth to Power",
+      "poster": "https://image.tmdb.org/t/p/w500/2WauUg4DcUxng5nwhisu7UFZq4Z.jpg",
+      "description": "A decade after An Inconvenient Truth brought climate change into the heart of popular culture comes the riveting and rousing follow-up that shows just how close we are to a real energy revolution. Vice President Al Gore continues his tireless fight, traveling around the world training an army of climate champions and influencing international climate policy. Cameras follow him behind the scenes—in moments private and public, funny and poignant—as he pursues the empowering notion that while the stakes have never been higher, the perils of climate change can be overcome with human ingenuity and passion.",
+      "releaseInfo": "2017",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt32150684",
+      "type": "movie",
+      "name": "Liza: A Truly Terrific Absolutely True Story",
+      "poster": "https://image.tmdb.org/t/p/w500/xQG9oxaSe7BVOIlp4MvAgqyGW7p.jpg",
+      "description": "Rich with archival gems and Liza Minnelli’s own point of view, Bruce David Klein's luminous documentary celebrates a young entertainer full of boundless raw talent and the deep, creative relationships with her mentors and influences.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
+    },
+    {
       "id": "tt1587707",
       "type": "movie",
       "name": "Exit Through the Gift Shop",
@@ -862,22 +782,93 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt0296503",
+      "id": "tt3146022",
       "type": "movie",
-      "name": "America: A Tribute to Heroes",
-      "poster": "https://image.tmdb.org/t/p/w500/eesmzTB7mrJhuTOeJ6gSYT6b4aC.jpg",
-      "description": "A benefit concert and telethon organized by George Clooney and broadcast uninterrupted and commercial-free by the four major television networks just 10 days after the September 11, 2001 attacks on the World Trade Center and The Pentagon to raise money for the victims and their families,",
-      "releaseInfo": "2001",
-      "imdbRating": "6.7"
+      "name": "Be Natural: The Untold Story of Alice Guy-Blaché",
+      "poster": "https://image.tmdb.org/t/p/w500/o5fz4qNgI5nfDirf6UcX0SpAG6T.jpg",
+      "description": "The epic life story of Alice Guy-Blaché (1873–1968), a French screenwriter, director and producer, true pioneer of cinema, the first person who made a narrative fiction film; author of hundreds of movies, but banished from history books. Ignored and forgotten. At last remembered.",
+      "releaseInfo": "2018"
     },
     {
-      "id": "tt0297144",
+      "id": "tt34966650",
       "type": "movie",
-      "name": "Con Tàu Ma",
-      "poster": "https://image.tmdb.org/t/p/w500/aSht7L9Mnr1zc4hDJTOwPuTfnV8.jpg",
-      "description": "With a team of the world's foremost historic and marine experts as well as friend Bill Paxton, James Cameron embarks on an unscripted adventure back to the wreck of the Titanic where nearly 1,500 souls lost their lives almost a century ago.",
-      "releaseInfo": "2003",
-      "imdbRating": "6.8"
+      "name": "It's Never Over, Jeff Buckley",
+      "poster": "https://image.tmdb.org/t/p/w500/rrKe8bC6UKFKvfZHvbwA9Bq5hkR.jpg",
+      "description": "Rising musician Jeff Buckley had only released one album when he died suddenly in 1997. Now, never-before-seen footage, exclusive voice messages, and accounts from those closest to him offer a portrait of the captivating singer.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt14512538",
+      "type": "movie",
+      "name": "Roadrunner: Một bộ phim về Anthony Bourdain",
+      "poster": "https://image.tmdb.org/t/p/w500/fSIxSilGIoo9x4OZbzxT1QJ9B5e.jpg",
+      "description": "Bộ phim tài liệu này xoay quanh cuộc đời của biểu tượng ẩm thực Anthony Bourdain, đồng thời khám phá cá tính phóng khoáng cùng tinh thần phiêu lưu mạo hiểm của ông.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt15346636",
+      "type": "movie",
+      "name": "Being James Bond",
+      "poster": "https://image.tmdb.org/t/p/w500/kKG9gieki5wgEcVXLfnX1lbOcrO.jpg",
+      "description": "Daniel Craig candidly reflects on his 15 year adventure as James Bond. Including never-before-seen archival footage from Casino Royale to the upcoming 25th film No Time To Die, Craig shares his personal memories in conversation with 007 producers, Michael G Wilson and Barbara Broccoli.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt3766424",
+      "type": "movie",
+      "name": "Jackass Presents: Bad Grandpa .5",
+      "poster": "https://image.tmdb.org/t/p/w500/4FBfykfsiFHp3EPlG1rH7S5XwF3.jpg",
+      "description": "Bad Grandpa .5 gives you a whole new perspective on the world of Irving Zisman with bonus scenes and pranks also featuring Spike Jonze as \"Gloria\" and Catherine Keener as Irving's wife \"Ellie\", plus a look at the evolution of Johnny Knoxville's naughty alter-ego, the makeup effects, and a behind-the-scenes peek at the idiocy it takes to make a hidden camera movie in public.",
+      "releaseInfo": "2014",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt1333667",
+      "type": "movie",
+      "name": "When You're Strange",
+      "poster": "https://image.tmdb.org/t/p/w500/yd5X8f1mt13ETAWLI7dp0MEEZLL.jpg",
+      "description": "The creative chemistry of four brilliant artists —drummer John Densmore, guitarist Robby Kreiger, keyboardist Ray Manzarek and singer Jim Morrison— made The Doors one of America's most iconic and influential rock bands. Using footage shot between their formation in 1965 and Morrison's death in 1971, it follows the band from the corridors of UCLA's film school, where Manzarek and Morrison met, to the stages of sold-out arenas.",
+      "releaseInfo": "2010",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt1152758",
+      "type": "movie",
+      "name": "Dear Zachary: A Letter to a Son About His Father",
+      "poster": "https://image.tmdb.org/t/p/w500/yYVHGe7U55Ojx11y5A82phPpCHv.jpg",
+      "description": "In 2001, Andrew Bagby, a medical resident, is murdered not long after breaking up with his girlfriend. Soon after, when she announces she's pregnant, one of Andrew's many close friends, Kurt Kuenne, begins this film, a gift to the child.",
+      "releaseInfo": "2008",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt36367119",
+      "type": "movie",
+      "name": "Sea Lions of the Galapagos",
+      "poster": "https://image.tmdb.org/t/p/w500/mvL8P5lTIlrNdi20xQKZgez1NAP.jpg",
+      "description": "Follow Leo, a handsome sea lion pup who's learning how to navigate life alongside his mother, Luna.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt12144858",
+      "type": "movie",
+      "name": "One World: Together at Home",
+      "poster": "https://image.tmdb.org/t/p/w500/xTgE5tbXTK6loONkHn1Reh8keJ6.jpg",
+      "description": "A global broadcast & digital special organized by Global Citizen and the World Health Organization featuring comedians, musicians, and actors to raise funds in support of front line health workers in the global response to COVID-19.",
+      "releaseInfo": "2020",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt7363336",
+      "type": "movie",
+      "name": "Nothing Like a Dame",
+      "poster": "https://image.tmdb.org/t/p/w500/97Sa893QJNfT5WGkewPzBv3usfK.jpg",
+      "description": "BBC Arena's documentary on the Dames of British Theatre and film featuring Maggie Smith, Eileen Atkins, Judi Dench and Joan Plowright on screen together for the first time as they reminisce over a long summer weekend in a house Joan once shared with Sir Laurence Olivier.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt6238896",
@@ -889,13 +880,22 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt34570789",
+      "id": "tt11151792",
       "type": "movie",
-      "name": "Marvel Studios Assembled: The Making of Deadpool & Wolverine",
-      "poster": "https://image.tmdb.org/t/p/w500/3dQyDFxTY6o3v67ncYCExog6aPH.jpg",
-      "description": "Hugh Jackman, Ryan Reynolds, and director Shawn Levy sit down and spill the proverbial beans about how \"Deadpool & Wolverine\" was conceived, carried to term, and then birthed.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.7"
+      "name": "Hậu trường El Camino: Phim hậu bản của \"Tập làm người xấu\"",
+      "poster": "https://image.tmdb.org/t/p/w500/2BcQ0ZScTBj3sihSQkV1SXYHqdU.jpg",
+      "description": "Aaron Paul, Vince Gilligan và các diễn viên phụ, nhà sản xuất cùng đoàn làm phim chia sẻ những câu chuyện và cảnh quay trong quá trình thực hiện \"El Camino\".",
+      "releaseInfo": "2019",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0846789",
+      "type": "movie",
+      "name": "The Secret",
+      "poster": "https://image.tmdb.org/t/p/w500/yDpyYUrVAgyWYADeYbGY4vWKjZV.jpg",
+      "description": "Interviews with leading authors, philosophers and scientists, with an in-depth discussion of the Law of Attraction. The audience is shown how they can learn and use 'The Secret' in their everyday lives.",
+      "releaseInfo": "2006",
+      "imdbRating": "5.6"
     }
   ]
 }
