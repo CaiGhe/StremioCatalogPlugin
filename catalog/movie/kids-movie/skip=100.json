@@ -1,42 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0103639",
-      "type": "movie",
-      "name": "Aladdin và Cây Đèn Thần",
-      "poster": "https://image.tmdb.org/t/p/w500/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg",
-      "description": "Aladdin là bộ phim hoạt hình dựa theo câu chuyện trong Ngàn lẻ một đêm. Bộ phim kể về Aladdin, một thanh niên vô gia cư sống lang thang bên đường phố Agrabah. vô tình có được cây đèn thần kỳ diệu. Nhờ có vị thần đèn vui tính, Aladdin từ một kẻ mồ côi, lang thang đã có tất cả nhưng gì anh mơ ước như của cải và cô công chúa xinh đẹp. Nhưng một tên phù thủy gian ác đang âm mưu phá hoại cuộc sống của Aladdin bằng cách chiếm đoạt lại cây đèn thần này, và bắt công chúa người nah yêu đi. Aladdin sẽ phải làm gì đây?",
-      "releaseInfo": "1992",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt21692408",
-      "type": "movie",
-      "name": "Kung Fu Panda 4",
-      "poster": "https://image.tmdb.org/t/p/w500/7quq3UOaaB0qNM7TMGMEqqghLck.jpg",
-      "description": "Sau khi Po được chọn trở thành Thủ lĩnh tinh thần của Thung lũng Bình Yên, Po cần tìm và huấn luyện một Chiến binh Rồng mới, trong khi đó một mụ phù thủy độc ác lên kế hoạch triệu hồi lại tất cả những kẻ phản diện mà Po đã đánh bại về cõi linh hồn.",
-      "releaseInfo": "2024",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt7979580",
-      "type": "movie",
-      "name": "Nhà Mitchell đối đầu với máy móc",
-      "poster": "https://image.tmdb.org/t/p/w500/xhcxxzRVcxBFrME3fEgkbRwkFTu.jpg",
-      "description": "Cuộc hủy diệt của robot đã ngăn cản chuyến phượt xuyên quốc gia của họ. Giờ đây, chỉ có nhà Mitchell – gia đình kỳ lạ nhất thế giới – mới có thể giải cứu loài người.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt1217209",
-      "type": "movie",
-      "name": "Công Chúa Tóc Xù",
-      "poster": "https://image.tmdb.org/t/p/w500/iexNj6uxbTG0zz6TLuzwKetFxr7.jpg",
-      "description": "Công Chúa Tóc Xù xoay quanh nhân vật chính công chúa Merida. Từ nhỏ cô đã tỏ ra là người ngang bướng không thích những nề nếp chốn cung đình. Một ngày, hoàng hậu tổ chức kén phò mã cho Merida. Không chấp nhận sự sắp đặt Merida đã bỏ vương quốc ra đi. Trên đường đi cuộc gặp gỡ định mệnh với mụ phù thủy già đã đưa cô vào những cuộc phiêu lưu đầy hiểm nguy. Trong phim, Brave được đánh giá cao ở khía cạnh nhân văn, đề cao tình cảm gia đình, lòng quả cảm. Thông qua hình ảnh cô công chúa Merida bướng bỉnh người xem liên tưởng tới những cô bé, cậu bé tuổi teen bướng bỉnh mà mình đã gặp đâu đó, với tạo hình nhân vật khá đặc sắc ngộ nghĩnh Brave đã làm thỏa mãn sự háo hức của các Fan nhí. Bên cạnh đó những nhạc khúc Scotlen đã tạo ra điểm nhấn đặc biệt cho phim.",
-      "releaseInfo": "2012",
-      "imdbRating": "7.1"
-    },
-    {
       "id": "tt12801262",
       "type": "movie",
       "name": "Mùa Hè Của Luca",
@@ -44,15 +8,6 @@
       "description": "Lấy bối cảnh thành phố biển Riviera xinh đẹp ở nước Ý thơ mộng, bộ phim Luca kể về câu chuyện trưởng thành của một câu bé cùng với những trải nghiệm mùa hè đáng nhớ với tất cả những nét đặc trưng của nước Ý như kem gelato, mỳ pasta và những chuyến du ngoạn thị trấn trên chiếc xe tay ga. Cậu bé Luca tận hưởng niềm vui bất tận của mùa hè cùng với người bạn thân thiết mới quen, tuy nhiên tình bạn đẹp đẽ này có phần bấp bênh khi Luca phát hiện ra một bí mật động trời: người bạn ấy là một sinh vật sống ở dưới đáy đại dương.",
       "releaseInfo": "2021",
       "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0438097",
-      "type": "movie",
-      "name": "Kỷ Băng Hà: Băng Tan",
-      "poster": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
-      "description": "Sau thành công của Ice Age phần 1, trong Ice Age 2: The Meltdown, nhóm bạn Diego, Manny và Sid lại tái ngộ với khán giả khi khối băng chuẩn bị tan chảy ra và nó sẽ tàn phá cả thung lũng. Tình thế trở nên nguy hiểm hơn khi câu chuyện giờ đây xuất hiện thêm 2 sinh vật biển lúc nào cũng rình rập dưới làn nước lạnh lẽo. Ba người bạn của chúng ta phải hợp sức với nhau để giúp mọi người tránh khỏi thảm họa này. Liệu những người anh hùng của chúng ta có tới đích an toàn? Liệu Manny và Ellie có tìm được tình yêu đích thực với nhau? Liệu chú sóc Scrat có giành được quả đầu cho mình? Liệu Diego có chiến thắng nỗi sợ hãi của một chú hổ không biết bơi? Liệu Sid có được tôn trọng đúng mực?",
-      "releaseInfo": "2006",
-      "imdbRating": "6.8"
     },
     {
       "id": "tt0892791",
@@ -64,85 +19,22 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt0043274",
+      "id": "tt11832046",
       "type": "movie",
-      "name": "Alice ở Xứ Sở Thần Tiên",
-      "poster": "https://image.tmdb.org/t/p/w500/20cvfwfaFqNbe9Fc3VEHJuPRxmn.jpg",
-      "description": "Phim Alice Ở Xứ Sở Thần Tiên là phiên bản hoạt hình của câu chuyện Lewis Carrolls childrens. Trong phim online này, Alice trở nên buồn chán và suy nghĩ của mình bắt đầu đi lang thang. Cô nhìn thấy một con thỏ trắng dường như là vội vàng. Cô đuổi theo nó vào cái hang của nó và sau đó một loạt kỳ lạ nhất của cuộc phiêu lưu bắt đầu...",
-      "releaseInfo": "1951",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt0479952",
-      "type": "movie",
-      "name": "Madagascar 2: Tẩu Thoát Đến Châu Phi",
-      "poster": "https://image.tmdb.org/t/p/w500/n46ARRQfpT1GsglYlWFGNAJmQYU.jpg",
-      "description": "Thoát khỏi Madagascar, bộ tứ kỳ khôi lại mắc kẹt ở châu Phi với một rừng rắc rối: bị trục suất, thất tình, gặp kỳ phùng địch thủ và suýt làm mồi cho núi lửa...",
-      "releaseInfo": "2008",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt0413267",
-      "type": "movie",
-      "name": "Shrek 3",
-      "poster": "https://image.tmdb.org/t/p/w500/n4SexGGQzI26E269tfpa80MZaGV.jpg",
-      "description": "Nội dung “Shrek 3” nói về Shrek sau khi đã yên vị phò mã bên nàng công chúa Fiona (đã không còn xinh đẹp). Anh nghiêm túc nhận ra và gánh vác những trách nhiệm mới mà cuộc sống mang lại: trách nhiệm của một vị vua trong tương lai và trách nhiệm của người chồng chăm lo cho cuộc sống gia đình. Đức vua Harold, trong lốt một chú ếch, lâm trọng bệnh và qua đời, để lại cho Shrek trọng trách gánh vác giang sơn, Shrek tự nhận thấy mình không thể làm được một vị vua tài giỏi, đã một mực từ chối trách nhiệm. Nhưng sự đời thật khó biết đến chữ “ngờ”… Tiếp nối nội dung của câu chuyện ở phần 1 và 2, Shrek 3 đưa khán giả theo chân những nhân vật cổ tích tham gia một chuyến phiêu lưu mới không ít những tình huống dở khóc dở cười. Bộ phim đã đạt được nhiều đề cử danh giá cho phim hoạt hình xuất sắc nhất ở các giải thưởng lớn như Kid’s Choice Award hay BAFTA Award.",
-      "releaseInfo": "2007",
+      "name": "PAW Patrol: Đội Đặc Nhiệm Siêu Đẳng",
+      "poster": "https://image.tmdb.org/t/p/w500/hyEJ4iaSl4zqH2VcDaZp0kP3jHC.jpg",
+      "description": "PAW Patrol đang chuẩn bị… lần đầu tiên phiêu lưu màn ảnh rộng! Khi địch thủ của họ, Humdinger, trở thành thị trưởng của Thành phố Adventure kế cận và bắt đầu gieo tai họa, Ryder và các chú chó anh hùng vận hết sức mạnh để thực hiện nhiệm vụ thách thức nhất trong sự nghiệp PAW Patrol của mình. Trong nhiệm vụ này, họ đã tìm sự giúp đỡ nơi đồng minh mới, chú chó chồn Liberty khôn khéo, và cùng nhau, đội PAW Patrol chiến đấu để giải cứu các công dân ở Thành phố Adventure! Liệu đội PAW Patrol có thể cứu được thành phố trước khi quá muộn? Xét cho cùng, đâu thành phố nào quá lớn, đâu chú chó nào quá nhỏ?",
+      "releaseInfo": "2021",
       "imdbRating": "6.1"
     },
     {
-      "id": "tt0133240",
+      "id": "tt1217209",
       "type": "movie",
-      "name": "Hành Tinh Châu Báu",
-      "poster": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
-      "description": "When space galleon cabin boy Jim Hawkins discovers a map to an intergalactic \"loot of a thousand worlds,\" a cyborg cook named John Silver teaches him to battle supernovas and space storms on their journey to find treasure.",
-      "releaseInfo": "2002",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt3606756",
-      "type": "movie",
-      "name": "Gia Đình Siêu Nhân 2",
-      "poster": "https://image.tmdb.org/t/p/w500/cpieGMvmBOvjfMX69PkAM4PuW2X.jpg",
-      "description": "Gia đình siêu nhân 2 kể về những cuộc phiêu lưu của gia đình siêu nhân Incredible khi họ tiếp tục đối đầu với những xáo trộn mới trong cuộc sống. Người vợ Helen sẽ ra ngoài giải cứu thế giới còn Mr. Incredible phải ở nhà trông con. Phải xử lý bài tập toán của con trai, giải quyết chuyện hẹn hò cho con gái và nhất là chăm sóc cậu con út có siêu năng lực mạnh nhất nhà, quý ngài siêu anh hùng phải giải quyết sao đây?",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt1231580",
-      "type": "movie",
-      "name": "Sóc Siêu Quậy 2",
-      "poster": "https://image.tmdb.org/t/p/w500/3CGyuasZiDYn9w5kydXRBJB0X1G.jpg",
-      "description": "Alvin and the Chipmunks 2 là một bộ phim hoạt hình hài hành động Mỹ 2009 của đạo diễn Betty Thomas. Phim được viết bởi Jon Vitti, Jonathan Aibel và Glenn Berger, được phát hành bởi Twentieth Century Fox và được sản xuất bởi Fox 2000 Pictures, Regency Enterprises và Bagdasarian Company.",
-      "releaseInfo": "2009",
-      "imdbRating": "4.6"
-    },
-    {
-      "id": "tt8115900",
-      "type": "movie",
-      "name": "Những Kẻ Xấu Xa",
-      "poster": "https://image.tmdb.org/t/p/w500/z7UYsomjqjySbPVVYzIcQZFDGKo.jpg",
-      "description": "Năm nhân vật phản diện khét tiếng, những người đã dành cả cuộc đời cùng nhau để thực hiện những vụ cướp lớn, mệt mỏi với cuộc sống tội ác và quyết định sống cuộc đời của họ như những lực lượng lương thiện",
-      "releaseInfo": "2022",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt0120131",
-      "type": "movie",
-      "name": "Vua Sư Tử 2: Niềm Kiêu Hãnh Của Simba",
-      "poster": "https://image.tmdb.org/t/p/w500/sWR1x6UCMCGN9xEf8RGhPS934X0.jpg",
-      "description": "Ở đoạn cuối của phần 1, Simba đánh bại ông chú Scar độc ác, đồng thời giành lại ngai vàng ở vùng đất Pride Land. Sau khi lên ngôi vua, Simba và hoàng hậu Nala có một cô con gái tên Kiara. Khi trưởng thành, Kiara kết bạn với Kovu, hậu duệ của một nhóm sư tử từng bị Simba trục xuất khỏi vương quốc vì tội trung thành với Scar. Sau một lần suýt bị nuốt chửng bởi đàn cá sấu, chúng trở nên vô cùng thân thiết. Zira, mẹ của Kovu, từ lâu đã ấp ủ ý định báo thù cho Scar nên huấn luyện để Kovu trở thành một sát thủ...",
-      "releaseInfo": "1998",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt0397892",
-      "type": "movie",
-      "name": "Tia Chớp",
-      "poster": "https://image.tmdb.org/t/p/w500/y7LhJRCq8lwd4wsM3TB35RNImgI.jpg",
-      "description": "Đối với Bolt - chú chó siêu phàm, thì ngày nào cũng tràn đầy những cuộc phiêu lưu, nguy hiểm và bất ngờ. Thế nhưng tất cả những điều đó chỉ xảy ra đằng sau ống kính máy quay.  Cho đến một ngày, siêu sao truyền hình tình cờ bị vận chuyển từ sân khấu Hollywood tới thành phố New York, nơi cậu bắt đầu cuộc phiêu lưu lớn nhất - một cuộc hành trình xuyên đất nước trong cuộc đời thực để trở về với người chủ - bạn diễn của mình là Penny.",
-      "releaseInfo": "2008",
-      "imdbRating": "6.8"
+      "name": "Công Chúa Tóc Xù",
+      "poster": "https://image.tmdb.org/t/p/w500/iexNj6uxbTG0zz6TLuzwKetFxr7.jpg",
+      "description": "Công Chúa Tóc Xù xoay quanh nhân vật chính công chúa Merida. Từ nhỏ cô đã tỏ ra là người ngang bướng không thích những nề nếp chốn cung đình. Một ngày, hoàng hậu tổ chức kén phò mã cho Merida. Không chấp nhận sự sắp đặt Merida đã bỏ vương quốc ra đi. Trên đường đi cuộc gặp gỡ định mệnh với mụ phù thủy già đã đưa cô vào những cuộc phiêu lưu đầy hiểm nguy. Trong phim, Brave được đánh giá cao ở khía cạnh nhân văn, đề cao tình cảm gia đình, lòng quả cảm. Thông qua hình ảnh cô công chúa Merida bướng bỉnh người xem liên tưởng tới những cô bé, cậu bé tuổi teen bướng bỉnh mà mình đã gặp đâu đó, với tạo hình nhân vật khá đặc sắc ngộ nghĩnh Brave đã làm thỏa mãn sự háo hức của các Fan nhí. Bên cạnh đó những nhạc khúc Scotlen đã tạo ra điểm nhấn đặc biệt cho phim.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt1302011",
@@ -163,6 +55,42 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt0120623",
+      "type": "movie",
+      "name": "Thế Giới Côn Trùng",
+      "poster": "https://image.tmdb.org/t/p/w500/g4fjvdBOGhLHJ4uI2dlhx0MHOgJ.jpg",
+      "description": "Một xóm kiến nọ bị những con châu chấu to xác, đứng đầu là Hopper (Kevin Spacey lồng tiếng) đô hộ. Đàn kiến tội nghiệp phải cống nạp thức ăn cho quân xâm lược hàng năm và coi đây là một nghi lễ bắt buộc phải thực thi nếu muốn sống yên ổn. Một ngày mùa xuân, khi đồ cúng lễ đã được chuẩn bị sẵn sàng, một anh chàng kiến ưa phát minh ra những đồ quái dị tên là Flik (Dave Foley) đã vô tình làm đổ toàn bộ số hạt và rau quả xuống sông. Đàn châu chấu hung hăng xuất hiện và hết sức tức giận khi không thấy thức ăn được dâng lên như mọi khi. Bọn chúng định tấn công đàn kiến nhưng khi rõ sự tình, chúng cho họ một cơ hội chuộc lỗi, gia hạn đến mùa thu phải gom nhặt đủ số đồ lễ. Nhưng Flik lại nghĩ khác, anh ta muốn đàn ...",
+      "releaseInfo": "1998",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0043274",
+      "type": "movie",
+      "name": "Alice ở Xứ Sở Thần Tiên",
+      "poster": "https://image.tmdb.org/t/p/w500/20cvfwfaFqNbe9Fc3VEHJuPRxmn.jpg",
+      "description": "Phim Alice Ở Xứ Sở Thần Tiên là phiên bản hoạt hình của câu chuyện Lewis Carrolls childrens. Trong phim online này, Alice trở nên buồn chán và suy nghĩ của mình bắt đầu đi lang thang. Cô nhìn thấy một con thỏ trắng dường như là vội vàng. Cô đuổi theo nó vào cái hang của nó và sau đó một loạt kỳ lạ nhất của cuộc phiêu lưu bắt đầu...",
+      "releaseInfo": "1951",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0133240",
+      "type": "movie",
+      "name": "Hành Tinh Châu Báu",
+      "poster": "https://image.tmdb.org/t/p/w500/kNhZkR3UNbXfvESQo7mJpOi4tGd.jpg",
+      "description": "When space galleon cabin boy Jim Hawkins discovers a map to an intergalactic \"loot of a thousand worlds,\" a cyborg cook named John Silver teaches him to battle supernovas and space storms on their journey to find treasure.",
+      "releaseInfo": "2002",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt8115900",
+      "type": "movie",
+      "name": "Những Kẻ Xấu Xa",
+      "poster": "https://image.tmdb.org/t/p/w500/z7UYsomjqjySbPVVYzIcQZFDGKo.jpg",
+      "description": "Năm nhân vật phản diện khét tiếng, những người đã dành cả cuộc đời cùng nhau để thực hiện những vụ cướp lớn, mệt mỏi với cuộc sống tội ác và quyết định sống cuộc đời của họ như những lực lượng lương thiện",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9"
+    },
+    {
       "id": "tt15789038",
       "type": "movie",
       "name": "Xứ Sở Các Nguyên Tố",
@@ -172,31 +100,67 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt5848272",
+      "id": "tt1482459",
       "type": "movie",
-      "name": "Ralph Đập Phá: Phá Đảo Thế Giới Ảo",
-      "poster": "https://image.tmdb.org/t/p/w500/BBFGcfkcsKIbu269Wgtcu2lXXP.jpg",
-      "description": "Sáu năm sau phần 1, một sự kiện thay đổi hoàn toàn cuộc sống của đôi bạn thân Ralph và Vanellope. Máy tính đã kết nối wifi, giờ đây họ bắt đầu cuộc phiêu lưu mới trên mạng Internet.  Vì thiết bị trò chơi bị hỏng, anh chàng đập phá Ralph và cô bé Vanellope phải vào thế giới internet để mua đồ mới. Tất nhiên, muốn được như ý thì họ phải làm nhiều việc để kiếm đủ tiền. Cũng chính vì thế mà hai anh em được gặp gỡ và biết được nhiều điều mới lạ cùng một số người bạn vô cùng đặc biệt.",
-      "releaseInfo": "2018",
-      "imdbRating": "7.0"
+      "name": "Thần Lorax",
+      "poster": "https://image.tmdb.org/t/p/w500/dGFVT19gg2CGQ2Kydd9Hh6DrChP.jpg",
+      "description": "Trong bản chuyển thể từ tác phẩm kinh điển của Dr. Seuss này, Thần Lorax sống trong rừng phải ngăn anh chàng thiển cận Once-ler không phá hoại môi trường để kiếm lợi.",
+      "releaseInfo": "2012",
+      "imdbRating": "6.4"
     },
     {
-      "id": "tt8864596",
+      "id": "tt0438097",
       "type": "movie",
-      "name": "Transformers Một",
-      "poster": "https://image.tmdb.org/t/p/w500/dawYxxlMAzEOy3eYuAlKlPk3lcW.jpg",
-      "description": "Câu chuyện về nguồn gốc chưa từng được hé lộ của Optimus Prime và Megatron. Hai nhân vật được biết đến như những kẻ thù truyền kiếp, nhưng cũng từng là những người anh em gắn bó, đã thay đổi vận mệnh của Cybertron mãi mãi.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6"
+      "name": "Kỷ Băng Hà: Băng Tan",
+      "poster": "https://image.tmdb.org/t/p/w500/zDduhCHasKQ9YOTvlOreHem7Wbi.jpg",
+      "description": "Sau thành công của Ice Age phần 1, trong Ice Age 2: The Meltdown, nhóm bạn Diego, Manny và Sid lại tái ngộ với khán giả khi khối băng chuẩn bị tan chảy ra và nó sẽ tàn phá cả thung lũng. Tình thế trở nên nguy hiểm hơn khi câu chuyện giờ đây xuất hiện thêm 2 sinh vật biển lúc nào cũng rình rập dưới làn nước lạnh lẽo. Ba người bạn của chúng ta phải hợp sức với nhau để giúp mọi người tránh khỏi thảm họa này. Liệu những người anh hùng của chúng ta có tới đích an toàn? Liệu Manny và Ellie có tìm được tình yêu đích thực với nhau? Liệu chú sóc Scrat có giành được quả đầu cho mình? Liệu Diego có chiến thắng nỗi sợ hãi của một chú hổ không biết bơi? Liệu Sid có được tôn trọng đúng mực?",
+      "releaseInfo": "2006",
+      "imdbRating": "6.8"
     },
     {
-      "id": "tt0481499",
+      "id": "tt0345950",
       "type": "movie",
-      "name": "Gia Đình Croods",
-      "poster": "https://image.tmdb.org/t/p/w500/rR3OSOBGOSpSeSVHiGdRsSmUxKb.jpg",
-      "description": "Khi trận động đất xóa sổ hang động mình nương náu, gia đình gà mờ thời tiền sử buộc phải bôn ba qua những vùng đất lạ lẫm, mong muốn kiếm tìm mái nhà mới.",
-      "releaseInfo": "2013",
-      "imdbRating": "7.1"
+      "name": "SpongeBob: Chú Bọt Biển Tinh Nghịch",
+      "poster": "https://image.tmdb.org/t/p/w500/1rvzKV1d18EbDVaEd4VDzK3cgnY.jpg",
+      "description": "There's trouble brewing in Bikini Bottom. Someone has stolen King Neptune's crown, and it looks like Mr. Krab, SpongeBob's boss, is the culprit. Though he's just been passed over for the promotion of his dreams, SpongeBob stands by his boss, and along with his best pal Patrick, sets out on a treacherous mission to Shell City to reclaim the crown and save Mr. Krab's life.",
+      "releaseInfo": "2004",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt1979388",
+      "type": "movie",
+      "name": "Chú Khủng Long Tốt Bụng",
+      "poster": "https://image.tmdb.org/t/p/w500/hJ6CTIAmHz5nI6Vph8WQCtWiFiG.jpg",
+      "description": "Điều gì sẽ xảy ra nếu mảnh thiên thạch từng mãi mãi thay đổi cuộc sống trên Trái đất biến mất, và loài khủng long khổng lồ không bao giờ bị tuyệt chủng? Hãng phim hoạt hình Pixar sẽ đưa bạn vào một cuộc phiêu lưu tới thế giới của những con khủng long, nơi mà “cậu bé” khủng long Arlo trở thành người bạn của con người. Trong suốt hành trình đi qua những nơi khắc nghiệt và bí ẩn, Arlo đã học được cách đối đầu với nỗi sợ của mình và phát hiện ra khả năng tiềm ẩn bấy lâu.",
+      "releaseInfo": "2015",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0413267",
+      "type": "movie",
+      "name": "Shrek 3",
+      "poster": "https://image.tmdb.org/t/p/w500/n4SexGGQzI26E269tfpa80MZaGV.jpg",
+      "description": "Nội dung “Shrek 3” nói về Shrek sau khi đã yên vị phò mã bên nàng công chúa Fiona (đã không còn xinh đẹp). Anh nghiêm túc nhận ra và gánh vác những trách nhiệm mới mà cuộc sống mang lại: trách nhiệm của một vị vua trong tương lai và trách nhiệm của người chồng chăm lo cho cuộc sống gia đình. Đức vua Harold, trong lốt một chú ếch, lâm trọng bệnh và qua đời, để lại cho Shrek trọng trách gánh vác giang sơn, Shrek tự nhận thấy mình không thể làm được một vị vua tài giỏi, đã một mực từ chối trách nhiệm. Nhưng sự đời thật khó biết đến chữ “ngờ”… Tiếp nối nội dung của câu chuyện ở phần 1 và 2, Shrek 3 đưa khán giả theo chân những nhân vật cổ tích tham gia một chuyến phiêu lưu mới không ít những tình huống dở khóc dở cười. Bộ phim đã đạt được nhiều đề cử danh giá cho phim hoạt hình xuất sắc nhất ở các giải thưởng lớn như Kid’s Choice Award hay BAFTA Award.",
+      "releaseInfo": "2007",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt3513498",
+      "type": "movie",
+      "name": "Câu Chuyện Lego 2",
+      "poster": "https://image.tmdb.org/t/p/w500/xlFr0GRBCA0yFNQvDmfPBhKc5ns.jpg",
+      "description": "Trong The Lego Movie 2, thần dân xứ sở Lego lại phải đối diện với một kẻ thù khủng đến mức khiến cả Người dơi cũng bó tay chịu trói. Phim lấy bối cảnh ngày tận thế Lego sau khi thế giới bị một con quái vật tàn phá. Cuộc sống của người dân trở nên khó khăn và điêu đứng trừ Emmet. Anh chàng vẫn luôn lạc quan, yêu đời và chào hỏi mọi thành phần dù là đáng sợ nhất.  Song, đây là lúc mối đe dọa mới từ không gian mang tên Lego Duplo xuất hiện và nhăm nhe hủy diệt mọi thứ. Dù được xem là anh hùng của phần phim trước nhưng chàng nam chính của chúng ta vẫn khá vô dụng và phải phụ thuộc vào Lucy hay Batman. Hậu quả là khi kẻ thù đòi giao nộp thủ lĩnh thì tất cả đều bị bắt đi trừ Emmet. Giờ đây, anh chàng buộc phải tự lực cánh sinh để cứu tất cả mọi người. The Lego Movie 2 vẫn sẽ theo phong cách hài bựa đặc trưng với những tình huống hết sức lầy lội cùng dàn nhân vật đông đảo tới từ vô số thương hiệu.",
+      "releaseInfo": "2019",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt0120131",
+      "type": "movie",
+      "name": "Vua Sư Tử 2: Niềm Kiêu Hãnh Của Simba",
+      "poster": "https://image.tmdb.org/t/p/w500/sWR1x6UCMCGN9xEf8RGhPS934X0.jpg",
+      "description": "Ở đoạn cuối của phần 1, Simba đánh bại ông chú Scar độc ác, đồng thời giành lại ngai vàng ở vùng đất Pride Land. Sau khi lên ngôi vua, Simba và hoàng hậu Nala có một cô con gái tên Kiara. Khi trưởng thành, Kiara kết bạn với Kovu, hậu duệ của một nhóm sư tử từng bị Simba trục xuất khỏi vương quốc vì tội trung thành với Scar. Sau một lần suýt bị nuốt chửng bởi đàn cá sấu, chúng trở nên vô cùng thân thiết. Zira, mẹ của Kovu, từ lâu đã ấp ủ ý định báo thù cho Scar nên huấn luyện để Kovu trở thành một sát thủ...",
+      "releaseInfo": "1998",
+      "imdbRating": "6.5"
     },
     {
       "id": "tt0952640",
@@ -217,48 +181,31 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt0345950",
+      "id": "tt7979580",
       "type": "movie",
-      "name": "SpongeBob: Chú Bọt Biển Tinh Nghịch",
-      "poster": "https://image.tmdb.org/t/p/w500/1rvzKV1d18EbDVaEd4VDzK3cgnY.jpg",
-      "description": "There's trouble brewing in Bikini Bottom. Someone has stolen King Neptune's crown, and it looks like Mr. Krab, SpongeBob's boss, is the culprit. Though he's just been passed over for the promotion of his dreams, SpongeBob stands by his boss, and along with his best pal Patrick, sets out on a treacherous mission to Shell City to reclaim the crown and save Mr. Krab's life.",
-      "releaseInfo": "2004",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt2850386",
-      "type": "movie",
-      "name": "Gia Đình Croods: Kỷ Nguyên Mới",
-      "poster": "https://image.tmdb.org/t/p/w500/dSECG3gRhyWEVpfwYdIGzMKiNy3.jpg",
-      "description": "Sinh tồn trong một thế giới tiền sử luôn rình rập hiểm nguy từ đủ loài quái thú hung dữ cho tới thảm họa ngày tận thế, Nhà Croods chưa từng một lần chùn bước. Nhưng giờ đây họ sẽ phải đối mặt với thử thách lớn nhất từ trước tới nay: chung sống với một gia đình khác. Để tìm kiếm một mái nhà an toàn hơn, Nhà Croods bắt đầu hành trình khám phá thế giới tiến tới những vùng đất xa xôi đầy tiềm năng. Một ngày nọ, họ tình cờ lạc vào một nơi yên bình có đầy đủ mọi tiện nghi hiện đại và biệt lập với tường vây bao quanh. Tưởng rằng mọi vấn đề trong cuộc sống sẽ được giải quyết thì Nhà Croods lại phải chấp nhận với sự thật rằng đã có một gia đình khác định cư ở đây đó chính là Nhà Bettermans.",
-      "releaseInfo": "2020",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt43589736",
-      "type": "movie",
-      "name": "Mickey's Home Alone",
-      "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
-      "description": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt1679335",
-      "type": "movie",
-      "name": "Quỷ Lùn Tinh Nghịch",
-      "poster": "https://image.tmdb.org/t/p/w500/yCdfQvI1JdTvilr6ctLU3SvwsrI.jpg",
-      "description": "Quỷ lùn Troll - loài sinh vật sống ôn hoà, yêu nhảy múa, hát ca, nhưng đồng thời là con mồi yêu thích của các Bergen. Bergen vốn là một giống loài xấu xí, không bao giờ biết đến hạnh phúc, và chỉ tìm thấy niềm vui mỗi khi được ăn thịt các Troll. Dưới sự lãnh đạo của nhà vua Peppy, các Troll rốt cuộc cũng thoát khỏi cảnh “nằm trên bàn tiệc”. Bẵng đi 20 năm, vương quốc quỷ lùn quyết định mở bữa đại tiệc để kỷ niệm quãng thời gian an lành, hạnh phúc. Toàn bộ vương quốc, đặc biệt là công chúa Poppy, đều mong đến ngày trọng đại. Chỉ còn chàng lùn cục mịch Branch thì không, bởi cậu vốn ghét đám đông và sự ồn ào. Và cũng chính sự ồn ào đó cùng những màn bắn pháo hoa rực rỡ đã khiến một ả đầu bếp của Bergen tìm ra chỗ đám quỷ lùn đang trú ẩn. Lúc này, Poppy và Branch trở thành đôi bạn đồng hành bất đắc dĩ trong cuộc giải cứu vương quốc.",
-      "releaseInfo": "2016",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt6467266",
-      "type": "movie",
-      "name": "Đấu Trường Âm Nhạc 2",
-      "poster": "https://image.tmdb.org/t/p/w500/xJlaM6aMpizhi1va7L95sMulDHf.jpg",
-      "description": "“Bầu sô” Buster Moon và các bạn phải tìm cách thuyết phục ngôi sao Clay Calloway đã về hưu nhiều năm trở lại và tham gia buổi diễn của họ.",
+      "name": "Nhà Mitchell đối đầu với máy móc",
+      "poster": "https://image.tmdb.org/t/p/w500/xhcxxzRVcxBFrME3fEgkbRwkFTu.jpg",
+      "description": "Cuộc hủy diệt của robot đã ngăn cản chuyến phượt xuyên quốc gia của họ. Giờ đây, chỉ có nhà Mitchell – gia đình kỳ lạ nhất thế giới – mới có thể giải cứu loài người.",
       "releaseInfo": "2021",
-      "imdbRating": "7.3"
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0479952",
+      "type": "movie",
+      "name": "Madagascar 2: Tẩu Thoát Đến Châu Phi",
+      "poster": "https://image.tmdb.org/t/p/w500/n46ARRQfpT1GsglYlWFGNAJmQYU.jpg",
+      "description": "Thoát khỏi Madagascar, bộ tứ kỳ khôi lại mắc kẹt ở châu Phi với một rừng rắc rối: bị trục suất, thất tình, gặp kỳ phùng địch thủ và suýt làm mồi cho núi lửa...",
+      "releaseInfo": "2008",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0060345",
+      "type": "movie",
+      "name": "How the Grinch Stole Christmas!",
+      "poster": "https://image.tmdb.org/t/p/w500/7ir0iRuPK9OEuH569cp0nF5CJce.jpg",
+      "description": "Bitter and hateful, the Grinch is irritated at the thought of a nearby village having a happy time celebrating Christmas. Disguised as Santa Claus, with his dog made to look like a reindeer, he decides to raid the village to steal all the Christmas things.",
+      "releaseInfo": "1966",
+      "imdbRating": "8.3"
     },
     {
       "id": "tt0120855",
@@ -270,13 +217,31 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt1436562",
+      "id": "tt0397892",
       "type": "movie",
-      "name": "Chú Vẹt Đuôi Dài",
-      "poster": "https://image.tmdb.org/t/p/w500/7XZXMOVIDHxgH8u0ygcR6tEF1rw.jpg",
-      "description": "Blu là chú chim Macaw thuần hóa và chưa bao giờ tập bay, sống một cuộc sống thoải mái với người bạn thân Linda cùng cậu chủ. Blu và Linda đều tưởng Blu là cá thể duy nhất còn sót lại của loài Macaw, nhưng rồi họ phát hiện ra còn một “cô” Macaw cái tại Rio de Janeiro, cả hai quyết định thực hiện của hành trình mạo hiểm để tìm Jewel, cô Macaw của Blu. Không may khi tới Rio, Blu và Jewel bị bắt cóc bởi một nhóm buôn lậu thú, với sự khôn ngoan của Jewel và sự giúp sức của các chú chim thành phố. Blu đã trốn thoát, cùng sự trợ giúp của những người bạn mới, chú chim Macaw sẽ tìm cách học bay, giải cứu người bạn Linda và dạy cho bọn buôn lậu một bài học.",
-      "releaseInfo": "2011",
-      "imdbRating": "6.9"
+      "name": "Tia Chớp",
+      "poster": "https://image.tmdb.org/t/p/w500/y7LhJRCq8lwd4wsM3TB35RNImgI.jpg",
+      "description": "Đối với Bolt - chú chó siêu phàm, thì ngày nào cũng tràn đầy những cuộc phiêu lưu, nguy hiểm và bất ngờ. Thế nhưng tất cả những điều đó chỉ xảy ra đằng sau ống kính máy quay.  Cho đến một ngày, siêu sao truyền hình tình cờ bị vận chuyển từ sân khấu Hollywood tới thành phố New York, nơi cậu bắt đầu cuộc phiêu lưu lớn nhất - một cuộc hành trình xuyên đất nước trong cuộc đời thực để trở về với người chủ - bạn diễn của mình là Penny.",
+      "releaseInfo": "2008",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt0481499",
+      "type": "movie",
+      "name": "Gia Đình Croods",
+      "poster": "https://image.tmdb.org/t/p/w500/rR3OSOBGOSpSeSVHiGdRsSmUxKb.jpg",
+      "description": "Khi trận động đất xóa sổ hang động mình nương náu, gia đình gà mờ thời tiền sử buộc phải bôn ba qua những vùng đất lạ lẫm, mong muốn kiếm tìm mái nhà mới.",
+      "releaseInfo": "2013",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt3606756",
+      "type": "movie",
+      "name": "Gia Đình Siêu Nhân 2",
+      "poster": "https://image.tmdb.org/t/p/w500/cpieGMvmBOvjfMX69PkAM4PuW2X.jpg",
+      "description": "Gia đình siêu nhân 2 kể về những cuộc phiêu lưu của gia đình siêu nhân Incredible khi họ tiếp tục đối đầu với những xáo trộn mới trong cuộc sống. Người vợ Helen sẽ ra ngoài giải cứu thế giới còn Mr. Incredible phải ở nhà trông con. Phải xử lý bài tập toán của con trai, giải quyết chuyện hẹn hò cho con gái và nhất là chăm sóc cậu con út có siêu năng lực mạnh nhất nhà, quý ngài siêu anh hùng phải giải quyết sao đây?",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5"
     },
     {
       "id": "tt4900148",
@@ -288,13 +253,13 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt0318403",
+      "id": "tt1446192",
       "type": "movie",
-      "name": "Vua Sư Tử 3",
-      "poster": "https://image.tmdb.org/t/p/w500/u2hN0WT7Dz46HfhQbr6uzSYfVW4.jpg",
-      "description": "The Lion King 1½ được coi là phần 3 của The Lion King, mặc dù trong phần này sự xuất hiện của Simba không nhiều. Phần này nhắc nhiều đến Timon (người bạn từ thuở thiếu thời của Simba). Anh chàng trên con đường đi tìm \"Vùng đất hứa\" (hay chính xác hơn là \"vùng đất không có việc làm\" - vì Timon làm việc gì cũng hỏng). Phần 3 của phim là một phần vui nhộn khiến bạn có thể cười thả ga...",
-      "releaseInfo": "2004",
-      "imdbRating": "6.5"
+      "name": "Sự Trỗi Dậy Của Các Vệ Thần",
+      "poster": "https://image.tmdb.org/t/p/w500/9HV8l5Y2DDqRRLgxYhkkUcF7Evj.jpg",
+      "description": "Ông già Noel, Thỏ Phục Sinh, Bà Tiên Răng cùng các nhân vật khác phải chiến đấu chống lại một tên ác quỷ muốn phá hủy niềm tin và ước mơ thơ ngây của lũ trẻ.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2"
     },
     {
       "id": "tt0119282",
@@ -306,13 +271,22 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt3513498",
+      "id": "tt1679335",
       "type": "movie",
-      "name": "Câu Chuyện Lego 2",
-      "poster": "https://image.tmdb.org/t/p/w500/xlFr0GRBCA0yFNQvDmfPBhKc5ns.jpg",
-      "description": "Trong The Lego Movie 2, thần dân xứ sở Lego lại phải đối diện với một kẻ thù khủng đến mức khiến cả Người dơi cũng bó tay chịu trói. Phim lấy bối cảnh ngày tận thế Lego sau khi thế giới bị một con quái vật tàn phá. Cuộc sống của người dân trở nên khó khăn và điêu đứng trừ Emmet. Anh chàng vẫn luôn lạc quan, yêu đời và chào hỏi mọi thành phần dù là đáng sợ nhất.  Song, đây là lúc mối đe dọa mới từ không gian mang tên Lego Duplo xuất hiện và nhăm nhe hủy diệt mọi thứ. Dù được xem là anh hùng của phần phim trước nhưng chàng nam chính của chúng ta vẫn khá vô dụng và phải phụ thuộc vào Lucy hay Batman. Hậu quả là khi kẻ thù đòi giao nộp thủ lĩnh thì tất cả đều bị bắt đi trừ Emmet. Giờ đây, anh chàng buộc phải tự lực cánh sinh để cứu tất cả mọi người. The Lego Movie 2 vẫn sẽ theo phong cách hài bựa đặc trưng với những tình huống hết sức lầy lội cùng dàn nhân vật đông đảo tới từ vô số thương hiệu.",
-      "releaseInfo": "2019",
-      "imdbRating": "6.5"
+      "name": "Quỷ Lùn Tinh Nghịch",
+      "poster": "https://image.tmdb.org/t/p/w500/yCdfQvI1JdTvilr6ctLU3SvwsrI.jpg",
+      "description": "Quỷ lùn Troll - loài sinh vật sống ôn hoà, yêu nhảy múa, hát ca, nhưng đồng thời là con mồi yêu thích của các Bergen. Bergen vốn là một giống loài xấu xí, không bao giờ biết đến hạnh phúc, và chỉ tìm thấy niềm vui mỗi khi được ăn thịt các Troll. Dưới sự lãnh đạo của nhà vua Peppy, các Troll rốt cuộc cũng thoát khỏi cảnh “nằm trên bàn tiệc”. Bẵng đi 20 năm, vương quốc quỷ lùn quyết định mở bữa đại tiệc để kỷ niệm quãng thời gian an lành, hạnh phúc. Toàn bộ vương quốc, đặc biệt là công chúa Poppy, đều mong đến ngày trọng đại. Chỉ còn chàng lùn cục mịch Branch thì không, bởi cậu vốn ghét đám đông và sự ồn ào. Và cũng chính sự ồn ào đó cùng những màn bắn pháo hoa rực rỡ đã khiến một ả đầu bếp của Bergen tìm ra chỗ đám quỷ lùn đang trú ẩn. Lúc này, Poppy và Branch trở thành đôi bạn đồng hành bất đắc dĩ trong cuộc giải cứu vương quốc.",
+      "releaseInfo": "2016",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt2850386",
+      "type": "movie",
+      "name": "Gia Đình Croods: Kỷ Nguyên Mới",
+      "poster": "https://image.tmdb.org/t/p/w500/dSECG3gRhyWEVpfwYdIGzMKiNy3.jpg",
+      "description": "Sinh tồn trong một thế giới tiền sử luôn rình rập hiểm nguy từ đủ loài quái thú hung dữ cho tới thảm họa ngày tận thế, Nhà Croods chưa từng một lần chùn bước. Nhưng giờ đây họ sẽ phải đối mặt với thử thách lớn nhất từ trước tới nay: chung sống với một gia đình khác. Để tìm kiếm một mái nhà an toàn hơn, Nhà Croods bắt đầu hành trình khám phá thế giới tiến tới những vùng đất xa xôi đầy tiềm năng. Một ngày nọ, họ tình cờ lạc vào một nơi yên bình có đầy đủ mọi tiện nghi hiện đại và biệt lập với tường vây bao quanh. Tưởng rằng mọi vấn đề trong cuộc sống sẽ được giải quyết thì Nhà Croods lại phải chấp nhận với sự thật rằng đã có một gia đình khác định cư ở đây đó chính là Nhà Bettermans.",
+      "releaseInfo": "2020",
+      "imdbRating": "6.9"
     },
     {
       "id": "tt0307453",
@@ -333,6 +307,33 @@
       "imdbRating": "7.0"
     },
     {
+      "id": "tt0892782",
+      "type": "movie",
+      "name": "Quái Vật Ác Chiến Người Ngoài Hành Tinh",
+      "poster": "https://image.tmdb.org/t/p/w500/jRYsK1Zw4i8yjngf0fjGjXcu62w.jpg",
+      "description": "Trong phim Quái Vật Ác Chiến Người Hành Tinh, một tai nạn bất ngờ đã xảy ra ngay trong lễ cưới của Susan Murphy. Một thiên thạch rơi xuống Trái đất đã va vào cô khiến cho cơ thể Susan bỗng phát triển thành một người khổng lồ cao tới 15m. Quân đội ngay lập tức bắt giữ Susan và giam lỏng cô tại một trung tâm nghiên cứu bí mật của chính phủ. Tại đây, Susan được đổi tên thành Ginormica và gia nhập vào nhóm Quái vật đang được nghiên cứu. Cùng lúc đó, rô-bốt bí ẩn do Gallaxhar - kẻ mắc chứng hoang tưởng điều động đáp xuống Trái đất. Con rô-bốt này mang âm mưu thôn tính thế giới và đã ra tay bắn phá khắp nơi. Trong sự liều lĩnh tuyệt vọng, ngài Tổng thống (Stephen Colbert) chỉ còn cách thuyết phục nhóm Quái vật gia nhập quân đội để chống lại kẻ xâm lược ngoài hành tinh, cứu thế giới khỏi thảm họa diệt vong. Liệu mọi chuyện sẽ diễn ra thế nào, nhóm Quái vật có gia nhập quân đội và chống lại con rô-bốt kia không?",
+      "releaseInfo": "2009",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt1436562",
+      "type": "movie",
+      "name": "Chú Vẹt Đuôi Dài",
+      "poster": "https://image.tmdb.org/t/p/w500/7XZXMOVIDHxgH8u0ygcR6tEF1rw.jpg",
+      "description": "Blu là chú chim Macaw thuần hóa và chưa bao giờ tập bay, sống một cuộc sống thoải mái với người bạn thân Linda cùng cậu chủ. Blu và Linda đều tưởng Blu là cá thể duy nhất còn sót lại của loài Macaw, nhưng rồi họ phát hiện ra còn một “cô” Macaw cái tại Rio de Janeiro, cả hai quyết định thực hiện của hành trình mạo hiểm để tìm Jewel, cô Macaw của Blu. Không may khi tới Rio, Blu và Jewel bị bắt cóc bởi một nhóm buôn lậu thú, với sự khôn ngoan của Jewel và sự giúp sức của các chú chim thành phố. Blu đã trốn thoát, cùng sự trợ giúp của những người bạn mới, chú chim Macaw sẽ tìm cách học bay, giải cứu người bạn Linda và dạy cho bọn buôn lậu một bài học.",
+      "releaseInfo": "2011",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt6467266",
+      "type": "movie",
+      "name": "Đấu Trường Âm Nhạc 2",
+      "poster": "https://image.tmdb.org/t/p/w500/xJlaM6aMpizhi1va7L95sMulDHf.jpg",
+      "description": "“Bầu sô” Buster Moon và các bạn phải tìm cách thuyết phục ngôi sao Clay Calloway đã về hưu nhiều năm trở lại và tham gia buổi diễn của họ.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3"
+    },
+    {
       "id": "tt0844471",
       "type": "movie",
       "name": "Cơn Mưa Thịt Viên",
@@ -340,6 +341,24 @@
       "description": "Flint Lockwood, một nhà sáng chế trẻ vô cùng dễ thương, sống độc thân cùng chú khỉ lém lỉnh Steve. Anh đã quyết định không theo nghề bán cà mòi truyền thống mấy đời của gia đình Lockwood mà lại đâm đầu vào phòng thí nghiệm với những phát mình vô cùng “tai hại”.",
       "releaseInfo": "2009",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0318403",
+      "type": "movie",
+      "name": "Vua Sư Tử 3",
+      "poster": "https://image.tmdb.org/t/p/w500/u2hN0WT7Dz46HfhQbr6uzSYfVW4.jpg",
+      "description": "The Lion King 1½ được coi là phần 3 của The Lion King, mặc dù trong phần này sự xuất hiện của Simba không nhiều. Phần này nhắc nhiều đến Timon (người bạn từ thuở thiếu thời của Simba). Anh chàng trên con đường đi tìm \"Vùng đất hứa\" (hay chính xác hơn là \"vùng đất không có việc làm\" - vì Timon làm việc gì cũng hỏng). Phần 3 của phim là một phần vui nhộn khiến bạn có thể cười thả ga...",
+      "releaseInfo": "2004",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt5113040",
+      "type": "movie",
+      "name": "Đẳng Cấp Thú Cưng 2",
+      "poster": "https://image.tmdb.org/t/p/w500/D6DdrHkSDTLXaxc7EsukUPm3WU.jpg",
+      "description": "Đẳng Cấp Thú Cưng 2 sẽ tiếp nối câu chuyện của bom tấn mùa hè năm 2016, về những gì diễn ra trong cuộc sống của thú cưng sau khi chủ của chúng đi làm hoặc đi học hàng ngày. Giám đốc điều hành và nhà sáng lập của hãng Illumination – Chris Meledandri và người cộng sự lâu năm Janet Healy sẽ sản xuất phần tiếp theo của thương hiệu hoạt hình nguyên gốc có phần mở màn tuyệt vời nhất.",
+      "releaseInfo": "2019",
+      "imdbRating": "6.4"
     },
     {
       "id": "tt1001526",
@@ -351,6 +370,42 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt2974918",
+      "type": "movie",
+      "name": "Sóc Siêu Quậy: Sóc Chuột Du Hí",
+      "poster": "https://image.tmdb.org/t/p/w500/yHq6oPCaojGdPBCPzFVLBbMabCd.jpg",
+      "description": "Ban nhạc sóc chuột: Đường đua của Chip là phim điện ảnh gia đình Mỹ 2015 của đạo diễn Walt Becker, biên kịch là Randi Mayem Singer và Adam Sztykiel.",
+      "releaseInfo": "2015",
+      "imdbRating": "5.0"
+    },
+    {
+      "id": "tt0129167",
+      "type": "movie",
+      "name": "Robot Khổng Lồ",
+      "poster": "https://image.tmdb.org/t/p/w500/k1Cv5CHJvqGWK1xJDUJz8DojFEy.jpg",
+      "description": "Lấy bối cảnh thập niên 50 khi mà cuộc \"chiến tranh lạnh\" giữa hai cường quốc Liên Xô và Mỹ đang đến hồi gây cấn, hai phe biểu dương sức mạnh bằng các vệ tinh được đưa lên không gian để rình rập. Tại một thị trấn nhỏ ven biển của Mỹ, dân cư tuy sống êm đềm nhưng cũng không tránh khỏi sự sợ hãi một ngày nào đó sẽ xảy ra chiến tranh tàn khốc. Hogarth Hughes là một cậu bé như các trẻ khác cùng lứa thời đó, rất hiếu động, tò mò, thích xem các phim kinh dị trên TV, mê đọc các truyện tranh viễn tưởng... Một đêm mưa gió nọ, ngoài khơi sấm chớp đầy trời bỗng có luồng lửa từ trên trời đâm thẳng xuống biển... sáng hôm sau dân cư bàn tán đó có thể là một vệ tinh của \"địch\" hay vật thể lạ từ sao Hoả rớt xuống! Lòng tò mò hôi thúc, tối đó cậu bé Hogarth trốn mẹ vào rừng để điều tra... Một cuộc gặp gỡ bất ngờ diễn ra giữa Hogarth và một... người máy khổng lồ cao cả mấy chục mét.",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt5848272",
+      "type": "movie",
+      "name": "Ralph Đập Phá: Phá Đảo Thế Giới Ảo",
+      "poster": "https://image.tmdb.org/t/p/w500/BBFGcfkcsKIbu269Wgtcu2lXXP.jpg",
+      "description": "Sáu năm sau phần 1, một sự kiện thay đổi hoàn toàn cuộc sống của đôi bạn thân Ralph và Vanellope. Máy tính đã kết nối wifi, giờ đây họ bắt đầu cuộc phiêu lưu mới trên mạng Internet.  Vì thiết bị trò chơi bị hỏng, anh chàng đập phá Ralph và cô bé Vanellope phải vào thế giới internet để mua đồ mới. Tất nhiên, muốn được như ý thì họ phải làm nhiều việc để kiếm đủ tiền. Cũng chính vì thế mà hai anh em được gặp gỡ và biết được nhiều điều mới lạ cùng một số người bạn vô cùng đặc biệt.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt6587640",
+      "type": "movie",
+      "name": "Quỷ Lùn Tinh Nghịch: Chuyến Lưu Diễn Thế Giới",
+      "poster": "https://image.tmdb.org/t/p/w500/7oDN1Ed9kpMp1TGmi6iIvWwG1mh.jpg",
+      "description": "Trolls World Tour sẽ mở ra một cuộc phiêu lưu mà các nhân vật của chúng ta chưa bao giờ tưởng tượng đến trước đó. Lần này, Poppy và Branch nhận ra rằng có đến sáu bộ lạc Troll đang sinh sống ở những vùng đất khác nhau, và họ đều chỉ chuyên chú vào một thể loại nhạc duy nhất: Funk, Country, Techno, Classical, Pop và Rock. Thế giới của họ giờ đây trở nên rộng lớn hơn, nhưng cũng chính vì vậy mà nhiều rắc rối họ không lường trước được cũng xảy đến.",
+      "releaseInfo": "2020",
+      "imdbRating": "6.1"
+    },
+    {
       "id": "tt0053285",
       "type": "movie",
       "name": "Người Đẹp Ngủ Trong Rừng",
@@ -360,22 +415,31 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt1453405",
+      "id": "tt11304740",
       "type": "movie",
-      "name": "Lò Đào Tạo Quái Vật",
-      "poster": "https://image.tmdb.org/t/p/w500/cx8HiWvDTDeH1BVOU1kNWDPWZ2E.jpg",
-      "description": "Ngay từ lúc vào trường đại học đào tạo cách dọa nạt trẻ con, Mike và Sully được xếp cùng phòng nhau. “Cặp đũa lệch” không thể chịu nổi nhau và hay gây gổ, tuy nhiên trải qua nhiều biến cố, cả hai đã thay đổi cách nhìn về người bạn quái vật của mình.",
-      "releaseInfo": "2013",
-      "imdbRating": "7.2"
+      "name": "Điều Ước",
+      "poster": "https://image.tmdb.org/t/p/w500/5ADSui2pPyBuIxfxXKiptTdGAT8.jpg",
+      "description": "“Wish” là bộ phim hoạt hình kỷ niệm 100 năm thành lập của Walt Disney Studios (sự kiện toàn cầu D100). \"Điều Ước\" lấy bối cảnh tại một vương quốc diệu kỳ tên Rosas. Ở đây, Asha - một cô gái thông minh và mơ mộng đã ước một điều ước quá sức mạnh mẽ, đến nỗi một thế lực ngoài vũ trụ với sức mạnh vô hạn tên Star đã đáp lại cô. Asha và Star cùng nhau đối mặt với người cầm quyền của Rosas - quốc vương Magnifico, để cứu lấy mọi người và chứng minh rằng ý chí gan dạ của con người kết hợp với phép màu của những vì sao sẽ giúp những điều kỳ diệu xảy ra.",
+      "releaseInfo": "2023",
+      "imdbRating": "5.5"
     },
     {
-      "id": "tt0032910",
+      "id": "tt4116284",
       "type": "movie",
-      "name": "Cậu Bé Người Gỗ",
-      "poster": "https://image.tmdb.org/t/p/w500/bnZJrLRnoQHpzEJdka1KYfsAF3N.jpg",
-      "description": "Pinocchio là người gỗ được tạo ra bởi bác thợ mộc Geppetto. Là người gỗ nhưng cậu luôn khao khát trở thành người thật sự. Điều đặc biệt nhất ở Pinocchio là mỗi khi nói dối, chiếc mũi của cậu lại dài ra.\r Chú bé được bác thợ mộc yêu quý vô cùng, cho đến một ngày, cô tiên xuất hiện và ban phép màu cho chú bé được trở thành người. Nhưng Pinocchio đã phải trải qua rất nhiều thử thách để thực sự trở thành người và trở về trong vòng tay âu yếm của người cha mình.",
-      "releaseInfo": "1940",
-      "imdbRating": "7.4"
+      "name": "Câu Chuyện Lego Batman",
+      "poster": "https://image.tmdb.org/t/p/w500/s6Ex7v5OLTHaDkzH8QxpIZhLIT2.jpg",
+      "description": "Nhờ sự nghiêm khắc của người cộng sự Alfred, triệu phú Bruce Wayne phải trở thành một người cha/người thầy bất đắc dĩ cho đứa con nuôi Dick Grayson. Để giải cứu thành phố thoát khỏi bàn tay phá hoại của The Joker, Bruce/ Batman sẽ phải rũ bỏ lối làm việc đơn độc, học cách hợp tác với Robin và lực lượng cảnh sát, đứng đầu là Uỷ viên Gordon.",
+      "releaseInfo": "2017",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0432283",
+      "type": "movie",
+      "name": "Gia Đình Nhà Cáo",
+      "poster": "https://image.tmdb.org/t/p/w500/dsErmg170XJcQqoR3XH1caYov78.jpg",
+      "description": "Khi biết tin mình sắp làm cha, ngài cáo quyết định từ bỏ thú vui phiêu lưu hoang dại để quay về chăm lo tổ ấm của mình. Nhưng trước khi \"rửa tay gác kiếm\", cáo không nhịn được làm một vụ cướp bóc 3 trang trại cùng lúc, và rồi làm mọi thứ rối tung lên.",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9"
     },
     {
       "id": "tt1985949",
@@ -387,30 +451,84 @@
       "imdbRating": "6.3"
     },
     {
-      "id": "tt0892782",
+      "id": "tt14824600",
       "type": "movie",
-      "name": "Quái Vật Ác Chiến Người Ngoài Hành Tinh",
-      "poster": "https://image.tmdb.org/t/p/w500/jRYsK1Zw4i8yjngf0fjGjXcu62w.jpg",
-      "description": "Trong phim Quái Vật Ác Chiến Người Hành Tinh, một tai nạn bất ngờ đã xảy ra ngay trong lễ cưới của Susan Murphy. Một thiên thạch rơi xuống Trái đất đã va vào cô khiến cho cơ thể Susan bỗng phát triển thành một người khổng lồ cao tới 15m. Quân đội ngay lập tức bắt giữ Susan và giam lỏng cô tại một trung tâm nghiên cứu bí mật của chính phủ. Tại đây, Susan được đổi tên thành Ginormica và gia nhập vào nhóm Quái vật đang được nghiên cứu. Cùng lúc đó, rô-bốt bí ẩn do Gallaxhar - kẻ mắc chứng hoang tưởng điều động đáp xuống Trái đất. Con rô-bốt này mang âm mưu thôn tính thế giới và đã ra tay bắn phá khắp nơi. Trong sự liều lĩnh tuyệt vọng, ngài Tổng thống (Stephen Colbert) chỉ còn cách thuyết phục nhóm Quái vật gia nhập quân đội để chống lại kẻ xâm lược ngoài hành tinh, cứu thế giới khỏi thảm họa diệt vong. Liệu mọi chuyện sẽ diễn ra thế nào, nhóm Quái vật có gia nhập quân đội và chống lại con rô-bốt kia không?",
-      "releaseInfo": "2009",
-      "imdbRating": "6.4"
+      "name": "Chúa Tể Của Những Chiếc Nhẫn: Cuộc Chiến của Rohirrim",
+      "poster": "https://image.tmdb.org/t/p/w500/eZvAhw7fdnSFX37kjecHD4xVT3I.jpg",
+      "description": "Lấy bối cảnh 183 năm trước những sự kiện trong bộ ba phim gốc, “Chúa Tể Của Những Chiếc Nhẫn: Cuộc Chiến Của Rohirrim\" kể về số phận của Gia tộc của Helm Hammerhand, vị vua huyền thoại của Rohan. Cuộc tấn công bất ngờ của Wulf, lãnh chúa xảo trá và tàn nhẫn của tộc Dunlending, nhằm báo thù cho cái chết của cha hắn, đã buộc Helm và thần dân của ngài phải chống cự trong pháo đài cổ Hornburg - một thành trì vững chãi sau này được biết đến với tên gọi Helm's Deep. Tình thế ngày càng tuyệt vọng, Héra, con gái của Helm, phải dốc hết sức dẫn dắt cuộc chiến chống lại kẻ địch nguy hiểm, quyết tâm tiêu diệt bọn chúng.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3"
     },
     {
-      "id": "tt11832046",
+      "id": "tt3469046",
       "type": "movie",
-      "name": "PAW Patrol: Đội Đặc Nhiệm Siêu Đẳng",
-      "poster": "https://image.tmdb.org/t/p/w500/hyEJ4iaSl4zqH2VcDaZp0kP3jHC.jpg",
-      "description": "PAW Patrol đang chuẩn bị… lần đầu tiên phiêu lưu màn ảnh rộng! Khi địch thủ của họ, Humdinger, trở thành thị trưởng của Thành phố Adventure kế cận và bắt đầu gieo tai họa, Ryder và các chú chó anh hùng vận hết sức mạnh để thực hiện nhiệm vụ thách thức nhất trong sự nghiệp PAW Patrol của mình. Trong nhiệm vụ này, họ đã tìm sự giúp đỡ nơi đồng minh mới, chú chó chồn Liberty khôn khéo, và cùng nhau, đội PAW Patrol chiến đấu để giải cứu các công dân ở Thành phố Adventure! Liệu đội PAW Patrol có thể cứu được thành phố trước khi quá muộn? Xét cho cùng, đâu thành phố nào quá lớn, đâu chú chó nào quá nhỏ?",
-      "releaseInfo": "2021",
+      "name": "Kẻ Cắp Mặt Trăng 3",
+      "poster": "https://image.tmdb.org/t/p/w500/kVfJLQam4Bpi2kTp7kSetedviIP.jpg",
+      "description": "Chọn trở lại con đường lương thiện, Gru trở thành một cựu ác nhân nghèo khổ. Họ khốn khó đến mức cô bé Agnes quyết định bán đi chú ngựa nhồi bông mình quý nhất để giúp đỡ gia đình. Lũ Minions cũng không chịu yên khi suốt ngày khó chịu về ngài chủ nhân đã không còn ác. Chúng muốn Gru trở lại như ngày xưa.  Lúc này, người anh trai sinh đôi của Gru xuất hiện. Anh có cơ hội giữ lấy mọi thứ mình yêu thương nhưng lại phải quay về con đường cũ. Liệu Gru sẽ lựa chọn thế nào đây?  Những nguy hiểm đang chờ đón cựu ác nhân này và đám Minions vàng chóe sẽ giúp Despicable Me 3 càn quét toàn cầu.",
+      "releaseInfo": "2017",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt0120630",
+      "type": "movie",
+      "name": "Phi Đội Gà Bay",
+      "poster": "https://image.tmdb.org/t/p/w500/uWHBuvXAKFAxuKBRqHvsAQ0K9s1.jpg",
+      "description": "Kể về một câu truyện hài hước về một đàn gà tìm cách trốn thoát khỏi trang trại chăn nuôi do ông Tweedy và bà vợ độc đoán của ông ta trông coi, trước khi họ biến những con gà này thành nhân bánh bao.",
+      "releaseInfo": "2000",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0327084",
+      "type": "movie",
+      "name": "Bộ Tứ Tinh Nghịch",
+      "poster": "https://image.tmdb.org/t/p/w500/jtZnymorbnHY7mOiBXR14ZDJseM.jpg",
+      "description": "Sau kỳ ngủ đông dài, một nhóm động vật rừng thức dậy và kinh ngạc khi phát hiện khu rừng quen thuộc đã bị bao quanh bởi một khu dân cư mới. Gã gấu mèo láu cá RJ thuyết phục cả nhóm giúp mình thu thập thức ăn từ con người để trả món nợ nguy hiểm. Những phi vụ đột nhập đầy hài hước nhanh chóng biến cuộc sống của các loài vật thành một chuỗi rắc rối khó lường. Trong hành trình đó, RJ dần gắn bó với những người bạn mới và học được ý nghĩa thực sự của tình thân.",
+      "releaseInfo": "2006",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0032910",
+      "type": "movie",
+      "name": "Cậu Bé Người Gỗ",
+      "poster": "https://image.tmdb.org/t/p/w500/bnZJrLRnoQHpzEJdka1KYfsAF3N.jpg",
+      "description": "Pinocchio là người gỗ được tạo ra bởi bác thợ mộc Geppetto. Là người gỗ nhưng cậu luôn khao khát trở thành người thật sự. Điều đặc biệt nhất ở Pinocchio là mỗi khi nói dối, chiếc mũi của cậu lại dài ra.\r Chú bé được bác thợ mộc yêu quý vô cùng, cho đến một ngày, cô tiên xuất hiện và ban phép màu cho chú bé được trở thành người. Nhưng Pinocchio đã phải trải qua rất nhiều thử thách để thực sự trở thành người và trở về trong vòng tay âu yếm của người cha mình.",
+      "releaseInfo": "1940",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt2277860",
+      "type": "movie",
+      "name": "Đi Tìm Dory",
+      "poster": "https://image.tmdb.org/t/p/w500/anGL2m23t2rxDL4upd3mSPY5br5.jpg",
+      "description": "13 năm trước, Finding Nemo từng cuốn hút khán giả với một câu chuyện cuốn hút và đầy cảm xúc. Bộ phim này từng gắn liền với tuổi thơ của một thế hệ khán giả. 13 năm sau, bộ ba Marlin, Nemo và Dory tiếp tục đưa người xem vào một chuyến đi thú vị không kém và chắc chắn nó sẽ lại gắn liền với một thế hệ khán giả mới.  Nhân vật chính của câu chuyện lần này không phải bố con Marlin & Nemo nữa mà là cô nàng Dory. Những mảnh ghép kí ức vụn vặt chợt này ra trong đầu Dory đã thôi thúc cô đi tìm gia đình của mình. Chính điều này đã đưa Dory lạc tới một viện hải dương học ở bên kia đại dương khiến bố con Nemo phải lên đường giải cứu người bạn của mình.",
+      "releaseInfo": "2016",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt3014284",
+      "type": "movie",
+      "name": "Câu Chuyện Lego: Ninjago",
+      "poster": "https://image.tmdb.org/t/p/w500/ukmBsmxBHNflQInnKUU2Fv8L7dP.jpg",
+      "description": "Tác phẩm hoạt hình hài hước xoay quanh sáu ninja trẻ tuổi sống trên hòn đảo Ninjago. Ban đêm, họ là những chiến binh tài năng, tận dụng kỹ năng võ thuật để chiến đấu với các ác nhân và quái vật. Ban ngày, họ trở về với xuất thân là những cô cậu học trò tuổi teen và phải đối đầu với \"kẻ thù\" lớn nhất là trường học.",
+      "releaseInfo": "2017",
       "imdbRating": "6.1"
     },
     {
-      "id": "tt1446192",
+      "id": "tt1277953",
       "type": "movie",
-      "name": "Sự Trỗi Dậy Của Các Vệ Thần",
-      "poster": "https://image.tmdb.org/t/p/w500/9HV8l5Y2DDqRRLgxYhkkUcF7Evj.jpg",
-      "description": "Ông già Noel, Thỏ Phục Sinh, Bà Tiên Răng cùng các nhân vật khác phải chiến đấu chống lại một tên ác quỷ muốn phá hủy niềm tin và ước mơ thơ ngây của lũ trẻ.",
+      "name": "Madagascar 3: Thần Tượng Châu Âu",
+      "poster": "https://image.tmdb.org/t/p/w500/jsiLj63WcWA4UrhHvbHUwEVAxrO.jpg",
+      "description": "Madagsaca 3 đã mang tới cho người xem những khoảnh khắc tuyệt vời. Mặc dù thuộc dòng phim giải trí tuy nhiên Madagasca 3 cũng mang đến bài học về tình bạn, sự hi sinh, nghị lực… Được gửi gắm nhẹ nhàng thông qua lời nói, hành đông của các nhân vật. Phim được công chiếu lần đầu ra công chúng tại LHP CAN 2012 và nhận được nhiều phản hồi rất tích cực.",
       "releaseInfo": "2012",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt1453405",
+      "type": "movie",
+      "name": "Lò Đào Tạo Quái Vật",
+      "poster": "https://image.tmdb.org/t/p/w500/cx8HiWvDTDeH1BVOU1kNWDPWZ2E.jpg",
+      "description": "Ngay từ lúc vào trường đại học đào tạo cách dọa nạt trẻ con, Mike và Sully được xếp cùng phòng nhau. “Cặp đũa lệch” không thể chịu nổi nhau và hay gây gổ, tuy nhiên trải qua nhiều biến cố, cả hai đã thay đổi cách nhìn về người bạn quái vật của mình.",
+      "releaseInfo": "2013",
       "imdbRating": "7.2"
     },
     {
@@ -423,68 +541,6 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt0129167",
-      "type": "movie",
-      "name": "Robot Khổng Lồ",
-      "poster": "https://image.tmdb.org/t/p/w500/k1Cv5CHJvqGWK1xJDUJz8DojFEy.jpg",
-      "description": "Lấy bối cảnh thập niên 50 khi mà cuộc \"chiến tranh lạnh\" giữa hai cường quốc Liên Xô và Mỹ đang đến hồi gây cấn, hai phe biểu dương sức mạnh bằng các vệ tinh được đưa lên không gian để rình rập. Tại một thị trấn nhỏ ven biển của Mỹ, dân cư tuy sống êm đềm nhưng cũng không tránh khỏi sự sợ hãi một ngày nào đó sẽ xảy ra chiến tranh tàn khốc. Hogarth Hughes là một cậu bé như các trẻ khác cùng lứa thời đó, rất hiếu động, tò mò, thích xem các phim kinh dị trên TV, mê đọc các truyện tranh viễn tưởng... Một đêm mưa gió nọ, ngoài khơi sấm chớp đầy trời bỗng có luồng lửa từ trên trời đâm thẳng xuống biển... sáng hôm sau dân cư bàn tán đó có thể là một vệ tinh của \"địch\" hay vật thể lạ từ sao Hoả rớt xuống! Lòng tò mò hôi thúc, tối đó cậu bé Hogarth trốn mẹ vào rừng để điều tra... Một cuộc gặp gỡ bất ngờ diễn ra giữa Hogarth và một... người máy khổng lồ cao cả mấy chục mét.",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt26443610",
-      "type": "movie",
-      "name": "Gatto: Cuộc Phiêu Lưu Của Mèo Nero",
-      "poster": "https://image.tmdb.org/t/p/w500/yYfpM93xdieTa8NCP6WHx2DyDRp.jpg",
-      "description": "Sau nhiều năm len lỏi giữa thành phố đầy kênh rạch và mê tín, một chú mèo đen tên Nero bắt đầu tự hỏi liệu mình có đang sống đúng cuộc đời hay không. Mang nợ một ông trùm mèo địa phương, Nero rơi vào tình thế khó xử và buộc phải xây dựng một tình bạn hoàn toàn không ngờ tới — mối gắn kết có thể cuối cùng sẽ dẫn cậu đến với mục đích sống của mình, nếu Venice không quật ngã cậu trước.",
-      "releaseInfo": "2027"
-    },
-    {
-      "id": "tt1277953",
-      "type": "movie",
-      "name": "Madagascar 3: Thần Tượng Châu Âu",
-      "poster": "https://image.tmdb.org/t/p/w500/jsiLj63WcWA4UrhHvbHUwEVAxrO.jpg",
-      "description": "Madagsaca 3 đã mang tới cho người xem những khoảnh khắc tuyệt vời. Mặc dù thuộc dòng phim giải trí tuy nhiên Madagasca 3 cũng mang đến bài học về tình bạn, sự hi sinh, nghị lực… Được gửi gắm nhẹ nhàng thông qua lời nói, hành đông của các nhân vật. Phim được công chiếu lần đầu ra công chúng tại LHP CAN 2012 và nhận được nhiều phản hồi rất tích cực.",
-      "releaseInfo": "2012",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt0432283",
-      "type": "movie",
-      "name": "Gia Đình Nhà Cáo",
-      "poster": "https://image.tmdb.org/t/p/w500/dsErmg170XJcQqoR3XH1caYov78.jpg",
-      "description": "Khi biết tin mình sắp làm cha, ngài cáo quyết định từ bỏ thú vui phiêu lưu hoang dại để quay về chăm lo tổ ấm của mình. Nhưng trước khi \"rửa tay gác kiếm\", cáo không nhịn được làm một vụ cướp bóc 3 trang trại cùng lúc, và rồi làm mọi thứ rối tung lên.",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt3469046",
-      "type": "movie",
-      "name": "Kẻ Cắp Mặt Trăng 3",
-      "poster": "https://image.tmdb.org/t/p/w500/kVfJLQam4Bpi2kTp7kSetedviIP.jpg",
-      "description": "Chọn trở lại con đường lương thiện, Gru trở thành một cựu ác nhân nghèo khổ. Họ khốn khó đến mức cô bé Agnes quyết định bán đi chú ngựa nhồi bông mình quý nhất để giúp đỡ gia đình. Lũ Minions cũng không chịu yên khi suốt ngày khó chịu về ngài chủ nhân đã không còn ác. Chúng muốn Gru trở lại như ngày xưa.  Lúc này, người anh trai sinh đôi của Gru xuất hiện. Anh có cơ hội giữ lấy mọi thứ mình yêu thương nhưng lại phải quay về con đường cũ. Liệu Gru sẽ lựa chọn thế nào đây?  Những nguy hiểm đang chờ đón cựu ác nhân này và đám Minions vàng chóe sẽ giúp Despicable Me 3 càn quét toàn cầu.",
-      "releaseInfo": "2017",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt2974918",
-      "type": "movie",
-      "name": "Sóc Siêu Quậy: Sóc Chuột Du Hí",
-      "poster": "https://image.tmdb.org/t/p/w500/yHq6oPCaojGdPBCPzFVLBbMabCd.jpg",
-      "description": "Ban nhạc sóc chuột: Đường đua của Chip là phim điện ảnh gia đình Mỹ 2015 của đạo diễn Walt Becker, biên kịch là Randi Mayem Singer và Adam Sztykiel.",
-      "releaseInfo": "2015",
-      "imdbRating": "5.0"
-    },
-    {
-      "id": "tt11304740",
-      "type": "movie",
-      "name": "Điều Ước",
-      "poster": "https://image.tmdb.org/t/p/w500/5ADSui2pPyBuIxfxXKiptTdGAT8.jpg",
-      "description": "“Wish” là bộ phim hoạt hình kỷ niệm 100 năm thành lập của Walt Disney Studios (sự kiện toàn cầu D100). \"Điều Ước\" lấy bối cảnh tại một vương quốc diệu kỳ tên Rosas. Ở đây, Asha - một cô gái thông minh và mơ mộng đã ước một điều ước quá sức mạnh mẽ, đến nỗi một thế lực ngoài vũ trụ với sức mạnh vô hạn tên Star đã đáp lại cô. Asha và Star cùng nhau đối mặt với người cầm quyền của Rosas - quốc vương Magnifico, để cứu lấy mọi người và chứng minh rằng ý chí gan dạ của con người kết hợp với phép màu của những vì sao sẽ giúp những điều kỳ diệu xảy ra.",
-      "releaseInfo": "2023",
-      "imdbRating": "5.5"
-    },
-    {
       "id": "tt0389790",
       "type": "movie",
       "name": "Ong Vàng Phiêu Lưu Ký",
@@ -494,49 +550,12 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt7504818",
+      "id": "tt43589736",
       "type": "movie",
-      "name": "Ron: Chú Robot Khác Biệt",
-      "poster": "https://image.tmdb.org/t/p/w500/gOyG81yzSoXUW8jLAO1SPCwJOMZ.jpg",
-      "description": "Lấy bối cảnh ở một thế giới nơi những chú robot có thể đi đứng, nói chuyện, kết nối kỹ thuật số và đã trở thành bạn thân của trẻ em, Ron - Chú Robot Khác Biệt kể về câu chuyện của một cậu bé 11 tuổi nhận thấy rằng người bạn robot của mình hoạt động không như bình thường. Cậu cố gắng hướng dẫn chú robot nhưng tất cả dường như trở thành một cuộc trải nghiệm đầy hài hước, ấm áp và đầy ý nghĩa về tình bạn trong thế giới chỉ có thuật toán và mạng xã hội.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt2277860",
-      "type": "movie",
-      "name": "Đi Tìm Dory",
-      "poster": "https://image.tmdb.org/t/p/w500/anGL2m23t2rxDL4upd3mSPY5br5.jpg",
-      "description": "13 năm trước, Finding Nemo từng cuốn hút khán giả với một câu chuyện cuốn hút và đầy cảm xúc. Bộ phim này từng gắn liền với tuổi thơ của một thế hệ khán giả. 13 năm sau, bộ ba Marlin, Nemo và Dory tiếp tục đưa người xem vào một chuyến đi thú vị không kém và chắc chắn nó sẽ lại gắn liền với một thế hệ khán giả mới.  Nhân vật chính của câu chuyện lần này không phải bố con Marlin & Nemo nữa mà là cô nàng Dory. Những mảnh ghép kí ức vụn vặt chợt này ra trong đầu Dory đã thôi thúc cô đi tìm gia đình của mình. Chính điều này đã đưa Dory lạc tới một viện hải dương học ở bên kia đại dương khiến bố con Nemo phải lên đường giải cứu người bạn của mình.",
-      "releaseInfo": "2016",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0046183",
-      "type": "movie",
-      "name": "Cậu Bé Peter Pan",
-      "poster": "https://image.tmdb.org/t/p/w500/fJJOs1iyrhKfZceANxoPxPwNGF1.jpg",
-      "description": "Câu chuyện thần tiên của Peter Pan được tiếp tục, lần này ở London, nơi đang vây hãm trong Thế chiến II. Thuyền trưởng Hook tái xuất giang hồ, bắt sống Jane, con gái của Wendy và Peter Pan phải lên đường giải cứu. Trong thành phố, giữa vòng vây của quân phát xít, Wendy, giờ đã trưởng thành, cố gắng nuôi hy vọng cho những đứa con bằng cách kể lại những cuộc gặp gỡ thần kỳ của cô ở xứ sở Never Land với Peter Pan.Tuy nhiên, Jane, cô con gái 12 tuổi của Wendy, cho rằng đó là chuyện bịa và luôn tỏ ra không tin. Cho đến một hôm, Thuyền trưởng Hook tưởng lầm Jane là Wendy và bắt cóc cô bé, đem về xứ sở Never Land để giương bẫy bắt Peter Pan. Nhiệm vụ lần này của Peter Pan là đưa cô bé Jane trở về nhà an toàn. Và nó chỉ có thể ...",
-      "releaseInfo": "1953",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0371606",
-      "type": "movie",
-      "name": "Chú Gà Siêu Quậy",
-      "poster": "https://image.tmdb.org/t/p/w500/87FpA4b90eTaw3U6zmCNikoPLir.jpg",
-      "description": "Phim kể về Chicken Little, một chú gà con nhỏ bé bị cả thị trấn Oakey Oaks chế giễu sau khi chú hoảng loạn tuyên bố rằng \"trời đang sập\" vì một mảnh của \"bầu trời\" rơi trúng đầu chú. Không ai tin lời chú, và chú trở thành trò cười.\r Một năm sau, khi đang cố gắng lấy lại danh tiếng bằng cách tham gia đội bóng chày của trường, Chicken Little lại bị một mảnh vật thể hình lục giác rơi trúng đầu lần nữa. Lần này, chú phát hiện ra rằng vật thể đó không phải là một mảnh trời, mà là một tấm ngụy trang từ một con tàu vũ trụ ngoài hành tinh! Cùng với những người bạn bị ruồng bỏ của mình – cô vịt xấu xí Abby Mallard, chú heo béo phì Runt of the Litter và chú cá không biết bơi Fish Out of Water – Chicken Little phải cố gắng cảnh báo thị trấn về cuộc xâm lược của người ngoài hành tinh và cứu thế giới, dù mọi người vẫn không tin vào chú.",
-      "releaseInfo": "2005",
-      "imdbRating": "5.7"
-    },
-    {
-      "id": "tt0120630",
-      "type": "movie",
-      "name": "Phi Đội Gà Bay",
-      "poster": "https://image.tmdb.org/t/p/w500/uWHBuvXAKFAxuKBRqHvsAQ0K9s1.jpg",
-      "description": "Kể về một câu truyện hài hước về một đàn gà tìm cách trốn thoát khỏi trang trại chăn nuôi do ông Tweedy và bà vợ độc đoán của ông ta trông coi, trước khi họ biến những con gà này thành nhân bánh bao.",
-      "releaseInfo": "2000",
-      "imdbRating": "7.1"
+      "name": "Mickey's Home Alone",
+      "poster": "https://image.tmdb.org/t/p/w500/tqep7mO0VRatflWDmYLTh8iYawy.jpg",
+      "description": "Looking forward to spending Christmas at home, Mickey's plans take a turn when Minnie surprises him and the gang with tickets to spend Christmas at a world-famous Ice Palace. In the morning rush to make it out the door, Mickey and Pluto are left behind and home alone. They find themselves protecting their home from two feisty villains, a raccoon and a weasel, who are after their Christmas dinner, while Minnie and the gang desperately try to make their way back home.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tt2224026",
@@ -548,49 +567,13 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt6587640",
+      "id": "tt2510894",
       "type": "movie",
-      "name": "Quỷ Lùn Tinh Nghịch: Chuyến Lưu Diễn Thế Giới",
-      "poster": "https://image.tmdb.org/t/p/w500/7oDN1Ed9kpMp1TGmi6iIvWwG1mh.jpg",
-      "description": "Trolls World Tour sẽ mở ra một cuộc phiêu lưu mà các nhân vật của chúng ta chưa bao giờ tưởng tượng đến trước đó. Lần này, Poppy và Branch nhận ra rằng có đến sáu bộ lạc Troll đang sinh sống ở những vùng đất khác nhau, và họ đều chỉ chuyên chú vào một thể loại nhạc duy nhất: Funk, Country, Techno, Classical, Pop và Rock. Thế giới của họ giờ đây trở nên rộng lớn hơn, nhưng cũng chính vì vậy mà nhiều rắc rối họ không lường trước được cũng xảy đến.",
-      "releaseInfo": "2020",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt5113040",
-      "type": "movie",
-      "name": "Đẳng Cấp Thú Cưng 2",
-      "poster": "https://image.tmdb.org/t/p/w500/D6DdrHkSDTLXaxc7EsukUPm3WU.jpg",
-      "description": "Đẳng Cấp Thú Cưng 2 sẽ tiếp nối câu chuyện của bom tấn mùa hè năm 2016, về những gì diễn ra trong cuộc sống của thú cưng sau khi chủ của chúng đi làm hoặc đi học hàng ngày. Giám đốc điều hành và nhà sáng lập của hãng Illumination – Chris Meledandri và người cộng sự lâu năm Janet Healy sẽ sản xuất phần tiếp theo của thương hiệu hoạt hình nguyên gốc có phần mở màn tuyệt vời nhất.",
-      "releaseInfo": "2019",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt5104604",
-      "type": "movie",
-      "name": "Đảo Của Những Chú Chó",
-      "poster": "https://image.tmdb.org/t/p/w500/wzMRUnlmPwzII2q26pRmEtY5CY3.jpg",
-      "description": "Ở thế giới xã hội giả tưởng đặt bối cảnh tại thành phố Megasaki, Nhật Bản, khi tất cả loài chó bị \"trục xuất\" đến một hòn đảo hoang vì cho rằng chúng mang mầm bệnh nguy hiểm. Câu chuyện của bộ phim mở ra khi cậu bé Atari Kobayashi 12 tuổi vô tình lạc mất chú chó cưng tên Spot và cậu bắt đầu cuộc hành trình đi tìm kiếm người bạn thân này của mình.",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0358082",
-      "type": "movie",
-      "name": "Thành Phố Robot",
-      "poster": "https://image.tmdb.org/t/p/w500/fnKCh67l2DDG9NxxIlk9IpsXQ99.jpg",
-      "description": "Phim nói về cuộc phiêu lưu của Rodney, anh có một chuyến phiêu lưu đến thành phố Robot để thực hiện ước mơ của mình là trở thành một nhà phát minh vĩ đại. Khi đến đó anh quen được rất nhiều bạn, và cũng biết được một âm mưu lớn, là có người muốn hủy diệt những con robot đã lỗi thời, Rodney muốn phá tan âm mưu đó, vậy cậu sẽ làm gì để dẹp tan âm mưu này và cứu những chú robot lỗi thời kia, hãy đón xem phim hoạt hình Thành Phố Robot",
-      "releaseInfo": "2005",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt4116284",
-      "type": "movie",
-      "name": "Câu Chuyện Lego Batman",
-      "poster": "https://image.tmdb.org/t/p/w500/s6Ex7v5OLTHaDkzH8QxpIZhLIT2.jpg",
-      "description": "Nhờ sự nghiêm khắc của người cộng sự Alfred, triệu phú Bruce Wayne phải trở thành một người cha/người thầy bất đắc dĩ cho đứa con nuôi Dick Grayson. Để giải cứu thành phố thoát khỏi bàn tay phá hoại của The Joker, Bruce/ Batman sẽ phải rũ bỏ lối làm việc đơn độc, học cách hợp tác với Robin và lực lượng cảnh sát, đứng đầu là Uỷ viên Gordon.",
-      "releaseInfo": "2017",
-      "imdbRating": "7.3"
+      "name": "Khách Sạn Huyền Bí 2",
+      "poster": "https://image.tmdb.org/t/p/w500/dJcEf7xmEqUSFSRud9LTbewBPUQ.jpg",
+      "description": "Trong Hotel Transylvania 2, chủ khách sạn ma cà rồng Dracula (Adam Sandler) giờ đã có cháu ngoại lai hai dòng máu người-ma, và đang nuôi ý định biến nó trở thành giống mình. Vấn đề nằm ở chỗ, thằng bé không hề có tố chất của ma cà rồng. Dracula đành phải tập hợp một đội ngũ “đào tạo” bao gồm Frankenstein, Người sói, Người vô hình… về làm công tác huấn luyện. Hotel Transylvania 2 hứa hẹn sẽ là một phim hoạt hình dễ thương, hài hước tuyệt vời dành cho cả gia đình trong năm nay.",
+      "releaseInfo": "2015",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt6095472",
@@ -602,94 +585,13 @@
       "imdbRating": "6.4"
     },
     {
-      "id": "tt0327084",
+      "id": "tt0371606",
       "type": "movie",
-      "name": "Bộ Tứ Tinh Nghịch",
-      "poster": "https://image.tmdb.org/t/p/w500/jtZnymorbnHY7mOiBXR14ZDJseM.jpg",
-      "description": "Sau kỳ ngủ đông dài, một nhóm động vật rừng thức dậy và kinh ngạc khi phát hiện khu rừng quen thuộc đã bị bao quanh bởi một khu dân cư mới. Gã gấu mèo láu cá RJ thuyết phục cả nhóm giúp mình thu thập thức ăn từ con người để trả món nợ nguy hiểm. Những phi vụ đột nhập đầy hài hước nhanh chóng biến cuộc sống của các loài vật thành một chuỗi rắc rối khó lường. Trong hành trình đó, RJ dần gắn bó với những người bạn mới và học được ý nghĩa thực sự của tình thân.",
-      "releaseInfo": "2006",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt2510894",
-      "type": "movie",
-      "name": "Khách Sạn Huyền Bí 2",
-      "poster": "https://image.tmdb.org/t/p/w500/dJcEf7xmEqUSFSRud9LTbewBPUQ.jpg",
-      "description": "Trong Hotel Transylvania 2, chủ khách sạn ma cà rồng Dracula (Adam Sandler) giờ đã có cháu ngoại lai hai dòng máu người-ma, và đang nuôi ý định biến nó trở thành giống mình. Vấn đề nằm ở chỗ, thằng bé không hề có tố chất của ma cà rồng. Dracula đành phải tập hợp một đội ngũ “đào tạo” bao gồm Frankenstein, Người sói, Người vô hình… về làm công tác huấn luyện. Hotel Transylvania 2 hứa hẹn sẽ là một phim hoạt hình dễ thương, hài hước tuyệt vời dành cho cả gia đình trong năm nay.",
-      "releaseInfo": "2015",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt0424095",
-      "type": "movie",
-      "name": "Chuột Đào Tẩu",
-      "poster": "https://image.tmdb.org/t/p/w500/gutZusJvadcAUfYlXKWsiShhoSP.jpg",
-      "description": "Hãy cùng theo dõi chuyến phiêu lưu bạt mạng dưới lòng thành phố Ratropolis khi chú chuột thượng lưu Roddy bị chuột cống Sid xối trôi xuống bồn cầu.",
-      "releaseInfo": "2006",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt1985966",
-      "type": "movie",
-      "name": "Cơn Mưa Thịt Viên 2",
-      "poster": "https://image.tmdb.org/t/p/w500/d6fCOFReOArgzXWQynilhVrFWDv.jpg",
-      "description": "Trong phim Cơn Mưa Thịt Viên 2, sau tai nạn hi hữu trong phần phim trước khiến hòn đảo Swallow Falls tràn ngập những món thức ăn khổng lồ, dân xứ đảo phải ra đi. Khi trở lại, họ không tin vào mắt mình khi thấy hòn đảo tràn ngập những sinh vật bằng thức ăn. Vẻ ngoài hết sức dễ thương của chúng khiến ai cũng có cảm tình. Nhưng khi đụng độ với con khủng long bánh xếp, dân đảo và nhà phát minh Flint Lockwood mới nhận ra họ đang đối diện với thảm họa mới.",
-      "releaseInfo": "2013",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt0385880",
-      "type": "movie",
-      "name": "Ngôi Nhà Ma Quái",
-      "poster": "https://image.tmdb.org/t/p/w500/cJb0OWTkeQE3f4s5aPRATPEx9hQ.jpg",
-      "description": "Quái vật dưới gầm giường đủ đáng sợ, nhưng điều gì sẽ xảy ra khi cả một ngôi nhà chạy ra ngoài để bắt bạn? Ba thanh thiếu niên nhằm mục đích tìm ra khi họ đối đầu với một ngôi nhà lân cận mục nát và mở khóa những bí mật đáng sợ của nó.",
-      "releaseInfo": "2006",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt0396555",
-      "type": "movie",
-      "name": "Gia Đình Robinsons",
-      "poster": "https://image.tmdb.org/t/p/w500/naya0zF4kT401Sx15AtwB9vpcJr.jpg",
-      "description": "Là một cậu bé tài năng, Lewis sở hữu trong tay hàng chục phát minh, trong đó có một công cụ giúp con người tìm lại ký ức đã qua của mình. Dự định tìm lại người mẹ thất lạc năm xưa của Lewis dựa vào phát minh này chưa kịp thực hiện thì nó đã bị đánh cắp. Không còn cách nào khác, Lewis đành bắt tay với Wilbur Robinson, một người lạ mặt, và cả hai người họ bắt đầu cuộc phiêu lưu mang đầy sự bất ngờ.",
-      "releaseInfo": "2007",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt0096438",
-      "type": "movie",
-      "name": "Who Framed Roger Rabbit",
-      "poster": "https://image.tmdb.org/t/p/w500/lYfRc57Kx9VgLZ48iulu0HKnM15.jpg",
-      "description": "Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her. But the stakes are quickly raised when Marvin Acme is found dead and Roger is the prime suspect.",
-      "releaseInfo": "1988",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt9848626",
-      "type": "movie",
-      "name": "Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình",
-      "poster": "https://image.tmdb.org/t/p/w500/pTGXamZdTEYTXwsxkrEULz5EFVe.jpg",
-      "description": "Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình là tập phim cuối cùng của thương hiệu với màn hóan đổi thân phận hài hước gây náo loạn cả xứ sở quái vật. Cậu con rể của Dracula đã thành công trong việc tự biến thành quái vật. Thế nhưng, dù có là giống loài nào thì bản tính hậu đậu trời ban vẫn không thể rời xa Johnny.",
-      "releaseInfo": "2022",
-      "imdbRating": "6.0"
-    },
-    {
-      "id": "tt0462538",
-      "type": "movie",
-      "name": "Gia Đình Simpson",
-      "poster": "https://image.tmdb.org/t/p/w500/gzb6P78zeFTnv9eoFYnaJ2YrZ5q.jpg",
-      "description": "After Homer accidentally pollutes the town's water supply, Springfield is encased in a gigantic dome by the EPA and the Simpsons are declared fugitives.",
-      "releaseInfo": "2007",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt14824600",
-      "type": "movie",
-      "name": "Chúa Tể Của Những Chiếc Nhẫn: Cuộc Chiến của Rohirrim",
-      "poster": "https://image.tmdb.org/t/p/w500/eZvAhw7fdnSFX37kjecHD4xVT3I.jpg",
-      "description": "Lấy bối cảnh 183 năm trước những sự kiện trong bộ ba phim gốc, “Chúa Tể Của Những Chiếc Nhẫn: Cuộc Chiến Của Rohirrim\" kể về số phận của Gia tộc của Helm Hammerhand, vị vua huyền thoại của Rohan. Cuộc tấn công bất ngờ của Wulf, lãnh chúa xảo trá và tàn nhẫn của tộc Dunlending, nhằm báo thù cho cái chết của cha hắn, đã buộc Helm và thần dân của ngài phải chống cự trong pháo đài cổ Hornburg - một thành trì vững chãi sau này được biết đến với tên gọi Helm's Deep. Tình thế ngày càng tuyệt vọng, Héra, con gái của Helm, phải dốc hết sức dẫn dắt cuộc chiến chống lại kẻ địch nguy hiểm, quyết tâm tiêu diệt bọn chúng.",
-      "releaseInfo": "2024",
-      "imdbRating": "6.3"
+      "name": "Chú Gà Siêu Quậy",
+      "poster": "https://image.tmdb.org/t/p/w500/87FpA4b90eTaw3U6zmCNikoPLir.jpg",
+      "description": "Phim kể về Chicken Little, một chú gà con nhỏ bé bị cả thị trấn Oakey Oaks chế giễu sau khi chú hoảng loạn tuyên bố rằng \"trời đang sập\" vì một mảnh của \"bầu trời\" rơi trúng đầu chú. Không ai tin lời chú, và chú trở thành trò cười.\r Một năm sau, khi đang cố gắng lấy lại danh tiếng bằng cách tham gia đội bóng chày của trường, Chicken Little lại bị một mảnh vật thể hình lục giác rơi trúng đầu lần nữa. Lần này, chú phát hiện ra rằng vật thể đó không phải là một mảnh trời, mà là một tấm ngụy trang từ một con tàu vũ trụ ngoài hành tinh! Cùng với những người bạn bị ruồng bỏ của mình – cô vịt xấu xí Abby Mallard, chú heo béo phì Runt of the Litter và chú cá không biết bơi Fish Out of Water – Chicken Little phải cố gắng cảnh báo thị trấn về cuộc xâm lược của người ngoài hành tinh và cứu thế giới, dù mọi người vẫn không tin vào chú.",
+      "releaseInfo": "2005",
+      "imdbRating": "5.7"
     },
     {
       "id": "tt2267968",
@@ -701,31 +603,67 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt2279373",
+      "id": "tt22667880",
       "type": "movie",
-      "name": "SpongeBob: Anh Hùng Lên Cạn",
-      "poster": "https://image.tmdb.org/t/p/w500/weku72gk1ykv8V9sdu3BHUagjVh.jpg",
-      "description": "Evil pirate Burger Beard is in search of the final page of a magical book that makes any evil plan he writes in it come true, but the final page happens to be the Krabby Patty secret formula. When Burger Beard endangers Bikini Bottom, SpongeBob, Patrick, Mr. Krabs, Squidward, Sandy, and Plankton must embark on a quest to retrieve the recipe and save their city...a quest that takes them to the surface world and transforms them into superheroes.",
-      "releaseInfo": "2015",
+      "name": "Cậu Bé, Chuột Chũi, Cáo Và Ngựa - The Boy, the Mole, the Fox and the Horse",
+      "poster": "https://image.tmdb.org/t/p/w500/7hFy8e9sNKBEP6sPWxgKz68sWh4.jpg",
+      "description": "Theo dõi mối quan hệ hiếm có giữa bốn người bạn trên hành trình tìm nhà của họ.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt5104604",
+      "type": "movie",
+      "name": "Đảo Của Những Chú Chó",
+      "poster": "https://image.tmdb.org/t/p/w500/wzMRUnlmPwzII2q26pRmEtY5CY3.jpg",
+      "description": "Ở thế giới xã hội giả tưởng đặt bối cảnh tại thành phố Megasaki, Nhật Bản, khi tất cả loài chó bị \"trục xuất\" đến một hòn đảo hoang vì cho rằng chúng mang mầm bệnh nguy hiểm. Câu chuyện của bộ phim mở ra khi cậu bé Atari Kobayashi 12 tuổi vô tình lạc mất chú chó cưng tên Spot và cậu bắt đầu cuộc hành trình đi tìm kiếm người bạn thân này của mình.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0462538",
+      "type": "movie",
+      "name": "Gia Đình Simpson",
+      "poster": "https://image.tmdb.org/t/p/w500/gzb6P78zeFTnv9eoFYnaJ2YrZ5q.jpg",
+      "description": "After Homer accidentally pollutes the town's water supply, Springfield is encased in a gigantic dome by the EPA and the Simpsons are declared fugitives.",
+      "releaseInfo": "2007",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0046183",
+      "type": "movie",
+      "name": "Cậu Bé Peter Pan",
+      "poster": "https://image.tmdb.org/t/p/w500/fJJOs1iyrhKfZceANxoPxPwNGF1.jpg",
+      "description": "Câu chuyện thần tiên của Peter Pan được tiếp tục, lần này ở London, nơi đang vây hãm trong Thế chiến II. Thuyền trưởng Hook tái xuất giang hồ, bắt sống Jane, con gái của Wendy và Peter Pan phải lên đường giải cứu. Trong thành phố, giữa vòng vây của quân phát xít, Wendy, giờ đã trưởng thành, cố gắng nuôi hy vọng cho những đứa con bằng cách kể lại những cuộc gặp gỡ thần kỳ của cô ở xứ sở Never Land với Peter Pan.Tuy nhiên, Jane, cô con gái 12 tuổi của Wendy, cho rằng đó là chuyện bịa và luôn tỏ ra không tin. Cho đến một hôm, Thuyền trưởng Hook tưởng lầm Jane là Wendy và bắt cóc cô bé, đem về xứ sở Never Land để giương bẫy bắt Peter Pan. Nhiệm vụ lần này của Peter Pan là đưa cô bé Jane trở về nhà an toàn. Và nó chỉ có thể ...",
+      "releaseInfo": "1953",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt9848626",
+      "type": "movie",
+      "name": "Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình",
+      "poster": "https://image.tmdb.org/t/p/w500/pTGXamZdTEYTXwsxkrEULz5EFVe.jpg",
+      "description": "Khách Sạn Huyền Bí: Ma Cà Rồng Biến Hình là tập phim cuối cùng của thương hiệu với màn hóan đổi thân phận hài hước gây náo loạn cả xứ sở quái vật. Cậu con rể của Dracula đã thành công trong việc tự biến thành quái vật. Thế nhưng, dù có là giống loài nào thì bản tính hậu đậu trời ban vẫn không thể rời xa Johnny.",
+      "releaseInfo": "2022",
       "imdbRating": "6.0"
     },
     {
-      "id": "tt3014284",
+      "id": "tt0058536",
       "type": "movie",
-      "name": "Câu Chuyện Lego: Ninjago",
-      "poster": "https://image.tmdb.org/t/p/w500/ukmBsmxBHNflQInnKUU2Fv8L7dP.jpg",
-      "description": "Tác phẩm hoạt hình hài hước xoay quanh sáu ninja trẻ tuổi sống trên hòn đảo Ninjago. Ban đêm, họ là những chiến binh tài năng, tận dụng kỹ năng võ thuật để chiến đấu với các ác nhân và quái vật. Ban ngày, họ trở về với xuất thân là những cô cậu học trò tuổi teen và phải đối đầu với \"kẻ thù\" lớn nhất là trường học.",
-      "releaseInfo": "2017",
-      "imdbRating": "6.1"
+      "name": "Rudolph the Red-Nosed Reindeer",
+      "poster": "https://image.tmdb.org/t/p/w500/xjAElUhXuc7zFJPj3qUHjcySNsE.jpg",
+      "description": "Sam the snowman tells us the story of a young red-nosed reindeer who, after being ousted from the reindeer games because of his glowing nose, teams up with Hermey, an elf who wants to be a dentist, and Yukon Cornelius, the prospector. They run into the Abominable Snowman and find a whole island of misfit toys. Rudolph vows to see if he can get Santa to help the toys, and he goes back to the North Pole on Christmas Eve. But Santa's sleigh is fogged in. But when Santa looks over Rudolph, he gets a very bright idea...",
+      "releaseInfo": "1964",
+      "imdbRating": "8.0"
     },
     {
-      "id": "tt0055254",
+      "id": "tt0385880",
       "type": "movie",
-      "name": "101 Chú Chó Đốm",
-      "poster": "https://image.tmdb.org/t/p/w500/kSlYq6FrBUviGSEh8v4L9nrSnBT.jpg",
-      "description": "Phim 101 Chú Chó Đốm là bộ phim hoạt hình thứ 17 của hãng Walt Disney, ra mắt vào đầu thập niên 1960. Lấy bối cảnh ở London (Anh), phim kể về gia đình của hai chú chó đốm – Pongo và Purdy sống cùng hai người chủ tốt bụng là Roger – Anita. Khi Purdy sinh ra 15 chú chó đốm xinh xắn thì người bạn cũ của Anita là Cruella De Ville muốn mua lại cả ổ để lột da làm áo lông.Bị từ chối, Cruella đã cử tay sai đi bắt trộm các chú chó đốm con Pongo và Purdy quyết vượt đường xa vạn dặm đi tìm lại các con. Trên đường đi, cả hai còn phát hiện ra có rất nhiều chó đốm con khác cũng bị “mụ phù thủy” Cruella bắt trộm. Sau một hành trình gian nan và hiểm nguy, 101 chú chó đốm đàn tụ với hai người chủ Roger và Anita vào đúng dịp Giáng sinh ấm áp. Chúc ...",
-      "releaseInfo": "1961",
-      "imdbRating": "7.3"
+      "name": "Ngôi Nhà Ma Quái",
+      "poster": "https://image.tmdb.org/t/p/w500/cJb0OWTkeQE3f4s5aPRATPEx9hQ.jpg",
+      "description": "Quái vật dưới gầm giường đủ đáng sợ, nhưng điều gì sẽ xảy ra khi cả một ngôi nhà chạy ra ngoài để bắt bạn? Ba thanh thiếu niên nhằm mục đích tìm ra khi họ đối đầu với một ngôi nhà lân cận mục nát và mở khóa những bí mật đáng sợ của nó.",
+      "releaseInfo": "2006",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt0061852",
@@ -737,31 +675,22 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt0848537",
+      "id": "tt0396555",
       "type": "movie",
-      "name": "Trận Hùng Chiến Xứ Sở Lá Cây",
-      "poster": "https://image.tmdb.org/t/p/w500/7dmXGbmfhF29hIcz9FYPaxkjOg2.jpg",
-      "description": "Mary Katherine cùng các chiến hữu tí hon và khổng lồ bất đắc dĩ chống lại những thế lực đen tối để bảo vệ thế giới tươi đẹp bấy lâu của họ. Khi teaser có độ dài vài giây của bộ phim được phát hành vào mùa hè năm ngoái, nhiều suy đoán cho rằng Epic có chút gì đó hao hao các bộ phim khác như Ferngully: The Last Rainforest hay thậm chí là Avatar của James Cameron. Đạo diễn Chris Wedge chia sẻ: “Tôi ghét việc liên hệ Epic với những bộ phim khác. Nhưng có thể nói bộ phim giống như một chuyến phiêu lưu trong thế giới rộng lớn mênh mông của Star Wars và khiến cho khán giả hoàn toàn chìm đắm trong một thế giới diệu kỳ, mơ mộng và nên thơ như Avatar.",
-      "releaseInfo": "2013",
-      "imdbRating": "6.6"
+      "name": "Gia Đình Robinsons",
+      "poster": "https://image.tmdb.org/t/p/w500/naya0zF4kT401Sx15AtwB9vpcJr.jpg",
+      "description": "Là một cậu bé tài năng, Lewis sở hữu trong tay hàng chục phát minh, trong đó có một công cụ giúp con người tìm lại ký ức đã qua của mình. Dự định tìm lại người mẹ thất lạc năm xưa của Lewis dựa vào phát minh này chưa kịp thực hiện thì nó đã bị đánh cắp. Không còn cách nào khác, Lewis đành bắt tay với Wilbur Robinson, một người lạ mặt, và cả hai người họ bắt đầu cuộc phiêu lưu mang đầy sự bất ngờ.",
+      "releaseInfo": "2007",
+      "imdbRating": "6.9"
     },
     {
-      "id": "tt10298810",
+      "id": "tt2279373",
       "type": "movie",
-      "name": "Lightyear: Cảnh Sát Vũ Trụ",
-      "poster": "https://image.tmdb.org/t/p/w500/qVdpItrjj0dSNGXE9CAaRIGSti2.jpg",
-      "description": "Bộ phim kể về chuyến hành trình hành động kết hợp khoa học viễn tưởng nhằm giới thiệu câu chuyện về nguồn gốc của nhân vật Buzz Lightyear — người anh hùng đã truyền cảm hứng sáng tạo ra đồ chơi. “Lightyear” sẽ theo chân Cảnh Sát Vũ Trụ huyền thoại trong cuộc hành trình bước ra ngoài không gian cùng với một nhóm chiến binh đầy tham vọng và người bạn đồng hành là chú mèo máy Sox.",
-      "releaseInfo": "2022",
-      "imdbRating": "6.1"
-    },
-    {
-      "id": "tt3554046",
-      "type": "movie",
-      "name": "Space Jam: Kỷ Nguyên Mới",
-      "poster": "https://image.tmdb.org/t/p/w500/6auJEiDWM1Ihk4HqK9iyRFe498.jpg",
-      "description": "Superstar LeBron James và con trai nhỏ, Dom, bị mắc kẹt trong không gian kỹ thuật số bởi một kẻ lừa đảo ai. Để về nhà một cách an toàn, LeBron đã hợp tác với Bugs Bunny, Daffy Duck và phần còn lại của LOONEY TUNES GANG cho một trận bóng rổ cổ phần cao chống lại các nhà vô địch được số hóa của AI của Tòa án - một đội hình nâng cấp được gọi là Squad Goon.",
-      "releaseInfo": "2021",
-      "imdbRating": "4.5"
+      "name": "SpongeBob: Anh Hùng Lên Cạn",
+      "poster": "https://image.tmdb.org/t/p/w500/weku72gk1ykv8V9sdu3BHUagjVh.jpg",
+      "description": "Evil pirate Burger Beard is in search of the final page of a magical book that makes any evil plan he writes in it come true, but the final page happens to be the Krabby Patty secret formula. When Burger Beard endangers Bikini Bottom, SpongeBob, Patrick, Mr. Krabs, Squidward, Sandy, and Plankton must embark on a quest to retrieve the recipe and save their city...a quest that takes them to the surface world and transforms them into superheroes.",
+      "releaseInfo": "2015",
+      "imdbRating": "6.0"
     },
     {
       "id": "tt0983193",
@@ -773,6 +702,15 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt3554046",
+      "type": "movie",
+      "name": "Space Jam: Kỷ Nguyên Mới",
+      "poster": "https://image.tmdb.org/t/p/w500/6auJEiDWM1Ihk4HqK9iyRFe498.jpg",
+      "description": "Superstar LeBron James và con trai nhỏ, Dom, bị mắc kẹt trong không gian kỹ thuật số bởi một kẻ lừa đảo ai. Để về nhà một cách an toàn, LeBron đã hợp tác với Bugs Bunny, Daffy Duck và phần còn lại của LOONEY TUNES GANG cho một trận bóng rổ cổ phần cao chống lại các nhà vô địch được số hóa của AI của Tòa án - một đội hình nâng cấp được gọi là Squad Goon.",
+      "releaseInfo": "2021",
+      "imdbRating": "4.5"
+    },
+    {
       "id": "tt2872750",
       "type": "movie",
       "name": "Cừu Quê Ra Phố",
@@ -782,13 +720,21 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt0166813",
+      "id": "tt0358082",
       "type": "movie",
-      "name": "Spirit: Ngựa Giống Nòi Cimarron",
-      "poster": "https://image.tmdb.org/t/p/w500/bBEkKDQFianNYwGWR7gJfPVakmG.jpg",
-      "description": "Against impossible odds, Spirit, a young mustang, sets out across the majestic wilderness to regain his freedom and save his homeland. Along the way, he forms a friendship with a young Lakota brave, outwits a squadron of soldiers, and ultimately, finds love.",
-      "releaseInfo": "2002",
-      "imdbRating": "7.2"
+      "name": "Thành Phố Robot",
+      "poster": "https://image.tmdb.org/t/p/w500/fnKCh67l2DDG9NxxIlk9IpsXQ99.jpg",
+      "description": "Phim nói về cuộc phiêu lưu của Rodney, anh có một chuyến phiêu lưu đến thành phố Robot để thực hiện ước mơ của mình là trở thành một nhà phát minh vĩ đại. Khi đến đó anh quen được rất nhiều bạn, và cũng biết được một âm mưu lớn, là có người muốn hủy diệt những con robot đã lỗi thời, Rodney muốn phá tan âm mưu đó, vậy cậu sẽ làm gì để dẹp tan âm mưu này và cứu những chú robot lỗi thời kia, hãy đón xem phim hoạt hình Thành Phố Robot",
+      "releaseInfo": "2005",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt26443610",
+      "type": "movie",
+      "name": "Gatto: Cuộc Phiêu Lưu Của Mèo Nero",
+      "poster": "https://image.tmdb.org/t/p/w500/yYfpM93xdieTa8NCP6WHx2DyDRp.jpg",
+      "description": "Sau nhiều năm len lỏi giữa thành phố đầy kênh rạch và mê tín, một chú mèo đen tên Nero bắt đầu tự hỏi liệu mình có đang sống đúng cuộc đời hay không. Mang nợ một ông trùm mèo địa phương, Nero rơi vào tình thế khó xử và buộc phải xây dựng một tình bạn hoàn toàn không ngờ tới — mối gắn kết có thể cuối cùng sẽ dẫn cậu đến với mục đích sống của mình, nếu Venice không quật ngã cậu trước.",
+      "releaseInfo": "2027"
     },
     {
       "id": "tt1620981",
@@ -800,13 +746,13 @@
       "imdbRating": "5.9"
     },
     {
-      "id": "tt18069420",
+      "id": "tt1231580",
       "type": "movie",
-      "name": "Phim Xì Trum",
-      "poster": "https://image.tmdb.org/t/p/w500/tUrFbF23xEB6plOUIHSa65F0LS2.jpg",
-      "description": "Câu chuyện trở lại với ngôi làng Xì Trum, nơi mà mỗi ngày đều là lễ hội. Bỗng một ngày, sự yên bình của ngôi làng bị phá vỡ khi Tí Vua bị bắt cóc một cách bí ẩn bởi hai phù thủy độc ác Gà Mên và Cà Mên. Từ đây, Tí Cô Nương phải dẫn dắt các Tí đi vào thế giới thực để giải cứu ông. Với sự giúp đỡ của những người bạn mới, các Tí sẽ bước vào cuộc phiêu lưu khám phá định mệnh của mình để cứu lấy vũ trụ.",
-      "releaseInfo": "2025",
-      "imdbRating": "4.3"
+      "name": "Sóc Siêu Quậy 2",
+      "poster": "https://image.tmdb.org/t/p/w500/3CGyuasZiDYn9w5kydXRBJB0X1G.jpg",
+      "description": "Alvin and the Chipmunks 2 là một bộ phim hoạt hình hài hành động Mỹ 2009 của đạo diễn Betty Thomas. Phim được viết bởi Jon Vitti, Jonathan Aibel và Glenn Berger, được phát hành bởi Twentieth Century Fox và được sản xuất bởi Fox 2000 Pictures, Regency Enterprises và Bagdasarian Company.",
+      "releaseInfo": "2009",
+      "imdbRating": "4.6"
     },
     {
       "id": "tt5779228",
@@ -818,21 +764,58 @@
       "imdbRating": "5.7"
     },
     {
-      "id": "tt22667880",
+      "id": "tt0096438",
       "type": "movie",
-      "name": "Cậu Bé, Chuột Chũi, Cáo Và Ngựa - The Boy, the Mole, the Fox and the Horse",
-      "poster": "https://image.tmdb.org/t/p/w500/7hFy8e9sNKBEP6sPWxgKz68sWh4.jpg",
-      "description": "Theo dõi mối quan hệ hiếm có giữa bốn người bạn trên hành trình tìm nhà của họ.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8"
+      "name": "Who Framed Roger Rabbit",
+      "poster": "https://image.tmdb.org/t/p/w500/lYfRc57Kx9VgLZ48iulu0HKnM15.jpg",
+      "description": "Toon star Roger is worried that his wife Jessica is playing pattycake with someone else, so the studio hires detective Eddie Valiant to snoop on her. But the stakes are quickly raised when Marvin Acme is found dead and Roger is the prime suspect.",
+      "releaseInfo": "1988",
+      "imdbRating": "7.7"
     },
     {
-      "id": "tt43677787",
+      "id": "tt7504818",
       "type": "movie",
-      "name": "Family Guy The Peter Clause",
-      "poster": "https://image.tmdb.org/t/p/w500/rlpYUS3wS75R05z3Mf1J6h3RJR1.jpg",
-      "description": "Peter and his friends compete to become Quahog's official town Santa. When Peter loses the competition, he decides to create a memorable spectacle instead of accepting it maturely.",
-      "releaseInfo": "2026"
+      "name": "Ron: Chú Robot Khác Biệt",
+      "poster": "https://image.tmdb.org/t/p/w500/gOyG81yzSoXUW8jLAO1SPCwJOMZ.jpg",
+      "description": "Lấy bối cảnh ở một thế giới nơi những chú robot có thể đi đứng, nói chuyện, kết nối kỹ thuật số và đã trở thành bạn thân của trẻ em, Ron - Chú Robot Khác Biệt kể về câu chuyện của một cậu bé 11 tuổi nhận thấy rằng người bạn robot của mình hoạt động không như bình thường. Cậu cố gắng hướng dẫn chú robot nhưng tất cả dường như trở thành một cuộc trải nghiệm đầy hài hước, ấm áp và đầy ý nghĩa về tình bạn trong thế giới chỉ có thuật toán và mạng xã hội.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt2017020",
+      "type": "movie",
+      "name": "Xì Trum 2",
+      "poster": "https://image.tmdb.org/t/p/w500/yVYSRhwll67OR1PDL24kodDXjWG.jpg",
+      "description": "Phần 2 của The Smurfs 2 lần này vẫn sẽ tiếp nối câu chuyện từ mở đầu, với cuộc sống hạnh phúc của ngôi làng cổ tích và cuộc đối đầu giữa Xì Trum và lão phù thủy gian ác Gargamel. Sau khi bị thất bại trước các cư dân Xì Trum trong phần 1, phù thủy Gargamel lại nghĩ ra chiêu trò mới để hãm hại ngôi làng tí hon. Hắn phù phép tạo ra “Xì Trum hư” – 2 Xì Trum da xám với tính cách nghịch ngợm. Bộ đôi này cùng tên phù thủy gian ác sẽ là nhân tố mới trong The Smurfs 2 đối đầu với bộ tộc da xanh.",
+      "releaseInfo": "2013",
+      "imdbRating": "5.3"
+    },
+    {
+      "id": "tt0055254",
+      "type": "movie",
+      "name": "101 Chú Chó Đốm",
+      "poster": "https://image.tmdb.org/t/p/w500/kSlYq6FrBUviGSEh8v4L9nrSnBT.jpg",
+      "description": "Phim 101 Chú Chó Đốm là bộ phim hoạt hình thứ 17 của hãng Walt Disney, ra mắt vào đầu thập niên 1960. Lấy bối cảnh ở London (Anh), phim kể về gia đình của hai chú chó đốm – Pongo và Purdy sống cùng hai người chủ tốt bụng là Roger – Anita. Khi Purdy sinh ra 15 chú chó đốm xinh xắn thì người bạn cũ của Anita là Cruella De Ville muốn mua lại cả ổ để lột da làm áo lông.Bị từ chối, Cruella đã cử tay sai đi bắt trộm các chú chó đốm con Pongo và Purdy quyết vượt đường xa vạn dặm đi tìm lại các con. Trên đường đi, cả hai còn phát hiện ra có rất nhiều chó đốm con khác cũng bị “mụ phù thủy” Cruella bắt trộm. Sau một hành trình gian nan và hiểm nguy, 101 chú chó đốm đàn tụ với hai người chủ Roger và Anita vào đúng dịp Giáng sinh ấm áp. Chúc ...",
+      "releaseInfo": "1961",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt18069420",
+      "type": "movie",
+      "name": "Phim Xì Trum",
+      "poster": "https://image.tmdb.org/t/p/w500/tUrFbF23xEB6plOUIHSa65F0LS2.jpg",
+      "description": "Câu chuyện trở lại với ngôi làng Xì Trum, nơi mà mỗi ngày đều là lễ hội. Bỗng một ngày, sự yên bình của ngôi làng bị phá vỡ khi Tí Vua bị bắt cóc một cách bí ẩn bởi hai phù thủy độc ác Gà Mên và Cà Mên. Từ đây, Tí Cô Nương phải dẫn dắt các Tí đi vào thế giới thực để giải cứu ông. Với sự giúp đỡ của những người bạn mới, các Tí sẽ bước vào cuộc phiêu lưu khám phá định mệnh của mình để cứu lấy vũ trụ.",
+      "releaseInfo": "2025",
+      "imdbRating": "4.3"
+    },
+    {
+      "id": "tt0424095",
+      "type": "movie",
+      "name": "Chuột Đào Tẩu",
+      "poster": "https://image.tmdb.org/t/p/w500/gutZusJvadcAUfYlXKWsiShhoSP.jpg",
+      "description": "Hãy cùng theo dõi chuyến phiêu lưu bạt mạng dưới lòng thành phố Ratropolis khi chú chuột thượng lưu Roddy bị chuột cống Sid xối trôi xuống bồn cầu.",
+      "releaseInfo": "2006",
+      "imdbRating": "6.6"
     },
     {
       "id": "tt0114148",
@@ -844,48 +827,40 @@
       "imdbRating": "6.7"
     },
     {
-      "id": "tt8337264",
+      "id": "tt1985966",
       "type": "movie",
-      "name": "Phi đội gà bay: Âm mưu gà nugget",
-      "poster": "https://image.tmdb.org/t/p/w500/4YIAX1XGcdVwtvYpqj1w79EvMLE.jpg",
-      "description": "Một đàn gà dũng cảm tập hợp lại để cứu loài gia cầm khỏi mối đe dọa mới đáng ngại: trang trại gần đó đang âm mưu điều gì đó đáng ngờ.",
-      "releaseInfo": "2023",
+      "name": "Cơn Mưa Thịt Viên 2",
+      "poster": "https://image.tmdb.org/t/p/w500/d6fCOFReOArgzXWQynilhVrFWDv.jpg",
+      "description": "Trong phim Cơn Mưa Thịt Viên 2, sau tai nạn hi hữu trong phần phim trước khiến hòn đảo Swallow Falls tràn ngập những món thức ăn khổng lồ, dân xứ đảo phải ra đi. Khi trở lại, họ không tin vào mắt mình khi thấy hòn đảo tràn ngập những sinh vật bằng thức ăn. Vẻ ngoài hết sức dễ thương của chúng khiến ai cũng có cảm tình. Nhưng khi đụng độ với con khủng long bánh xếp, dân đảo và nhà phát minh Flint Lockwood mới nhận ra họ đang đối diện với thảm họa mới.",
+      "releaseInfo": "2013",
       "imdbRating": "6.3"
     },
     {
-      "id": "tt0328880",
+      "id": "tt0166813",
       "type": "movie",
-      "name": "Anh Em Nhà Gấu",
-      "poster": "https://image.tmdb.org/t/p/w500/otptPbEY0vBostmo95xwiiumMJm.jpg",
-      "description": "Cách đây từ rất lâu, khi Trái Đất vừa mới thoát ra khỏi Kỉ Băng hà, có ba anh em nọ là thợ săn tại vùng đất là châu Mĩ ngày nay. Sau khi người anh cả Sitka (D. B. Sweeney) bị gấu giết chết, ngươi em út tính khí bốc đồng Kenai (Joaquin Phoenix) đã giết những con gấu để trả thù, nhưng cậu đã bị Những Linh Hồn Lớn biến thành một con gấu. Denahi (Jason Raize), người anh thứ hai, đã bắt gặp chú gấu này và với ý nghĩ rằng nó đã giết chết Kenai, anh đã truy đuổi nó để trả thù. Anh em săn đuổi nhau, và cơ hội sống sót duy nhất cho Kenai là phải kết bạn với kẻ thù truyền kiếp của mình là một chú gấu xám Bắc Mĩ con tên là Koda (Jeremy Suarez). Và trong hành trình đó, chính Koda đã cho Kenai thấy ý nghĩ thực sự của tình anh ...",
-      "releaseInfo": "2003",
-      "imdbRating": "6.9"
+      "name": "Spirit: Ngựa Giống Nòi Cimarron",
+      "poster": "https://image.tmdb.org/t/p/w500/bBEkKDQFianNYwGWR7gJfPVakmG.jpg",
+      "description": "Against impossible odds, Spirit, a young mustang, sets out across the majestic wilderness to regain his freedom and save his homeland. Along the way, he forms a friendship with a young Lakota brave, outwits a squadron of soldiers, and ultimately, finds love.",
+      "releaseInfo": "2002",
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt0138749",
+      "id": "tt14362112",
       "type": "movie",
-      "name": "Đường Tới El Dorado",
-      "poster": "https://image.tmdb.org/t/p/w500/hb57LHwngSpSTA8wDw5FfwUUbzF.jpg",
-      "description": "Hai kẻ lừa đảo người Tây Ban Nha thắng được tấm bản đồ đến thành phố vàng huyền thoại, nhưng mọi chuyện không diễn ra như kế hoạch khi họ đến El Dorado.",
-      "releaseInfo": "2000",
-      "imdbRating": "6.9"
+      "name": "Quỷ Lùn Tinh Nghịch 3: Đồng Tâm Hiệp Nhạc",
+      "poster": "https://image.tmdb.org/t/p/w500/zigNOyCkhmuBl16Fnd2s7SWZOmJ.jpg",
+      "description": "Sự xuất hiện đột ngột của John Dory, anh trai thất lạc đã lâu của Branch mở ra quá khứ bí mật được che giấu bấy lâu nay của Branch. Đó là quá khứ về một ban nhạc có tên BroZone từng rất nổi tiếng nhưng đã tan rã. Hành trình đi tìm lại các thành viên để làm một ban nhạc như xưa trở thành chuyến phiêu lưu âm nhạc đầy cảm xúc, tràn trề hi vọng về một cuộc sum họp gia đình tuyệt với nhất.",
+      "releaseInfo": "2023",
+      "imdbRating": "6.0"
     },
     {
-      "id": "tt3411444",
+      "id": "tt23572848",
       "type": "movie",
-      "name": "Ferdinand Phiêu Lưu Ký",
-      "poster": "https://image.tmdb.org/t/p/w500/fz4MgK2qfxqepRfz7ZNCBbiJvgo.jpg",
-      "description": "FERDINAND là câu chuyện về một chú bò to xác trong một thế giới nhỏ bé. Vì ngoại hình quá khổ của mình, chú bò biến thành sinh vật nguy hiểm trong mắt mọi người. Ferdinand bị chia cắt khỏi gia đình và được đưa đến một nơi thật xa xôi. Chú bò tội nghiệp gặp gỡ những người bạn \"hoàn cảnh\" bao gồm một chú dê quái chiêu, bộ ba siêu nhím tưng tửng và một đàn bò sặc sỡ màu sắc. Và rồi hàng loạt chuyến phiêu lưu điên rồ nhất bắt đầu. Ferdinand cùng đồng bọn chu du khắp các thành phố và vùng quê của xứ sở Tây Ban Nha.",
-      "releaseInfo": "2017",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt6113186",
-      "type": "movie",
-      "name": "Shrek 5",
-      "poster": "https://image.tmdb.org/t/p/w500/zVGvsXptUWd1PgptipLNoIQYytW.jpg",
-      "description": "Shrek, Donkey and Fiona team up for another whirlwind, big-city adventure—this time, along with their sons Fergus and Farkle, they travel to the magical city of Further, Further Away to rescue Felicia, who has left the swamp to learn magic.",
-      "releaseInfo": "2027"
+      "name": "SpongeBob: Lời Nguyền Hải Tặc",
+      "poster": "https://image.tmdb.org/t/p/w500/e500bc4RlVRHCGnFq6B66hvt0kP.jpg",
+      "description": "Desperate to be a big guy, SpongeBob sets out to prove his bravery to Mr. Krabs by following The Flying Dutchman—a mysterious swashbuckling ghost pirate—on a seafaring adventure that takes him to the deepest depths of the deep sea, where no Sponge has gone before.",
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
     },
     {
       "id": "tt1361336",
@@ -895,6 +870,33 @@
       "description": "“Sau nhiều năm chành chọe, nay cặp kỳ phùng địch thủ nổi tiếng nhất thế giới Tom và Jerry đã làm hòa, khăn gói rời khỏi mái nhà chung, và bắt đầu hành trình của riêng mình. Chuột Jerry nay trú ngụ tại một khách sạn sang trọng, nơi chuẩn bị tổ chức một đám cưới Thế kỷ. Cô nhân viên mới Kayla được giao cho nhiệm vụ đuổi Jerry đi nên mang về một chàng mèo “mình đầy kinh nghiệm” đối phó với chuột, không ai khác chính là Tom. Và thế là cuộc chiến mèo - chuột lại nổ ra, kéo theo loạt rắc rối cho khách sạn, và biết bao tình huống dở khóc dở cười.“",
       "releaseInfo": "2021",
       "imdbRating": "5.3"
+    },
+    {
+      "id": "tt10298810",
+      "type": "movie",
+      "name": "Lightyear: Cảnh Sát Vũ Trụ",
+      "poster": "https://image.tmdb.org/t/p/w500/qVdpItrjj0dSNGXE9CAaRIGSti2.jpg",
+      "description": "Bộ phim kể về chuyến hành trình hành động kết hợp khoa học viễn tưởng nhằm giới thiệu câu chuyện về nguồn gốc của nhân vật Buzz Lightyear — người anh hùng đã truyền cảm hứng sáng tạo ra đồ chơi. “Lightyear” sẽ theo chân Cảnh Sát Vũ Trụ huyền thoại trong cuộc hành trình bước ra ngoài không gian cùng với một nhóm chiến binh đầy tham vọng và người bạn đồng hành là chú mèo máy Sox.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt8337264",
+      "type": "movie",
+      "name": "Phi đội gà bay: Âm mưu gà nugget",
+      "poster": "https://image.tmdb.org/t/p/w500/4YIAX1XGcdVwtvYpqj1w79EvMLE.jpg",
+      "description": "Một đàn gà dũng cảm tập hợp lại để cứu loài gia cầm khỏi mối đe dọa mới đáng ngại: trang trại gần đó đang âm mưu điều gì đó đáng ngờ.",
+      "releaseInfo": "2023",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt6495056",
+      "type": "movie",
+      "name": "Nhà Vịt Di Cư",
+      "poster": "https://image.tmdb.org/t/p/w500/tq9dWzV5IORonLIsBqUjYhVaBwa.jpg",
+      "description": "Nhà Vịt Di Cư theo chân một gia đình vịt trời gồm vịt bố, vịt mẹ, cậu con trai tuổi teen Dax và vịt út Gwen, trong lần đầu tiên trải nghiệm chuyến di cư tiến về phía nam để trú đông. Thế nhưng, niềm vui vẻ sự háo hức kéo dài không bao lâu, gia đình vịt nhận ra, họ đang bay ngược chiều với tất cả các đàn vịt khác. Không kịp quay đầu, họ bất ngờ gặp phải loạt “chướng ngại vật” là những tòa nhà cao tầng của thành phố hiện đại. Liên tiếp sau đó là những thước phim đầy kịch tính nhưng vô cùng hài hước của nhà vịt trong quá trình khám phá đô thị mới.",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6"
     }
   ]
 }
