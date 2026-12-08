@@ -1,6 +1,116 @@
 {
   "metas": [
     {
+      "id": "tt23489218",
+      "type": "series",
+      "name": "Trại Hoa Đỏ",
+      "poster": "https://phimimg.com/uploads/movies/20261208/trai-hoa-do-poster.webp",
+      "description": "Một doanh nhân đưa vị hôn thê cùng con trai nhỏ của cô đến một khu nghỉ dưỡng tươi đẹp. Tại đó, anh mau chóng bị kéo vào một cuộc điều tra án mạng.",
+      "releaseInfo": "2022",
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt30624158",
+      "type": "series",
+      "name": "Tết Ở Làng Địa Ngục",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tet-o-lang-dia-nguc-poster.webp",
+      "description": "Tết Ở Làng Địa Ngục các hậu duệ của một băng cướp khét tiếng điều tra hàng loạt án mạng tàn bạo ở làng của họ. Liệu đây là nghiệp chướng hay “tác phẩm” của kẻ báo thù?",
+      "releaseInfo": "2023",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt39394412",
+      "type": "series",
+      "name": "Cuộc Chiến Hạ Lưu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/cuoc-chien-ha-luu-poster.webp",
+      "description": "Giữa cuộc chiến mưu sinh khốc liệt nơi đô thị hào nhoáng, một gia đình gồm già trẻ lớn bé trong một xóm nghèo bỗng đứng trước nguy cơ mất đi chốn nương thân duy nhất. Khi biến cố ập đến, quá khứ, bí mật và toan tính riêng của mỗi người dần lộ diện. Liệu họ sẽ cùng nhau vượt qua hay chính những ẩn khuất ấy sẽ xé nát mái ấm mong manh này?",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt40392585",
+      "type": "series",
+      "name": "Vì Mẹ Anh Phán Chia Tay",
+      "poster": "https://phimimg.com/uploads/movies/20261208/vi-me-anh-phan-chia-tay-poster.webp",
+      "description": "Triệu Phú giả liệt để tránh cuộc hôn nhân sắp đặt và bất ngờ gặp lại cô hộ lý là oan gia năm xưa. Khi tình yêu vừa chớm nở, gia đình thúc ép anh cưới cô dâu \"over hợp\" để giữ mạng. Số phận, gia đình và tình yêu - anh sẽ chọn điều gì?",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt30790009",
+      "type": "series",
+      "name": "Yêu Trước Ngày Cưới",
+      "poster": "https://phimimg.com/uploads/movies/20261208/yeu-truoc-ngay-cuoi-poster.webp",
+      "description": "Yêu trước ngày cưới lột tả một cách chân thật về quan điểm tình yêu và lối sống tình dục của giới trẻ hiện nay. Không chỉ bóc tách những vấn đề nhức nhối, những góc khuất trước (lẫn ngoài) hôn nhân mà giới trẻ phải đối diện, phim còn là hành trình trưởng thành của người trẻ, lựa chọn con đường khiến mình cảm thấy tự do và hạnh phúc nhất.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt39172319",
+      "type": "series",
+      "name": "Mặt Trời Mùa Đông",
+      "poster": "https://phimimg.com/uploads/movies/20261208/mat-troi-mua-dong-poster.webp",
+      "description": "Minh Hoàng và Minh Huy là hai anh em sinh đôi vô cùng gắn bó. Trong một vụ án mạng được sắp đặt, Minh Huy đã bị bọn xấu bắt đi và thay đổi tên họ. Mặc dù duyên trời khiến hai anh em có cơ hội đoàn tụ, nhưng chưa kịp vui vẻ họ đã tiếp tục bị cuốn vào vòng xoáy giết chóc.",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt41114612",
+      "type": "series",
+      "name": "Bóng Ma Hạnh Phúc",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bong-ma-hanh-phuc-poster.webp",
+      "description": "Bóng Ma Hạnh Phúc xoay quanh cuộc hôn nhân đầy rạn nứt giữa Hoàng Dũng và Thanh Mai khi người vợ từ bỏ sự nghiệp để làm hậu phương nhưng lại bị chồng phản bội bởi sự xuất hiện của \"tiểu tam\" Như Trang, từ đó phơi bày những ích kỷ, dối trá và bi kịch ẩn sau vỏ bọc gia đình hoàn mỹ.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt20872964",
+      "type": "series",
+      "name": "Tiếng Sét Trong Mưa",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tieng-set-trong-mua-poster.webp",
+      "description": "Tiếng sét trong mưa xoay quanh hai nhân vật chính là Khải Duy (Cao Minh Đạt) và Thị Bình (Nhật Kim Anh). Trở về quê sau nhiều năm du học xứ trời Tây, cậu Ba Khải Duy đã đem lòng yêu một cô hầu tên Thị Bình, người mang trên mình nét hồn nhiên và sự hiền lành, ngây thơ trong sáng. Hai con người đã dành trọn trái tim cho đối phương và cuối cùng Thị Bình mang thai. Giông bão cũng từ đấy kéo đến, trút xuống cuộc đời cô khi đã để bà Hội (Diệu Đức) – mẹ của Khải Duy phát hiện, hành hạ và buộc cô phải gieo mình xuống sông tự vẫn nhưng không thành, từ đó bỏ xứ ra đi. Thời gian dần trôi, Khải Duy trở thành ông chủ đồn điền cao su giàu có đầy uy lực. Đứa con của anh và Thị Bình ngày nào cũng đã trưởng thành và được Khải Duy đổi tên thành Thanh Bình (Quốc Huy), như một cách để tưởng nhớ người phụ nữ mà cả đời Khải Duy yêu thương. Trong một lần, Thanh Bình đã cứu được Phượng (Oanh Kiều) – một cô gái suýt bị hãm hiếp trong rừng cao su và sau đó đem lòng yêu cô. Phượng được nhận vào phụ việc trong gia đình Khải Duy. Tình cảm giữa cô và Bình ngày càng sâu đậm cho đến một ngày, những uẩn khúc hai mươi mấy năm về trước được phơi bày khi mẹ của Phượng lên thăm con gái. Cuộc tình đang nồng thắm của Bình và Phượng bỗng chốc trở thành nỗi đau chới với bên bờ loạn luân...",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt33111580",
+      "type": "series",
+      "name": "Đi Giữa Trời Rực Rỡ",
+      "poster": "https://phimimg.com/uploads/movies/20261208/di-giua-troi-ruc-ro-poster.webp",
+      "description": "Lấy bối cảnh vùng cao, Đi giữa trời rực rỡ xoay quanh cuộc sống của cô gái trẻ người Dao tên Pu (Thu Hà Ceri). Pu mang trong mình nhiều hoài bão, ước mơ và là niềm tự hào của làng khi trúng tuyển đại học trên thành phố. Tuy vậy, Pu đối mặt với nhiều rắc rối, ngăn trở cô đi học, từ người cha \"nát rượu\" không thèm lo tiền học cho cô, đến sự xuất hiện của Chải (Nguyễn Long Vũ), chàng \"rich kid\" yêu Pu từ cái nhìn đầu tiên và muốn cưới cô.",
+      "releaseInfo": "2024",
+      "imdbRating": "5.4"
+    },
+    {
+      "id": "tt36970140",
+      "type": "series",
+      "name": "Hoa Vương",
+      "poster": "https://phimimg.com/uploads/movies/20261208/hoa-vuong-poster.webp",
+      "description": "Anh Thư là một người phụ nữ tuổi 40, quyết tâm phải nhanh chóng khẳng định vị trí của mình và khao khát thành công bằng mọi giá. Cô bất chấp tất cả mọi thứ để đạt được điều mình muốn, không bao giờ để cho ai coi thường và chà đạp mình. Sau đó, Anh Thư thành công trong việc tiếp cận giám đốc giàu có Hải Đăng (Ngọc Quỳnh) rồi trở thành vợ anh. Thế nhưng cuộc hôn nhân này không dễ dàng như cô hằng tưởng khi bà Trà My (Hồng Ánh) - mẹ kế của chồng cô cũng là một người phụ nữ tham vọng không kém. Vì bảo vệ quyền thừa kế cho con trai bà là Đăng Khoa (Nhật Trường), bà dùng mọi cách để chia rẽ Anh Thư và Hải Đăng. Câu chuyện càng gây cấn hơn khi Trà My phát hiện ra Anh Thư có một đứa con riêng là Trúc Mai (Rima Thanh Vy), mà cô bé đó lại đang yêu đương với đứa con trai yêu quý của bà. Tại sao một người có tất cả mọi thứ (tình yêu, con cái, tiền của và nhan sắc...) như bà Trà My lại không ngừng muốn cướp đoạt gia sản của chồng bà?",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt39798424",
+      "type": "series",
+      "name": "Lưới Trời",
+      "poster": "https://phimimg.com/uploads/movies/20261208/luoi-troi-poster.webp",
+      "description": "Lưới trời là một bộ phim truyền hình thực hiện bởi Đài Phát thanh - Truyền hình Vĩnh Long do Nguyễn Phương Điền làm đạo diễn. Phim phát sóng vào lúc 21h30 thứ 2, 3 hàng tuần bắt đầu từ ngày 4 tháng 10 năm 2021 và kết thúc vào ngày 31 tháng 10 năm 2022 trên kênh THVL1.",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt11328872",
+      "type": "series",
+      "name": "Tôi Yêu Cô Đơn",
+      "poster": "https://phimimg.com/upload/vod/20241116-1/58698ea0db3984259c155a897be27571.jpg",
+      "description": "Tôi Yêu Cô Đơn kể về cuộc đời và số phận éo le của 3 người phụ nữ thông minh, xinh đẹp, thành đạt nhưng hoàn cảnh đẩy đưa họ đến với cuộc sống độc thân. Trong đó, Trang Anh (Trương Quỳnh Anh) là nữ ca sỹ đầy tham vọng, muốn lên “tột đỉnh vinh quang” nên không từ bất kỳ phương cách, thủ đoạn nào - thậm chí bỏ rơi người yêu, đến với các đại gia lắm tiền. Thu Sương (Nhật Kim Anh) là một luật sư đầy cá tính, thích chinh phục thử thách nhưng ẩn sâu bên trong là một trái tim yếu đuối, khao khát yêu thương nhưng mất niềm tin vào đàn ông. Bảo Dung (Thúy Diễm) là người phụ nữ truyền thống điển hình, nhu mì, đôn hậu, nhưng phải chịu nhiều tổn thương vì “nửa đường gãy gánh tương tư” với 2 cuộc tình dang dở. Trang Anh theo người tình đại gia bỏ rơi Duy Tân (Lương Thế Thành) để mưu cầu tiền tài, danh vọng; nhưng sau khi ảo ảnh vỡ tan, thì lại vội vàng níu kéo trong muộn màng, ngay lúc mà Duy Tân đã xao động với cô bạn thân Bảo Dung. Nhân lời yêu từ Duy Tân, trái tim Bảo Dung ngỡ sẽ được hồi sinh, nhưng ám ảnh sau hai cú sốc tình cảm trước đó khiến cô ngại ngần, không đủ tự tin đối mặt. Còn Thu Sương, trưởng thành trong một gia đình có cha và anh trai phong lưu, coi thường phụ nữ, khiến cô hoàn toàn không thể mở lòng trước bất kỳ một người đàn ông nào. Cô tự bao bọc mình bằng lá chắn đầy gai góc và trái tim giả vờ sắt đá, sẵn sàng chối bỏ cả tình yêu chân thành mà người Sĩ Lâm – người bạn “thanh mai trúc mã” dành cho mình. Sau hết bão giông, liệu Trang Anh, Bảo Dung và Thu Sương có tìm được hạnh phúc thực sự hay chấp nhận cuộc sống độc thân, đó sẽ là cái kết bất ngờ dành cho khán giả truyền hình.",
+      "releaseInfo": "2014",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt10426138",
+      "type": "series",
+      "name": "Bỗng Dưng Muốn Khóc",
+      "poster": "https://phimimg.com/upload/vod/20241010-1/f88b2dd1d3cef41b6e846447a061eb47.jpg",
+      "description": "Bộ phim kể về mối tình thật hài hước, lãng mạn và cảm động của hai con người tưởng như hoàn toàn khác biệt nhau về tất cả mọi thứ: Bảo Nam và Diễm Trúc. Bảo Nam, 21 tuổi, đẹp trai, tính tình vui vẻ, hài hước, luôn là nhân vật trung tâm của đám bạn nhà giàu, suốt ngày chỉ biết rong chơi, đốt tiền vào những cuộc vui vô bổ. Bảo Nam sẵn sàng làm mọi thứ để làm vui lòng cô bạn gái của mình, một cô gái cực kỳ quyến rũ và luôn biết cách tiêu tiền một cách nhiều nhất và nhanh nhất.",
+      "releaseInfo": "2008",
+      "imdbRating": "7.8"
+    },
+    {
       "id": "tt39147771",
       "type": "series",
       "name": "Hùng Long Phong Bá (Phần 4)",
@@ -95,7 +205,7 @@
       "poster": "https://phimimg.com/upload/vod/20241203-1/cc23e538e08d48371d1cc60df4b8061c.jpg",
       "description": "“Chị Đại trở lại” là bộ phim mang đến một màu sắc cực kì mới lạ và hấp dẫn khi kết hợp giữa âm nhạc thay cho lời thoại, vũ đạo thay cho hành động, song song đó còn có dung hòa giữa các yếu tố thời trang, tâm lý, tình cảm gia đình, tình yêu học trò, …khắc họa cuộc sống học sinh cực kì nhiều màu sắc sinh động. Bên cạnh đó cũng khắc họa những góc khuất không ai có thể ngờ tới khi cứ mãi cho rằng học đường là nơi an toàn nhất cho thanh thiếu niên.",
       "releaseInfo": "2022",
-      "imdbRating": "8.9"
+      "imdbRating": "9.0"
     },
     {
       "id": "tt0058801",
@@ -116,22 +226,13 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt11328872",
-      "type": "series",
-      "name": "Tôi Yêu Cô Đơn",
-      "poster": "https://phimimg.com/upload/vod/20241116-1/58698ea0db3984259c155a897be27571.jpg",
-      "description": "Tôi Yêu Cô Đơn kể về cuộc đời và số phận éo le của 3 người phụ nữ thông minh, xinh đẹp, thành đạt nhưng hoàn cảnh đẩy đưa họ đến với cuộc sống độc thân. Trong đó, Trang Anh (Trương Quỳnh Anh) là nữ ca sỹ đầy tham vọng, muốn lên “tột đỉnh vinh quang” nên không từ bất kỳ phương cách, thủ đoạn nào - thậm chí bỏ rơi người yêu, đến với các đại gia lắm tiền. Thu Sương (Nhật Kim Anh) là một luật sư đầy cá tính, thích chinh phục thử thách nhưng ẩn sâu bên trong là một trái tim yếu đuối, khao khát yêu thương nhưng mất niềm tin vào đàn ông. Bảo Dung (Thúy Diễm) là người phụ nữ truyền thống điển hình, nhu mì, đôn hậu, nhưng phải chịu nhiều tổn thương vì “nửa đường gãy gánh tương tư” với 2 cuộc tình dang dở. Trang Anh theo người tình đại gia bỏ rơi Duy Tân (Lương Thế Thành) để mưu cầu tiền tài, danh vọng; nhưng sau khi ảo ảnh vỡ tan, thì lại vội vàng níu kéo trong muộn màng, ngay lúc mà Duy Tân đã xao động với cô bạn thân Bảo Dung. Nhân lời yêu từ Duy Tân, trái tim Bảo Dung ngỡ sẽ được hồi sinh, nhưng ám ảnh sau hai cú sốc tình cảm trước đó khiến cô ngại ngần, không đủ tự tin đối mặt. Còn Thu Sương, trưởng thành trong một gia đình có cha và anh trai phong lưu, coi thường phụ nữ, khiến cô hoàn toàn không thể mở lòng trước bất kỳ một người đàn ông nào. Cô tự bao bọc mình bằng lá chắn đầy gai góc và trái tim giả vờ sắt đá, sẵn sàng chối bỏ cả tình yêu chân thành mà người Sĩ Lâm – người bạn “thanh mai trúc mã” dành cho mình. Sau hết bão giông, liệu Trang Anh, Bảo Dung và Thu Sương có tìm được hạnh phúc thực sự hay chấp nhận cuộc sống độc thân, đó sẽ là cái kết bất ngờ dành cho khán giả truyền hình.",
-      "releaseInfo": "2014",
-      "imdbRating": "6.6"
-    },
-    {
       "id": "tt0098754",
       "type": "series",
       "name": "Ngoại Tình Với Vợ",
       "poster": "https://phimimg.com/upload/vod/20241114-1/2cf50bba8286c8fdbb71854211e3222c.jpg",
       "description": "Thủy Tiên - người vợ chung thủy, một lòng một dạ vì chồng vì gia đình chồng. Cô sống vì gia đình chồng trong suốt cuộc hôn nhân, chịu đựng sự hà khắc và cay nghiệt của mẹ chồng … Sau khi cô phát hiện ra bản thân mình bị chồng lừa dối. Từ cô gái hiền lành, khả ái, Cô bỗng trở nên mạnh mẽ, cá tính và mang mối hận trả thù.",
       "releaseInfo": "2018",
-      "imdbRating": "7.1"
+      "imdbRating": "7.2"
     },
     {
       "id": "tt0871916",
@@ -203,7 +304,7 @@
       "poster": "https://phimimg.com/upload/vod/20241104-1/b112d115451167ebe7b83c39f81b462e.jpg",
       "description": "Phim khắc họa quá trình khởi nghiệp của những thanh niên đầy hoài bão nhưng lại không kiên định, đứng núi này trông núi nọ. Bên cạnh những tình huống bi hài làm bật lên tiếng cười sảng khoái, Mộng Ước Tương Lai cũng khiến người xem cảm động với tình bạn, tình thân, tình yêu chân thành giữa các nhân vật trong phim.",
       "releaseInfo": "2023",
-      "imdbRating": "6.7"
+      "imdbRating": "6.6"
     },
     {
       "id": "tt11161854",
@@ -213,15 +314,6 @@
       "description": "Một vụ án giết người cướp của ẩn chứa nhiều bí ẩn, đã mở ra những cuộc chiến đầy nước mắt và máu trong Mật danh Rocker. Phim hấp dẫn người xem bởi sự khó phân định người thiện - kẻ ác, cùng mạch phim đầy kịch tính với những bí mật.",
       "releaseInfo": "2017",
       "imdbRating": "8.4"
-    },
-    {
-      "id": "tt10426138",
-      "type": "series",
-      "name": "Ngôi Nhà Hạnh Phúc (Bản Việt Nam)",
-      "poster": "https://phimimg.com/upload/vod/20241010-1/0fc94dfd50a01ede0045380002e85584.jpg",
-      "description": "Ngôi nhà hạnh phúc phiên bản Việt là bộ phim truyền hình được chờ đón nhất trong năm 2009. Sự thành công của phiên bản Hàn Quốc khiến khán giả Việt Nam tò mò quan tâm khi được tin bộ phim này sẽ có phiên bản Việt.",
-      "releaseInfo": "2009",
-      "imdbRating": "7.8"
     },
     {
       "id": "tt43604443",

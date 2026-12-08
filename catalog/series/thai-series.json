@@ -1,885 +1,898 @@
 {
   "metas": [
     {
-      "id": "tt39749939",
+      "id": "tt14202282",
       "type": "series",
-      "name": "Empress of Flames",
-      "poster": "https://phimimg.com/uploads/movies/20261205/empress-of-flames-poster-2.webp",
-      "description": "Sinh ra trong dòng dõi hoàng tộc, một nàng công chúa sa cơ lướt qua những âm mưu và sự phản bội, đánh đổi phẩm giá để lấy sự trả thù nhằm giành lại ngai vàng.",
-      "releaseInfo": "2026"
+      "name": "Báo Động Bangkok",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bao-dong-bangkok-poster.webp",
+      "description": "Đang chật vật kiếm sống ở Bangkok, một người đàn ông tham gia dịch vụ cứu hộ khẩn cấp và nhận ra mình phải làm sáng tỏ một âm mưu có quy mô toàn thành phố.",
+      "releaseInfo": "2021",
+      "imdbRating": "5.9"
     },
     {
-      "id": "tt45115286",
+      "id": "tt28426949",
       "type": "series",
-      "name": "Trấn Yểm",
-      "poster": "https://phimimg.com/uploads/movies/20261205/khom-khlang-poster-2.webp",
-      "description": "Câu chuyện về một sĩ quan cảnh sát đang theo đuổi một vụ án bí ẩn buộc phải tìm đến thế giới tâm linh, nơi sự thật không còn được đo lường bằng lý trí hay bằng chứng thông thường.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.9"
-    },
-    {
-      "id": "tt37469215",
-      "type": "series",
-      "name": "Chạm Vào Anh / Dạy Tôi Cách Yêu",
-      "poster": "https://phimimg.com/uploads/movies/20261023/cham-vao-anh-poster.webp",
-      "description": "Bị người yêu đá vì quá \"nhạt nhẽo\", Gear quyết định thuê một tay ăn chơi chính hiệu về dạy cho mình biết thế nào là sự đam mê. Thế nhưng, những bài học thân mật ấy đã nhanh chóng vượt qua ranh giới giả vờ để biến thành một tình yêu thực sự.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt39443954",
-      "type": "series",
-      "name": "Người Tình Của Tử Thần",
-      "poster": "https://phimimg.com/uploads/movies/20261129/nguoi-tinh-cua-tu-than-poster.webp",
-      "description": "Đau buồn trước cái chết của hôn phu, bác sĩ trẻ Won định tự kết liễu đời mình, nhưng Tử thần XIV, một nhân vật bí ẩn có mối liên hệ với quá khứ của anh, đã xuất hiện ngăn cản.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt35007079",
-      "type": "series",
-      "name": "Đoạt Lại",
-      "poster": "https://phimimg.com/uploads/movies/20261129/doat-lai-poster.webp",
-      "description": "Khi Linin chuẩn bị kết hôn với người yêu lâu năm Dome, một thảm kịch tại bữa tiệc độc thân đã đập tan mọi giấc mơ về tương lai của cô.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt39044730",
-      "type": "series",
-      "name": "Vỗ Về Trái Tim",
-      "poster": "https://phimimg.com/uploads/movies/20261108/vo-ve-trai-tim-poster.webp",
-      "description": "Hội nữ sinh ưu tú và nổi tiếng mang tên Toxxxxin thống trị cả trường, nhưng mối gắn kết bất ngờ với một học sinh nhận học bổng có thể phơi bày những bí mật họ che giấu kỹ lưỡng.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt37511063",
-      "type": "series",
-      "name": "Yêu Nhầm Cảnh Sát / Thanh Tra Theer Yêu Dấu / Vợ Sắp Cưới Của Thanh Tra",
-      "poster": "https://phimimg.com/uploads/movies/20260915/yeu-nham-canh-sat-thanh-tra-theer-yeu-dau-poster.webp",
-      "description": "Thanh tra Theer buộc phải kết hôn với Mangkorn, cấp dưới thường xuyên tranh cãi với mình, để hóa giải vận đen theo lời thầy bói. Cả hai thỏa thuận sẽ ly hôn sau sáu tháng, nhưng trong thời gian sống chung, tình cảm dần nảy sinh và khiến cuộc hôn nhân không còn đơn thuần là một thỏa thuận.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt47983833",
-      "type": "series",
-      "name": "Yêu Một Kẻ Ngốc",
-      "poster": "https://phimimg.com/uploads/movies/20261010/yeu-mot-ke-ngoc-poster.webp",
-      "description": "Ing — người thừa kế vô cùng tự tin của Tập đoàn Araya — tình cờ gặp gỡ Yok, người thừa kế của một gia đình quý tộc lâu đời, thông qua Itt (em cùng cha khác mẹ của Ing và cũng là bạn của Yok). Lấy cớ bàn chuyện công việc, Ing liên tục tìm mọi cách để bước vào cuộc sống của Yok. Thế rồi, trong một đêm hỗn loạn chìm đắm trong men rượu, cả hai vượt qua giới hạn và trở nên thân mật, khiến tình cảm mà Yok dành cho Ing dần dần thay đổi. Khi tình yêu bắt đầu chớm nở giữa họ, Ing hoàn toàn không hề hay biết rằng bản thân đã bước vào một cái bẫy do chính Yok giăng sẵn.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt39443739",
-      "type": "series",
-      "name": "Hội quạ đen",
-      "poster": "https://phimimg.com/uploads/movies/20260919/hoi-qua-den-poster.webp",
-      "description": "Bốn cặp đôi cùng tham gia Hội quạ đen bí ẩn, nơi những vụ việc siêu nhiên và nhiệm vụ nguy hiểm dẫn đến những mối quan hệ lãng mạn không ngờ tới.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt48811184",
-      "type": "series",
-      "name": "Phản Ứng Tình Yêu",
-      "poster": "https://phimimg.com/uploads/movies/20261101/phan-ung-tinh-yeu-poster.webp",
-      "description": "Chemistry - phản ứng hóa học giữa các nhân vật, là cảm giác đặc biệt nảy sinh khi hai người ở bên nhau, khiến ngay cả những khoảnh khắc bình thường nhất cũng trở nên đặc biệt.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.6"
-    },
-    {
-      "id": "tt44923500",
-      "type": "series",
-      "name": "Ngọc Nữ Báo Thù",
-      "poster": "https://phimimg.com/uploads/movies/20261110/ngoc-nu-bao-thu-poster.webp",
-      "description": "Munin bàng hoàng phát hiện thi thể chị gái sinh đôi Mutta, người bị sát hại sau khi tố cáo Nopnapha, vợ Bộ trưởng Giáo dục, đứng sau âm mưu giết mình. Quyết tâm tìm ra sự thật và báo thù, Munin giả danh chị gái, trở lại Bộ và sử dụng tài năng IT để lần theo dấu vết hung thủ. Cuộc chiến quyền lực ngày càng khốc liệt khi Munin liên tiếp tung ra những scandal nhằm vạch trần đối thủ, còn Nopnapha không ngừng phản công bằng thế lực của mình. Đỉnh điểm là lễ cưới của Jenphop và Mutta giả, nơi sự xuất hiện bất ngờ của Munin làm đảo lộn tất cả, phơi bày bí mật kinh hoàng đằng sau cái chết của Mutta. Khi sự thật dần hé lộ, Munin phải đối mặt với lựa chọn nghiệt ngã giữa thù hận và danh tính thật sự, bởi bí mật về hai chị em sinh đôi còn tàn khốc hơn cô tưởng.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt46622693",
-      "type": "series",
-      "name": "Dịch Vụ Chia Tay Thuê",
-      "poster": "https://phimimg.com/uploads/movies/20261023/dich-vu-chia-tay-thue-poster.webp",
-      "description": "Thitinan sẵn sàng nhận bất kỳ công việc nào — từ làm bạn gái hờ cho đến ra tay chia rẽ một mối quan hệ. Thế nhưng, riêng với cô Chat, anh lại có một dịch vụ vô cùng đặc biệt: trở thành \"huấn luyện viên chuyện phòng chiếu\".",
-      "releaseInfo": "2026",
-      "imdbRating": "9.4"
-    },
-    {
-      "id": "tt50016954",
-      "type": "series",
-      "name": "Sát Nhân Thầm Lặng",
-      "poster": "https://phimimg.com/uploads/movies/20261105/sat-nhan-tham-lang-poster.webp",
-      "description": "Thất vọng với hệ thống, một cựu quân nhân tinh nhuệ trở thành sát thủ. Nhưng một nhiệm vụ mới bất ngờ đẩy người y tá chăm sóc bà của anh vào nguy hiểm.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt39378892",
-      "type": "series",
-      "name": "Tổ Ấm Tình Yêu / Kiến Tạo Trái Tim",
-      "poster": "https://phimimg.com/uploads/movies/20261023/to-am-tinh-yeu-poster.webp",
-      "description": "Khi kiến trúc sư tài năng như \"Soul\" phải chạm trán với thầy phong thủy đối thủ chuyên gây rắc rối như \"Xin Xin\". Một người tin vào nguyên tắc, người kia lại tin vào phong thủy. Nghề nghiệp và niềm tin của họ hoàn toàn trái ngược, nhưng định mệnh lại đưa đẩy khiến cả hai phải làm việc cùng nhau. Liệu những bất đồng sẽ dần “gây dựng” nên một mối quan hệ, hay những xáo trộn trong trái tim sẽ dần “gây dựng tình yêu”?",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt40103598",
-      "type": "series",
-      "name": "Dưới Ánh Trăng Của Nàng",
-      "poster": "https://phimimg.com/uploads/movies/20261115/duoi-anh-trang-cua-nang-poster.webp",
-      "description": "Alice, một cô gái vừa tốt nghiệp, gặp gỡ sếp của mình là Nannalin - một người đầy nhiệt huyết và sức hút. Khi ranh giới giữa công việc, khao khát và quyền lực trở nên mờ nhạt, Alice phải đưa ra quyết định: thoát khỏi người sếp đòi hỏi khắt khe hay đầu hàng theo luật lệ của cô ấy?",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tt49388025",
-      "type": "series",
-      "name": "Dấu Ấn Tình Yêu",
-      "poster": "https://phimimg.com/uploads/movies/20261117/dau-an-tinh-yeu-poster.webp",
-      "description": "Những vết rạn nứt chực chờ vỡ vụn; ba con đường tình yêu bị định mệnh \"xé toạc\". Tình yêu bắt đầu tựa như một tia sáng... nhưng lại bị vấy bẩn bởi những vết thương từ quá khứ. Tình yêu thuần khiết sẵn sàng bảo vệ và chữa lành một trái tim tan vỡ. Tình yêu tựa như một sợi dây gắn kết, nhưng lại đầu hàng trước trái tim của tình yêu đích thực.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt39127238",
-      "type": "series",
-      "name": "Giáo Trình Tình Yêu Bắt Buộc",
-      "poster": "https://phimimg.com/uploads/movies/20260818/giao-trinh-tinh-yeu-bat-buoc-poster.webp",
-      "description": "Sáu học sinh cùng nhau trải qua những tình cảm đơn phương thầm kín, những lời hứa hẹn năm xưa và những tổn thương tình cảm bất ngờ khi họ bị buộc phải tham gia vào một khóa học bắt buộc của nhà trường về chủ đề tình yêu.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt43599762",
-      "type": "series",
-      "name": "Ký Túc Xá \"Lắm Chiêu\" / Ký Túc Xá Bá Đạo",
-      "poster": "https://phimimg.com/uploads/movies/20260921/ky-tuc-xa-lam-chieu-poster.webp",
-      "description": "Câu chuyện bắt đầu khi Dobby đưa ra quyết định bất ngờ là bán đi khu ký túc xá cũ của gia đình (The D Dorm). Tuy nhiên, để có được quyền bán tòa nhà này, anh vướng vào một nhiệm vụ dở khóc dở cười: phải giúp linh hồn của ông nội quá cố (A Kong) truy tìm lại người tình đầu tiên trong quá khứ.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt43602948",
-      "type": "series",
-      "name": "Bạn Trai Bí Mật",
-      "poster": "https://phimimg.com/uploads/movies/20261115/ban-trai-bi-mat-poster.webp",
-      "description": "Bị kẹt giữa một người tình cũ không chịu buông tay và mối tình đầu đang che giấu những bí mật, Dan tìm thấy niềm hy vọng bất ngờ ở một đồng nghiệp mới ân cần.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt47712459",
-      "type": "series",
-      "name": "Yêu Là Tàn Nhẫn",
-      "poster": "https://phimimg.com/uploads/movies/20261115/yeu-la-tan-nhan-poster.webp",
-      "description": "Song là một nữ tài phiệt trang sức lộng lẫy; cô có mọi thứ ngoại trừ sự bình yên. Bị ám ảnh bởi người phụ nữ từng làm tim cô tan vỡ, cô chớp lấy cơ hội trả thù khi tình cũ của cô là Oh bất ngờ trở thành y tá riêng cho mẹ cô. Bị ràng buộc bởi một hợp đồng và mắc kẹt dưới một mái nhà, Oh phải chịu đựng sự tàn nhẫn lạnh lùng của Song trong khi che giấu sự thật đau đớn đằng sau việc họ chia tay. Khi những vết thương cũ mưng mủ trở lại, sự oán giận dần nhường chỗ cho nỗi nhớ nhung. Tuy nhiên, khi những bí mật cuối cùng phơi bày, Song nhận ra cô đã và đang trừng phạt người phụ nữ đã hy sinh mọi thứ vì mình. Liệu có cơ hội thứ hai cho tình yêu, hay đã quá muộn màng?",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tt41359588",
-      "type": "series",
-      "name": "Lắng Nghe Thanh Âm",
-      "poster": "https://phimimg.com/uploads/movies/20260919/lang-nghe-thanh-am-poster.webp",
-      "description": "Phodduang, sinh viên năm thứ ba khoa Khoa học Thể thao, bị ép phải hợp tác và giả vờ hẹn hò với đối thủ của mình là Jinna, sinh viên năm thứ ba khoa Kỹ thuật Ô tô. Cả hai đều có mối liên hệ với Anda, một diễn viên dòng phim BL đang lên. Mọi thứ thay đổi khi tin tức về cái chết bất thường của Anda trong những hoàn cảnh đáng ngờ được lan truyền. Phodduang nhận được một cặp tai nghe và bắt đầu nghe thấy giọng nói của Anda qua đó. Thôi thúc bởi mong muốn vạch trần sự thật, Phodduang và Jin ngày càng trở nên gần gũi hơn. Cuộc truy tìm công lý của họ ngày càng trở nên nguy hiểm. Thế nhưng Jin từ chối lùi bước, quyết tâm tóm gọn kẻ thủng tay sát nhân và bảo vệ người mình yêu. Giữa những cuộc gọi đầy bí ẩn từ chiếc tai nghe, có một âm thanh vang lên lớn hơn tất cả mọi thứ khác — tiếng đập rộn ràng từ trái tim của Phodduang.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt35932166",
-      "type": "series",
-      "name": "Yêu Hết Lòng Chàng Fanboy",
-      "poster": "https://phimimg.com/uploads/movies/20260830/yeu-het-long-chang-fanboy-poster.webp",
-      "description": "Wan, một fanboy cuồng nhiệt của Nine, bị Third - bạn diễn của Nine - hiểu lầm là fan cuồng (sasaeng). Tuy nhiên, Wan bất ngờ có cơ hội tham gia đóng chung bộ phim BL với cả hai, dẫn đến nhiều tình huống hỗn loạn trên phim trường. Trong quá trình dấn thân vào thế giới mới cùng hai hậu bối Renji và Time, cảm xúc của Wan dần trở nên phức tạp khi Third trở thành người luôn giúp đỡ anh, còn Nine lại thay đổi theo cách mà anh chưa từng ngờ tới.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt45114223",
-      "type": "series",
-      "name": "Lời Tình Dối Lừa (Phần 1)",
-      "poster": "https://phimimg.com/uploads/movies/20260924/loi-tinh-doi-lua-phan-1-poster.webp",
-      "description": "Sau tai nạn khiến Chris mất trí nhớ, cô sống hạnh phúc bên Nadia và tin rằng mình đã có một cuộc đời bình yên. Nhưng sự xuất hiện của Sun dần hé lộ những bí mật đáng sợ, khiến Chris bắt đầu nghi ngờ liệu cuộc sống hiện tại có thực sự là sự thật.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt47550616",
-      "type": "series",
-      "name": "Di Sản Đen Tối",
-      "poster": "https://phimimg.com/uploads/movies/20261009/di-san-den-toi-poster.webp",
-      "description": "Một gia đình tụ họp suốt một tháng để giành gia tài của người ông. Nhưng khi hàng loạt vụ án mạng xảy ra, họ phải tìm ra kẻ sát nhân đang ẩn mình trong số họ.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt45134879",
-      "type": "series",
-      "name": "Sân Golf Tình Yêu",
-      "poster": "https://phimimg.com/uploads/movies/20260904/san-golf-tinh-yeu-poster.webp",
-      "description": "Cô con gái ông chủ sân golf mang trong mình giấc mơ thời trang bất ngờ được gọi về để tiếp quản việc kinh doanh của gia đình. Khởi đầu hoàn toàn mới này đã tạo cơ hội cho cô gặp gỡ một nữ vận động viên golf chuyên nghiệp. Sự xuất hiện của cô ấy đã âm thầm thay đổi cách cô nhìn nhận về cuộc đời, ước mơ và chính bản thân mình. Từ đó, một mối quan hệ ngoài dự liệu dần nảy nở từ sàn diễn thời trang đến sân golf.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt39039439",
-      "type": "series",
-      "name": "Điên Tình",
-      "poster": "https://phimimg.com/uploads/movies/20260830/dien-tinh-2026-poster.webp",
-      "description": "Dean (William Jakrapatr) là một anh chàng hào hoa, thích tiệc tùng, tán tỉnh và kiên quyết không muốn bị ràng buộc trong một mối quan hệ lâu dài. Mọi chuyện bắt đầu rẽ hướng khi anh nhận lời giúp cậu bạn thân Ten (Barcode Tinnasit) để tiếp cận Pun (Kin Thanachai) – người mà Ten đang thầm thương trộm nhớ, nhưng ngặt nỗi Pun lại có tình cảm với Moth (Est Supha).",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt43603919",
-      "type": "series",
-      "name": "Yêu Được Không",
-      "poster": "https://phimimg.com/uploads/movies/20260914/yeu-duoc-khong-poster.webp",
-      "description": "Cô tiểu thư lạnh lùng, cao ngạo của một đế chế kinh doanh bất ngờ sa vào lưới tình với một cô gái trẻ tình cờ gặp bên bờ biển. Nhưng trớ trêu thay, định mệnh lại giáng một đòn cay nghiệt khi người khiến tim cô đập rộn ràng ấy hóa ra lại là một \"thiên thần\" tại một câu lạc bộ độc quyền—sống trong chính thế giới mà cô căm ghét nhất. Dù yêu nhau sâu đậm đến đâu, mối quan hệ của họ vẫn bị xé nát hết lần này đến lần khác bởi định kiến, sự hiểu lầm, những bí mật và rào cản giai cấp xã hội. Mỗi lần trái tim họ dần xích lại gần nhau, lại có thứ gì đó buộc họ phải đẩy nhau ra xa. Câu hỏi giờ đây không chỉ đơn giản là \"Liệu họ có thể yêu nhau?\", mà là \"Liệu họ có đủ dũng khí để yêu mà không phán xét lẫn nhau?\"",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt39046052",
-      "type": "series",
-      "name": "Manga Sát Lệnh",
-      "poster": "https://phimimg.com/uploads/movies/20260709/manga-sat-lenh-poster.webp",
-      "description": "Kay, một họa sĩ manga nổi tiếng, bất ngờ bị cuốn vào cuộc điều tra một vụ án giết người hàng loạt khi các nạn nhân, phương thức gây án và hiện trường đều giống đến rợn người với những tình tiết trong tác phẩm anh từng sáng tác. Điều này khiến Phát, thanh tra phụ trách vụ án, đưa Kay vào tầm theo dõi sát sao. Buộc phải hợp tác trong quá trình điều tra, Kay và Phát cùng nhau lần theo từng manh mối để tìm ra sự thật và danh tính kẻ sát nhân. Khi cuộc điều tra dần hé mở những bí ẩn, sự nghi ngờ ban đầu cũng từng bước nhường chỗ cho niềm tin, kéo hai người xích lại gần nhau hơn theo cách mà cả hai đều không ngờ tới. Thế nhưng, càng đào sâu, những bí mật bị chôn vùi trong quá khứ càng lần lượt được phơi bày. Khi mỗi sự thật mới đều thử thách mối quan hệ giữa họ, Kay và Phát phải quyết định liệu họ có thể cùng nhau đối mặt với hiểm nguy hay sẽ trở thành những mục tiêu tiếp theo của kẻ sát nhân.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt34088514",
-      "type": "series",
-      "name": "Juliet và Juliet",
-      "poster": "https://phimimg.com/uploads/movies/20260906/juliet-va-juliet-poster.webp",
-      "description": "Phim xoay quanh mối thù truyền kiếp giữa hai gia tộc lớn. Giữa áp lực gia đình và những cuộc tranh chấp ngầm đầy căng thẳng, hai người thừa kế trẻ tuổi của hai gia tộc – bao gồm Blue (con gái duy nhất của gia tộc Monchaitrakul) và Tokyo – bất ngờ bước vào cuộc đời nhau và dần nảy sinh tình cảm, trở thành mối tình đầu của đối phương.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt45851964",
-      "type": "series",
-      "name": "Trái tim của kẻ ký sinh",
-      "poster": "https://phimimg.com/uploads/movies/20260914/trai-tim-cua-ke-ky-sinh-poster.webp",
-      "description": "Bị ràng buộc trong cuộc hôn nhân bất ngờ, Hataya và Ramil vốn bị chính gia đình họ ghẻ lạnh nhưng vẫn luôn sẵn lòng cứu người thân để chứng minh giá trị của bản thân.",
-      "releaseInfo": "2026",
-      "imdbRating": "3.8"
-    },
-    {
-      "id": "tt43035122",
-      "type": "series",
-      "name": "NOUR",
-      "poster": "https://phimimg.com/uploads/movies/20260826/nour-poster.webp",
-      "description": "Giữa thành phố chìm trong sương mù, hàng loạt vụ phóng hỏa bí ẩn dần hé lộ những bí mật bị chôn vùi suốt nhiều thập kỷ. Trong quá trình điều tra, cảnh sát James và Ken cùng bác sĩ pháp y Jirat và trợ lý Chita phát hiện các vụ án có liên quan đến một lời nguyền truyền qua nhiều thế hệ.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt39044683",
-      "type": "series",
-      "name": "Bóng Dưới Trăng",
-      "poster": "https://phimimg.com/uploads/movies/20260813/bong-duoi-trang-poster.webp",
-      "description": "Một thỏa thuận không giống ai sau tình một đêm dần phát triển thành tình yêu chân thành giữa hai người phụ nữ. Thế nhưng, mối quan hệ của họ gặp phải thử thách lớn khi mối tình đầu của một trong hai người bất ngờ quay trở lại.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt35932159",
-      "type": "series",
-      "name": "Anh Sam Của Em",
-      "poster": "https://phimimg.com/uploads/movies/20260727/anh-sam-cua-em-poster.webp",
-      "description": "Một thư ký được giao nhiệm vụ đi đưa người em trai bỏ nhà ra đi của sếp mình trở về. Tuy nhiên, trong quá trình tiếp cận, anh lại đem lòng yêu chính người đàn ông đang bị tổn thương vì tình yêu mà mình có nhiệm vụ phải đưa về nhà.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt37537640",
-      "type": "series",
-      "name": "Vọng Âm Nơi Cố Đô Đã Mất / Truyền Thuyết Hồ Thiêng",
-      "poster": "https://phimimg.com/upload/vod/20250717-1/c808b7ce358a3ffbf7f47fe3217dad7e.jpg",
-      "description": "Khi còn nhỏ, Airada thường mơ về một thành phố bị chìm xuống hồ. Cô đã được nghe kể về câu chuyện tình tay ba giữa công chúa, hoàng tử và Naga(thần rắn) dẫn đến sự sụp đổ của thành phố. Giờ đây, những giấc mơ đã trở lại và cô bắt đầu tìm hiểu truyền thuyết về Phadaeng Nang Ai. Cô đã gặp Korawit, người trông giống hệt một người đàn ông mà cô chỉ biết trong mơ. Khi nghe tin về việc nhìn thấy một Thần rắn như trong truyền thuyết Phadaeng Nang Ai, Korawit quyết định điều tra. Khi Airada bắt đầu đặt câu hỏi về mối liên hệ của mình với quá khứ, một hành trình chung để khám phá sự thật và phá bỏ lời nguyền cổ xưa của thành phố bắt đầu.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt39029359",
-      "type": "series",
-      "name": "Người Yêu Xui Xẻo",
-      "poster": "https://phimimg.com/uploads/movies/20260808/nguoi-yeu-xui-xeo-poster.webp",
-      "description": "Bị phản bội, Rin gieo lời nguyền để trả thù tình cũ. Nhưng khi lời nguyền ứng nghiệm lên người bạn cùng lớp, cậu phải tìm cách hóa giải mà không để lộ dòng dõi bí mật của mình.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt35681708",
-      "type": "series",
-      "name": "GELBOYS (Phần 2)",
-      "poster": "https://phimimg.com/uploads/movies/20260809/gelboys-phan-2-poster.webp",
-      "description": "Câu chuyện bắt đầu khi Fourmod, một chàng trai17 tuổi đại diện cho thế hệ Gen Z trong lĩnh vực thời trang, tự tin và thích phiêu lưu, kết nối với Chien, một nhạc sĩ trung học phổ thông, thông qua việc làm móng gel. Chien, một chàng trai vui tính, thường trêu chọc Fourmod để thu hút sự chú ý của cậu. Nhưng ngay khi Fourmod thể hiện sự quan tâm, Chien lại lảng tránh, khiến Fourmod bối rối. Thực tế, Chien đang có Neon, một nam sinh cấp hai nổi tiếng, người chỉ là một trong những mối quan hệ thoáng qua của Chien.Cảm thấy bị thách thức, Fourmod tìm sự giúp đỡ từ người bạn thân Babin, một chàng trai tốt bụng nhưng tinh nghịch, để thu hút sự chú ý của Chien. Trong khi đó, Babin cũng cố gắng kết nối với Neon để giúp đỡ, nhưng hóa ra cả hai vô tình phát triển tình cảm với nhau. Điều này làm phức tạp mối quan hệ của cả bốn người, khiến mọi chuyện trở nên khó giải quyết hơn.",
-      "releaseInfo": "2025",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt39749747",
-      "type": "series",
-      "name": "Ảo tưởng sát nhân (Phần 1)",
-      "poster": "https://phimimg.com/uploads/movies/20260924/ao-tuong-sat-nhan-phan-1-poster.webp",
-      "description": "Cuộc sống của một phụ nữ đảo lộn khi chứng mất trí khiến cha cô trở thành nghi phạm số một trong vụ án mạng, còn dân làng lại tin rằng ông bị một ác linh nhập vào.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.4"
-    },
-    {
-      "id": "tt43738148",
-      "type": "series",
-      "name": "Lâu Đài Tham Vọng (Bản Thái)",
-      "poster": "https://phimimg.com/uploads/movies/20260805/lau-dai-tham-vong-ban-thai-poster.webp",
-      "description": "Được làm lại từ bộ phim Hàn Quốc đình đám cùng tên, Lâu Đài Tham Vọng (Bản Thái) xoay quanh cuộc chiến khốc liệt của những bậc cha mẹ giàu có tại khu biệt thự Sky Castle nhằm đưa con cái vào trường đại học danh giá. Fah, một người mẹ đang che giấu quá khứ nghèo khó, quyết tâm ép con gái phải đỗ Harvard để bảo vệ địa vị của bản thân. Áp lực ngày càng gia tăng với sự xuất hiện của một chuyên gia luyện thi khắc nghiệt và một học sinh thiên tài mang trong mình một bí mật có thể phá hủy mọi thứ mà Fah dày công gây dựng. Sau một sự cố gây chấn động tại một bữa tiệc, những sự thật bị chôn vùi ở Sky Castle lần lượt bị phơi bày.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt38856819",
-      "type": "series",
-      "name": "Hãy Là Người Chơi Thứ Hai Của Tôi / Hãy Làm Người Chơi Số Hai Của Anh (Bản Uncut)",
-      "poster": "https://phimimg.com/uploads/movies/20260718/hay-la-nguoi-choi-thu-hai-cua-toi-poster.webp",
-      "description": "Đây là một bộ phim hài lãng mạn vô cùng chữa lành. Chàng streamer game siêu nổi tiếng nhưng độc miệng tên \"Three\" bất ngờ thua trước một người chơi mới thanh thuần tên \"Soh\" ngay trên sóng livestream. Chuyện vốn dĩ bắt đầu từ một cuộc đi \"Tìm kiếm đối thủ cạnh tranh\" lại bất ngờ biến thành hành trình \"Tình cờ gặp gỡ tình yêu\". Người tưởng chừng như chỉ biết \"quấy rối tinh thần\" lại chính là người \"làm trái tim rung động\". Trên con đường theo đuổi ước mơ eSports, họ không chỉ phải đối mặt với thử thách từ các trận đấu game mà còn phải học cách đối diện với thứ tình cảm không thể dễ dàng nhấn nút \"khởi động lại\".",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt38916337",
-      "type": "series",
-      "name": "Nút Thắt",
-      "poster": "https://phimimg.com/upload/vod/20260702-1/0bc8b35212cf621b9858b600f9981df8.jpg",
-      "description": "Cuộc đời của một chàng trai trẻ đã thay đổi mãi mãi khi anh bị một Alpha quyền năng đánh dấu, buộc chặt định mệnh của cả hai vào một mối liên kết không thể nào trốn chạy.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt39378708",
-      "type": "series",
-      "name": "Nhân Duyên Tiền Định",
-      "poster": "https://phimimg.com/uploads/movies/20260715/nhan-duyen-tien-dinh-poster.webp",
-      "description": "Khi linh hồn của một bác sĩ phẫu thuật thời hiện đại bị nhập vào thể xác của một kẻ chuyên gây rắc rối bị người người ghét bỏ ở thế kỷ 17, anh đã sử dụng nền y học tiên tiến để cứu người, đồng thời từng bước chinh phục người đối đầu gay gắt nhất của mình.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt43738071",
-      "type": "series",
-      "name": "Luang Pho Trong Sạch",
-      "poster": "https://phimimg.com/uploads/movies/20260805/luang-pho-trong-sach-poster.webp",
-      "description": "Khi một nhà sư và nhóm của mình trở thành nghi phạm trong một vụ cướp viên kim cương vô giá, họ bắt đầu hành trình phá án để lấy lại danh dự và vạch trần thủ phạm thật sự.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.4"
-    },
-    {
-      "id": "tt39444616",
-      "type": "series",
-      "name": "Hội Chứng Mê Bạn Cùng Lớp",
-      "poster": "https://phimimg.com/uploads/movies/20260726/hoi-chung-me-ban-cung-lop-poster.webp",
-      "description": "Chuyển đến trường cấp ba hàng đầu, chàng trai nuôi mộng trở thành ngôi sao nhạc rock Leerit thề sẽ tránh xa chuyện yêu đương, nhưng nhanh chóng đổi ý khi gặp bạn cùng phòng mới.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt40164372",
-      "type": "series",
-      "name": "Đừng Xin Anh Jane",
-      "poster": "https://phimimg.com/upload/vod/20260628-1/579b51f4dd34a72eb28ee9ab9e2c57ca.jpg",
-      "description": "Một cầu thủ bóng đá kết bạn với một thực thể ban điều ước đầy bí ẩn, nhưng những món quà nguy hiểm từ thực thể này lại che giấu những bí mật đen tối, vô tình kéo hai người lại gần nhau hơn.",
-      "releaseInfo": "2026",
-      "imdbRating": "9.8"
-    },
-    {
-      "id": "tt39037171",
-      "type": "series",
-      "name": "Cú Giao Bóng Tình Yêu",
-      "poster": "https://phimimg.com/uploads/movies/20260817/cu-giao-bong-tinh-yeu-poster.webp",
-      "description": "Cậu bé Sun là một tay vợt tennis hoàn hảo, còn Bay là một chàng trai theo đuổi nghệ thuật, có phong cách sống phóng khoáng. Hai người có cha là kẻ thù không đội trời chung. Gia đình họ cùng sở hữu những nhà hàng dim sum cạnh tranh nhau trên đường Krong Thong: nhà hàng Saming Phon Fai của gia đình Sun mang phong cách truyền thống lâu đời, trong khi Merlion của gia đình Bay là một nhà hàng mới nổi tiếng với món há cảo shumai.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt34088486",
-      "type": "series",
-      "name": "Ký Ức Tình Thù",
-      "poster": "https://phimimg.com/upload/vod/20260530-1/a678892c24f3e13d9d787cae492d5f52.jpg",
-      "description": "Phim kể về Rawee, người thừa kế khối tài sản kếch xù từ cha và có một cuộc hôn nhân sắp đặt. Anh bị sát hại sau khi phát hiện vợ mình ngoại tình. Rất may, Rawee không chết mà chỉ mất trí nhớ và được cô gái Lockchan cứu sống. Liệu Rawee có lấy lại được ký ức để trả thù những kẻ đã từng giết hại mình?",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt34930106",
-      "type": "series",
-      "name": "Cậu Bé Không Lên Thiên Đường",
-      "poster": "https://phimimg.com/upload/vod/20260601-1/932dc859d74c05563fe32e7719cd8eb6.jpg",
-      "description": "Một nam sinh đang ôm nỗi đau mất mát và trên con đường tu học để trở thành linh mục bỗng phải đối mặt với một cuộc khủng hoảng đức tin trầm trọng khi anh đem lòng yêu một người bạn học mới có cuộc sống đầy rẫy rắc rối. Câu chuyện diễn ra trong một thế giới bị thống trị bởi những giáo điều và luật lệ vô cùng hà khắc.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.9"
-    },
-    {
-      "id": "tt43248791",
-      "type": "series",
-      "name": "Vẽ Nên Giấc Mơ Ngày Cưới",
-      "poster": "https://phimimg.com/upload/vod/20260620-1/4e75731d01ce9578582f65d9b21fb276.jpg",
-      "description": "Dù vẫn còn tình cảm với nhau nhưng bị mẹ của Runch chia cắt, hai người phụ nữ phải giả vờ rằng cuộc hôn nhân của họ vẫn hạnh phúc để hoàn tất một thương vụ kinh doanh quan trọng.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt43994670",
-      "type": "series",
-      "name": "Giang Hồ Bangkok",
-      "poster": "https://phimimg.com/uploads/movies/20260813/giang-ho-bangkok-poster.webp",
-      "description": "Lớn lên trong nhà chứa của mẹ Chom, Dang ấp ủ ước mơ trở thành cảnh sát để giúp bà thoát khỏi định kiến xã hội. Thế nhưng, số phận trớ trêu lại đưa anh bước vào thế giới Giang Hồ Bangkok. Tình bạn giữa anh với người bạn chí cốt Pu thì bắt đầu rạn nứt vì cuộc tranh giành quyền lực và tình yêu với người đẹp Wanlapha. Khi Pu gia nhập phe đối đầu cũng là lúc Dang khao khát được trở về bên gia đình và người mình yêu. Nhưng sau biết bao sai lầm trong quá khứ, liệu Dang còn cơ hội làm lại từ đầu?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt30817443",
-      "type": "series",
-      "name": "Mộng Đêm",
-      "poster": "https://phimimg.com/uploads/movies/20260902/mong-dem-poster.webp",
-      "description": "Night và Dream từng là đôi bạn rất thân thiết, nhưng một hiểu lầm xảy ra đã khiến họ dần xa cách. Ngay trước khi tốt nghiệp và bước vào ngưỡng cửa đại học, cả hai vô tình gặp lại nhau. Liệu cuộc gặp gỡ này có giúp họ gắn kết và xích lại gần nhau như xưa?",
+      "name": "Wedding Plan: Kế Hoạch Yêu Đen Tối Của Chú Rể",
+      "poster": "https://phimimg.com/uploads/movies/20261208/wedding-plan-ke-hoach-yeu-den-toi-cua-chu-re-poster.webp",
+      "description": "Nhà tổ chức tiệc cưới chuyên nghiệp Nam Nuea được giao nhiệm vụ lo liệu đám cưới giữa doanh nhân trẻ đẹp trai Sailom và cô dâu hoàn hảo Yiwa. Nhưng chuyện gì sẽ xảy ra khi Nam Nuea phát hiện ra rằng đám cưới mà anh dự định chỉ là một sự sắp đặt và Yiwa đã có người yêu tên là Marine? Mối quan hệ giữa chú rể và nhà thiết kế ngày càng thân thiết, câu chuyện sẽ ra sao?",
       "releaseInfo": "2023",
-      "imdbRating": "6.1"
+      "imdbRating": "7.0"
     },
     {
-      "id": "tt28275638",
+      "id": "tt31158587",
       "type": "series",
-      "name": "Cuộc Chạy Đua Của Tình Và Tiền",
-      "poster": "https://phimimg.com/upload/vod/20260629-1/d9d82ad102c98c4f158d025ed0b81b6b.jpg",
-      "description": "Tình yêu, ước mơ, cuộc sống mưu sinh xoáy vào nhau khi nhóm \"Gen Me\" đối diện nhịp sống hối hả ở Thái Lan, nơi trưởng thành đánh đổi bằng nước mắt, tình cảm và sự thật nghiệt ngã.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt36626299",
-      "type": "series",
-      "name": "Xích Tình Rực Lửa",
-      "poster": "https://phimimg.com/uploads/movies/20260712/xich-tinh-ruc-lua-poster.webp",
-      "description": "Tại vùng đất phương Nam, \"Fai\" Atchima Watinwanich có dịp tái ngộ với người đối đầu cũ của mình là \"Kaprao\" Athitaya Thitsama — một cuộc gặp gỡ có thể thắp lên ngọn lửa tình yêu hoặc sẽ lại vạch trần những vết thương cũ chưa lành.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt43408130",
-      "type": "series",
-      "name": "Gió Nổi Hàn Dương, Xuân Sơn Cảnh (Nắng Đông Gọi Gió Trên Núi Xuân)",
-      "poster": "https://phimimg.com/uploads/movies/20260712/gio-noi-han-duong-xuan-son-canh-nang-dong-goi-gio-tren-nui-xuan-poster.webp",
-      "description": "Tìm nơi ẩn náu giữa vùng núi non đại ngàn, một nam diễn viên nổi tiếng đã phải lòng một cô gái trồng trà, nơi tình yêu ngọt ngào nở rộ giữa hai thế giới hoàn toàn khác biệt.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt21097138",
-      "type": "series",
-      "name": "Tám Tay Lừa Đảo",
-      "poster": "https://phimimg.com/upload/vod/20260702-1/662375d82c0df6023d38812cb33f4661.jpg",
-      "description": "Miễn cưỡng liên thủ, tám tay lừa đảo toan thực hiện phi vụ nguy hiểm nhất từ trước đến nay: lừa chính những tên tội phạm đứng sau một mạng lưới lừa đảo ngầm khổng lồ.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt6284026",
-      "type": "series",
-      "name": "Bác Sĩ Thiên Tài (Bản Thái)",
-      "poster": "https://phimimg.com/upload/vod/20241013-1/beed97462894998676294e314eb54339.jpg",
-      "description": "Bác Sĩ Thiên Tài (Bản Thái) thuộc đề tài y khoa, xoay quanh cuộc sống của những bác sĩ trẻ nhiệt huyết với nhân vật trung tâm là một bác sĩ có bệnh tự kỷ. Từ nhỏ, Shone đã phải đối mặt với sự thành kiến của xã hội vì anh vừa mắc hội chứng bác học vừa bị bệnh tự kỷ. Dù vậy, Shone vẫn quyết tâm thực hiện ước mơ của cuộc đời mình là trở thành bác sĩ khoa nhi. Phim được làm từ bộ phim Hàn Quốc cùng tên, một tác phẩm truyền hình đã được nhiều nước trên thế giới chuyển thể lại.",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt43613798",
-      "type": "series",
-      "name": "San Hô Đen",
-      "poster": "https://phimimg.com/upload/vod/20260701-1/99666fb21a725348c860a349591ca7c0.jpg",
-      "description": "Sau tai nạn lặn suýt chết khiến máy ảnh của Narathon bị hỏng, anh gặp Kaimook, một sinh viên đang gây tiếng vang với tài nhiếp ảnh dưới nước. Cả hai lập tức khắc khẩu.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt43250938",
-      "type": "series",
-      "name": "Bạn Gái Người Máy",
-      "poster": "https://phimimg.com/upload/vod/20260702-1/9ddc66c01bd307e5fd64162459ea38d5.jpg",
-      "description": "Cuộc sống yên bình của Jen bị đảo lộn khi Ai, một robot bí ẩn có ngoại hình giống hệt cô gái trong mộng của cô, xuất hiện và gọi cô là \"Chủ nhân\". Bị buộc phải sống chung, Jen không ngờ rằng mình lại đem lòng yêu cỗ máy tinh nghịch này. Khi mối liên kết giữa họ ngày càng sâu đậm, cô phải đối mặt với câu hỏi cuối cùng: Ai chỉ là một chương trình lỗi lạc, hay chính là tình yêu của đời cô?",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt21858998",
-      "type": "series",
-      "name": "Thế Giới Em Và Tôi",
-      "poster": "https://phimimg.com/upload/vod/20260609-1/c54b7834adf8578b0167b600502bdcba.jpg",
-      "description": "Theo yêu cầu của người bạn bị thương giống tên, Thatri, trong tình cảnh phá sản, mạo danh người bạn đó để nhận thừa kế và thay đổi số phận của cả hai.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt26679986",
-      "type": "series",
-      "name": "Thanh Mai Trúc Mã",
-      "poster": "https://phimimg.com/uploads/movies/20260808/thanh-mai-truc-ma-poster.webp",
-      "description": "Có thể nói, Thanh Mai Trúc Mã là một bộ phim hiếm hoi thành công khai thác sâu về nghệ thuật kịch múa dân gian ‘Yikae' (Likay) của Thái Lan khiến công chúng vô cùng thích thú và yêu mến. Dựa trên câu chuyện theo đuổi đam mê trình diễn Yikae đầy trắc trở của nam chính Din và mối tình sóng gió giữa anh với cô bạn Nhân duyên tiền định - Son, bộ phim như đưa khán giả được sống lại trong dòng chảy của lịch sử, đắm mình vào hành trình phát triển của loại hình sân khấu dân gian nổi tiếng tại miền Trung Thái Lan. Bên cạnh cốt truyện hay, bối cảnh ấn tượng, đầu tư chỉn chu về tạo hình nhân vật trong những bộ trang phục truyền thống xa hoa của nghệ thuật Yikae (Likay), phim còn ăn khách nhờ sự góp mặt của loạt diễn viên nổi tiếng xứ chùa vàng như: TongTong Kitsakorn, Plaifah Natchapor, Oli Tatiya, Nat Thewpaingam, Mo Amina,...",
-      "releaseInfo": "2024"
-    },
-    {
-      "id": "tt43613698",
-      "type": "series",
-      "name": "Tiếng Anh Thành Tiếng Yêu",
-      "poster": "https://phimimg.com/upload/vod/20260624-1/343a4926192b76407591f65c006d823b.jpg",
-      "description": "Bộ phim là hành trình tình yêu giữa một gia sư điển trai và một nữ minh tinh nổi tiếng. Vì muốn hòa nhập với gia đình thượng lưu của bạn trai cũng như để chuẩn bị cho vai diễn nói tiếng Anh sắp tới, nữ diễn viên Eva quyết định theo học tiếng Anh với chàng gia sư Pun. Sau một thời gian tiếp xúc, giữa họ bắt đầu nảy sinh tình cảm. Khi tính mạng của Eva bị đe dọa, Pun phải kiêm luôn vai trò vệ sĩ để bảo vệ cô. Tình yêu của họ liệu có thể vượt qua những sóng gió đang chờ phía trước?",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt43618445",
-      "type": "series",
-      "name": "Tỉnh Táo Rồi, Lookpeach",
-      "poster": "https://phimimg.com/uploads/movies/20260712/tinh-tao-roi-lookpeach-poster.webp",
-      "description": "Sau đám cưới, Thee và Peach cùng nhau đón nhận những niềm vui lẫn sự hỗn loạn của cuộc sống hôn nhân, đồng thời dần tìm ra nhịp điệu sống hòa hợp của riêng hai người.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt39380468",
-      "type": "series",
-      "name": "Báo Thù",
-      "poster": "https://phimimg.com/upload/vod/20260531-1/44b98f8dceee0f4b7f0a576c9237410e.jpg",
-      "description": "Một nhân viên đòi nợ thuê đang ôm nỗi đau mất mát quyết định dấn thân vào thế giới giải trí đầy rẫy thị phi để tìm cách trả thù. Thế nhưng, tại nơi đây, người này lại bất ngờ rơi vào một mối tình đầy nguy hiểm và mê hoặc với một vị giám đốc điều hành quyền lực.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt43596613",
-      "type": "series",
-      "name": "Ý Chí Kim Cương",
-      "poster": "https://phimimg.com/upload/vod/20260619-1/ca96e7f068f84776ca2b4e52b9e971bc.jpg",
-      "description": "Chàng nhạc công tài năng xuất thân nghèo khó và một nữ sinh trung học giàu có nảy sinh tình cảm giữa những mối thù địch cá nhân và một biến cố làm thay đổi cuộc đời.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt41492869",
-      "type": "series",
-      "name": "Siêu Sao Hay Siêu Xịt",
-      "poster": "https://phimimg.com/upload/vod/20260622-1/1b6811163c1de486f67cab2707a9d02d.jpg",
-      "description": "Một nhóm nhạc thần tượng từng ôm mộng vinh quang nay phải đối mặt với nỗi tủi hổ khi phải mặc đồ linh vật biểu diễn các bài hát thiếu nhi. Lần lượt mọi người đều bỏ cuộc và rời đi… ngoại trừ Jeng, người duy nhất lựa chọn ở lại bên cạnh vị sếp Sithian bướng bỉnh, cố chấp của mình.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt39029529",
-      "type": "series",
-      "name": "Cây cam ở nhà cậu ấy nhưng quả cam luôn rơi sang nhà tôi",
-      "poster": "https://phimimg.com/upload/vod/20260604-1/5eba4d6cc1ea46ac42f086d9e9e3c844.jpg",
-      "description": "Ko là một cậu bé mê cam hơn bất cứ thứ gì trên đời - nhưng không phải cam nào cậu cũng thích. Nhất định phải là cam từ cây ở nhà bên cạnh mới được. Không có loại cam nào ngon bằng, cũng chẳng có loại nào khiến cậu hạnh phúc đến thế. Thơm, ngọt, ngon lành - mọi thứ về những quả cam nhà trồng ấy, Ko đều yêu thích vô cùng. Chỉ có một điều ngoại lệ: chủ nhân thật sự của cây cam đó. Cậu con trai mang cái tên ngầu y hệt tên cậu. Vì hai người trùng tên nên mọi người gọi cậu ta là “Ko Hai”, theo cách gọi quen thuộc mỗi khi có hai người cùng tên. Và thế là Ko nghiễm nhiên trở thành “Ko Một”. Nhưng ngoài cái tên giống nhau ra, cả hai chẳng có điểm gì chung. Tính cách trái ngược hoàn toàn - như thể ông trời đã phái một vị thần tối cao xuống để trừng trị con quỷ cam tinh nghịch vậy. Trong lúc câu chuyện của hai Ko dần mở ra, họ cũng lớn lên - không chỉ về dáng hình mà cả những cảm xúc âm thầm nảy nở trong tim.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt39443474",
-      "type": "series",
-      "name": "Theo Đuổi Tình Yêu",
-      "poster": "https://phimimg.com/upload/vod/20260608-1/44184d13c7951494a74e957e4919b17b.jpg",
-      "description": "Song, một nữ nghiên cứu sinh ẩm thực mang phong cách \"mọt sách quyến rũ\", đã có một đêm cuồng nhiệt với một người phụ nữ bí ẩn dưới một điều kiện nghiêm ngặt: không ràng buộc tình cảm. Thế nhưng, đối phương đã vi phạm thỏa thuận khi chủ động đòi hỏi một sự gắn kết về mặt cảm xúc. Song lập tức chấm dứt cuộc gặp gỡ nóng bỏng ấy và quay lưng bước đi. Nhưng trái đất quả thực rất tròn. Người phụ nữ đêm đó hóa ra lại là Piangrawin — con gái cưng của chủ tịch tập đoàn nơi Song đang làm việc. Và Piangrawin thì không dễ dàng buông tay đến vậy. Cô nàng bắt đầu theo đuổi Song với sự si mê và trung thành như một chú cún con, dùng sự quyến rũ đầy táo bạo của mình để len lỏi và làm đảo lộn cả trái tim lẫn cuộc sống thường nhật của Song. Thậm chí, cô còn tuyên bố rằng mình đã đặt sẵn tên cho đứa con tương lai của hai người.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt33985484",
-      "type": "series",
-      "name": "Đánh Cắp Quá Khứ",
-      "poster": "https://phimimg.com/upload/vod/20250715-1/cff6ba372f625adacb08f938b676f99e.jpg",
-      "description": "Chuẩn bị có chuyện tình viên mãn, Melanie lái xe qua một đường hầm có hiện tượng \"biến dạng thời gian\" khiến cô đánh mất một năm cuộc đời. Và rồi cô nhận ra mọi thứ đã chẳng còn như xưa.",
+      "name": "Chủ nhà",
+      "poster": "https://phimimg.com/uploads/movies/20261208/chu-nha-poster.webp",
+      "description": "Gia đình nọ rơi vào một cuộc tranh giành quyền lực sau khi vị gia chủ qua đời, để lại đế chế kim cương cùng người quản gia mà ông mới cưới.",
       "releaseInfo": "2024",
       "imdbRating": "6.3"
     },
     {
-      "id": "tt42893564",
+      "id": "tt9310400",
       "type": "series",
-      "name": "Điệu Múa Lân Sư Rồng",
-      "poster": "https://phimimg.com/upload/vod/20260524-1/4b4c3823a4274321a54f96d4ff2840c7.jpg",
-      "description": "Sau tai nạn của cha, một cô gái trẻ vùng Isan tiếp quản đoàn múa lân gia đình và kết hợp với nhạc Mor Lam truyền thống để duy trì hoạt động của đoàn.",
-      "releaseInfo": "2026"
+      "name": "Mắc Kẹt",
+      "poster": "https://phimimg.com/uploads/movies/20261208/mac-ket-poster.webp",
+      "description": "The Stranded (Mắc Kẹt) là tác phẩm gốc đầu tiên của Thái Lan nói riêng và Đông Nam Á nói chung được phát sóng trên Netflix. Với sự kết hợp giữa đạo diễn Sophon \"Jim\" Sakdaphisit của Shutter (Hồn Ma Báo Oán), The Promise (Giao Ước Chết) và ê-kíp chuyên nghiệp từ Hollywood, The Stranded là một phim cực kì đáng xem. The Stranded kể về một nhóm học sinh trung học bị mắc kẹt trên đảo hoang Pintu sau trận sóng thần. Không thể trông chờ vào đội cứu hộ, những cô cậu tuổi teen phải tự kết thân, đoàn kết lại để tự cứu lấy chính mình. Tuy nhiên, giữa họ có quá nhiều xung đột và bí mật. Chưa kể, hòn đảo không một bóng người như địa ngục kéo họ vào những sự kiện ghê rợn.",
+      "releaseInfo": "2019",
+      "imdbRating": "6.2"
     },
     {
-      "id": "tt39044698",
+      "id": "tt22696582",
       "type": "series",
-      "name": "Oan Gia Thành Đôi",
-      "poster": "https://phimimg.com/upload/vod/20260604-1/5855383b097fbc952cdb1c054e5cf25f.jpg",
-      "description": "Hai người luôn đối đầu ở nơi làm việc như “kẻ thù truyền kiếp”. Nhưng sau một đêm ngoài ý muốn, họ bắt đầu mối quan hệ kiểu “friends with benefits” — chỉ thân mật thể xác, không yêu đương. Để tránh đồng nghiệp phát hiện, cả hai vẫn giả vờ ghét nhau ở công ty. Tuy nhiên càng ở gần nhau, mối quan hệ dần chuyển thành tình cảm thật.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.8"
+      "name": "Xóa Bỏ",
+      "poster": "https://phimimg.com/uploads/movies/20261208/xoa-bo-poster.webp",
+      "description": "Xóa Bỏ kể về cặp tình nhân đều đang ngoại tình họ cùng nhau lên kế hoạch cho cuộc sống mới sau khi phát hiện ra chiếc điện thoại có thể xóa bỏ sự tồn tại của người khác. cặp tình nhân nọ cùng nhau lên kế hoạch cho cuộc sống mới sau khi phát hiện ra chiếc điện thoại có thể xóa bỏ sự tồn tại của người khác.",
+      "releaseInfo": "2023",
+      "imdbRating": "6.3"
     },
     {
-      "id": "tt34728191",
+      "id": "tt28694288",
       "type": "series",
-      "name": "Ngoan Hiền Thâm Hiểm (Bóng Tối Học Đường)",
-      "poster": "https://phimimg.com/uploads/movies/20260714/ngoan-hien-tham-hiem-poster.webp",
-      "description": "Lấy bối cảnh một trường nữ sinh danh tiếng, bộ phim hé lộ những góc khuất đằng sau vẻ ngoài hoàn hảo của học sinh. Giữa sự phân biệt giai cấp, bắt nạt và những mối quan hệ phức tạp, mỗi người đều phải đối mặt với những bí mật và lựa chọn của riêng mình.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
+      "name": "Love In Translation",
+      "poster": "https://phimimg.com/uploads/movies/20261208/love-in-translation-poster.webp",
+      "description": "Phim chưa có nội dung.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3"
     },
     {
-      "id": "tt40231500",
+      "id": "tt10556002",
       "type": "series",
-      "name": "Ranh Giới Bình Minh (Rạng Đông)",
-      "poster": "https://phimimg.com/uploads/movies/20260709/ranh-gioi-binh-minh-rang-dong-poster.webp",
-      "description": "Nhiều năm sau khi bị chia cắt bởi địa vị và truyền thống lễ giáo nghiêm ngặt, vị hoàng tử và mối tình đầu của mình tình cờ tái ngộ, khiến những tâm tư chôn giấu bấy lâu một lần nữa lại trỗi dậy và nở rộ.",
-      "releaseInfo": "2026"
+      "name": "Học Viện Mỹ Nam",
+      "poster": "https://phimimg.com/uploads/movies/20261208/hoc-vien-my-nam-poster.webp",
+      "description": "Học Viện Mỹ Nam (Great Men Academy) vietsub xoay quanh Học viện Great Men, ngôi trường dành cho các quý ông, nơi bắt đầu câu chuyện tình yêu của Love (New Chanyapuk Numprasop), một cô gái luôn mơ mộng về tình yêu với Vier (Ice Paris Intarakomalyasut), chàng trai nổi tiếng trong trường. Một ngày nọ, điều kỳ diệu xảy ra khi Love có thể biến thành một chàng trai (James Teeradon Supapunpinyo). Nên cô quyết định tận dụng điều này để đăng ký vào Học viện Great Men với hy vọng có thể đến gần Veir và giành được trái tim của anh. Nhưng có vẻ như mọi thứ không dễ dàng như cô mong đợi.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.3"
     },
     {
-      "id": "tt36626294",
+      "id": "tt8993290",
       "type": "series",
-      "name": "Gió Thoảng Tình Theo",
-      "poster": "https://phimimg.com/upload/vod/20260518-1/915794645eafc3f63b90e9a4175bf5f6.jpg",
-      "description": "Công chúa Blue, người thừa kế ngai vàng xứ Madelin, có chuyến công du đến Thái Lan và gặp gỡ Wayo Wathinwanit – một sĩ quan cảnh sát được giao nhiệm vụ bảo vệ an toàn cho cô. Tuy nhiên, chuyến đi nhanh chóng trở thành một cơn ác mộng khi một âm mưu ám sát nổ ra, buộc công chúa phải tháo chạy, và Lom là người duy nhất có thể bảo vệ cô. Trong thời gian lẩn trốn kẻ thù, cả hai phải đối mặt với vô vàn hiểm nguy và những tình huống ngặt nghèo. Chính sự đồng cam cộng khổ ấy đã kéo họ lại gần nhau hơn, làm nảy sinh một thứ tình cảm thân mật và cấm đoán không thể cứu vãn. Dù biết rõ rằng mối tình này là bất khả thi, trái tim của Lom vẫn thúc giục cô phải bảo vệ công chúa bằng mọi giá. Khi kẻ thù tìm ra nơi ẩn náu của họ, một trận chiến sinh tử cuối cùng chuẩn bị bắt đầu.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
+      "name": "Bởi Vì Tình Yêu Rất Phức Tạp",
+      "poster": "https://phimimg.com/uploads/movies/20261208/boi-vi-tinh-yeu-rat-phuc-tap-poster.webp",
+      "description": "Nói về thực tại các mối quan hệ đang tồn tại trong xã hội hiện đại, khiến chúng ta phải đặt câu hỏi về niềm tin của chính mình trong các mối quan hệ này. Liệu hôn nhân có phải là chương cuối cùng của tình yêu không? Tình dục có thực sự là một phần thiết yếu trong một mối quan hệ? Có phải tình yêu chỉ dành riêng cho hai người?",
+      "releaseInfo": "2018"
     },
     {
-      "id": "tt34881054",
+      "id": "tt28291170",
       "type": "series",
-      "name": "Nam Phù Thủy",
-      "poster": "https://phimimg.com/upload/vod/20260506-1/94c1e5ae93ccfd42ab8c76af91416256.jpg",
-      "description": "Một chàng trai trẻ mang trong mình mảnh linh hồn của quỷ dữ đã bắt tay cùng một đồng minh bí ẩn để săn lùng những thực thể siêu nhiên chuyên hút sinh lực của con người. Giữa cuộc chiến khốc liệt với bóng tối, anh vừa phải tìm cách kiểm soát sức mạnh tà ác đang dần trỗi dậy trong chính cơ thể mình, vừa phải bảo vệ nhân loại khỏi những hiểm họa vô hình đang rình rập.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt38856645",
-      "type": "series",
-      "name": "Chuyện Tình Silom",
-      "poster": "https://phimimg.com/upload/vod/20260428-1/2addc27160eb0c215cf6de244a763823.jpg",
-      "description": "Một viên cảnh sát đang mang trong mình trái tim tan vỡ và phải che giấu một mối tình ngang trái, bất ngờ tìm thấy cơ hội thứ hai trong tình yêu khi anh giải cứu một cậu sinh viên đang gặp rắc rối tại một hộp đêm ở Silom. Giữa ánh đèn mờ ảo và nhịp sống hối hả của khu phố không ngủ, cuộc gặp gỡ định mệnh này đã gắn kết hai tâm hồn đang tổn thương, giúp họ cùng nhau vượt qua những định kiến và rào cản để đi tìm hạnh phúc thực sự.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt21310096",
-      "type": "series",
-      "name": "Yêu Được Chưa",
-      "poster": "https://phimimg.com/upload/vod/20260428-1/d563a77898b12886e0cc5eea272f1745.jpg",
-      "description": "Sau khi bị mối tình đầu phản bội, Wayruree luôn phải vật lộn với nỗi đau và không còn niềm tin vào tình yêu. Mọi thứ bắt đầu thay đổi khi cô gặp Mr. TJ — người đã dẫn dắt cô trên hành trình trưởng thành và dạy cô hiểu được ý nghĩa thực sự của tình yêu. Nhờ sự chân thành của anh, Wayruree dần chữa lành những vết thương lòng và một lần nữa mở rộng trái tim để đón nhận hạnh phúc.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt42024186",
-      "type": "series",
-      "name": "Gọi Dad Đi Tharn",
-      "poster": "https://phimimg.com/upload/vod/20260510-1/bb0d43ba1fea3723cfa7d3dd1cbf0095.jpg",
-      "description": "Sau khi bị buộc rời khỏi nhà, Saitharn đến Chiang Rai để bắt đầu lại cuộc sống và tình cờ gặp Sila, người trở thành chỗ dựa giúp anh chữa lành cả thể xác lẫn tinh thần. Khi tình cảm giữa họ dần sâu đậm, Saitharn không chỉ khám phá những tổn thương ẩn giấu của Sila mà còn học được cách yêu thương, trưởng thành và bảo vệ người mình yêu.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt21402786",
-      "type": "series",
-      "name": "Hổ Giấu Vằn (Payak Raai Sorn Laai)",
-      "poster": "https://phimimg.com/upload/vod/20260516-1/77c1b40f3b62b6bbc79c5e1040b2340b.jpg",
-      "description": "Sau khi người cha nuôi bị sát hại bởi tổ chức bí mật Phượng Hoàng Lửa, Taiga lên đường sang Thái Lan để tìm kiếm sự thật. Bằng cách thâm nhập vào một tập đoàn quyền lực có mối liên hệ mật thiết với thế giới ngầm tội phạm, anh ráo riết truy lùng tung tích của kẻ bí ẩn mang danh \"Ác Quỷ\". Tại đây, Taiga liên tục đụng độ với Rin – một vệ sĩ luôn sống khép kín, người cũng mang trong mình mối thù sâu sắc liên quan đến cùng một âm mưu đen tối.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt39385481",
-      "type": "series",
-      "name": "Ngày Tôi Trở Thành Siêu Sao",
-      "poster": "https://phimimg.com/upload/vod/20260210-1/ff1a95665c3083fbc592520818cf844f.jpg",
-      "description": "Hai người phụ nữ ở hai thái cực của giới giải trí — một chưa từng thành công, một chán chường danh vọng — vô tình phải sống chung dưới một mái nhà, từ đó mở ra mối quan hệ đầy đối lập nhưng cũng nhiều rung động.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt38355364",
-      "type": "series",
-      "name": "Tiên Tri Tình Yêu",
-      "poster": "https://phimimg.com/upload/vod/20260423-1/10ec151d7bd9724043f06af1618bbcf1.jpg",
-      "description": "Một sinh viên kiến trúc năm cuối dồn hết tâm huyết vào đồ án tốt nghiệp lấy cảm hứng từ “đá rune”. Cuộc sống của cậu bất ngờ rẽ sang hướng khác khi tình cờ trở thành thầy bói tại quán bar Magic Move của bạn mình, và những lời tiên đoán chính xác đến khó tin khiến cậu nổi tiếng chỉ sau một đêm. Rồi định mệnh đưa cậu bước vào một mối tình hỗn loạn—thứ sẽ thay đổi cuộc đời cậu mãi mãi.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt41863606",
-      "type": "series",
-      "name": "Vũ Điệu Tình Thù",
-      "poster": "https://phimimg.com/upload/vod/20260423-1/5fbf1f8f8cca55b836d2e8c0ebb39c5d.jpg",
-      "description": "Soi và Mala là hai người bạn thân và cùng là vũ nữ trong một đoàn kịch. Những tưởng họ sẽ đồng hành cùng nhau vươn đến đỉnh cao sự nghiệp, nhưng sự xuất hiện của một người đàn ông đã làm rạn nứt tình cảm giữa hai cô gái, khiến Mala phải dứt áo ra đi. Mặc dù vậy, trong suốt nhiều năm tháng sau đó, số phận của Soi và Mala vẫn gắn liền với nhau qua bao thăng trầm, tổn thương và mất mát của cuộc đời. Không chỉ là câu chuyện yêu hận tình thù giữa hai nàng vũ nữ, Vũ Điệu Tình Thù còn khắc họa thời kỳ hoàng kim của múa truyền thống Thái Lan và những yếu tố lịch sử dẫn đến sự suy tàn của môn nghệ thuật này.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt42322841",
-      "type": "series",
-      "name": "Lần Nữa Đến Bên Em",
-      "poster": "https://phimimg.com/upload/vod/20260508-1/77434bbe0b421b20ca3effac7a8b0581.jpg",
-      "description": "Câu chuyện xoay quanh Rann và Lené, đôi bạn thân thiết mang trong mình những tình cảm sâu đậm dành cho đối phương nhưng chưa một lần thốt ra thành lời. Sau một vụ tai nạn thảm khốc cướp đi sinh mạng của Lené, Rann nhận được cơ hội thứ hai để du hành ngược thời gian. Trở về quá khứ, cô quyết tâm cứu lấy người mình yêu và cuối cùng cũng đủ dũng cảm để bày tỏ tình cảm chân thành bấy lâu nay.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt41732861",
-      "type": "series",
-      "name": "Hình Phạt Vì Yêu Em",
-      "poster": "https://phimimg.com/upload/vod/20260416-1/18270e9517eb33fa07130dfdb196603c.jpg",
-      "description": "Một bác sĩ thực tập bị cáo buộc giết hai người rồi được cho là đã chết sau khi bỏ trốn. 6 năm sau, người yêu cũ của anh tình cờ gặp người đàn ông có ngoại hình giống anh đến kỳ lạ.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt40203669",
-      "type": "series",
-      "name": "Mê Đắm Hương Hoa",
-      "poster": "https://phimimg.com/upload/vod/20260504-1/df6530e9163f9226f764dd2460e8fa31.jpg",
-      "description": "Khi nét đặc biệt ấy trở thành khao khát của một người khác… Bị mắc kẹt giữa cuộc mưu sinh và những rung động dần nảy nở, liệu tình yêu này sẽ kịp đơm hoa, hay sẽ bị hái mất trước khi kịp lớn lên?",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt39167244",
-      "type": "series",
-      "name": "Tình Yêu Đủ Đầy (Trọn Vẹn)",
-      "poster": "https://phimimg.com/upload/vod/20260425-1/3df6124ba8ce281cef9b6ccd8807097b.jpg",
-      "description": "Cuộc sống hôn nhân của hai người phụ nữ tưởng chừng là cái kết viên mãn, nhưng thật ra chỉ mới bắt đầu. Họ phải học cách yêu lại từ đầu qua từng chi tiết nhỏ của đời sống chung, đối mặt với niềm vui, nỗi buồn và cả những lựa chọn lớn lao như chuyện sinh con. Mỗi thử thách đều buộc họ nhìn sâu vào nhau hơn — để hiểu, để chấp nhận, và để tình yêu trở nên đủ đầy theo cách trưởng thành nhất.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt34934110",
-      "type": "series",
-      "name": "Duyên Kiếp Bên Người",
-      "poster": "https://phimimg.com/upload/vod/20260330-1/317afc1b759d35308ed20ce62a990f1a.jpg",
-      "description": "Một người đàn ông hiện đại bị xuyên không về quá khứ 400 năm trước. Tại đây, anh buộc phải giả danh làm con trai của một tội phạm đang mất tích, đồng thời nảy sinh tình cảm với một vị quý tộc đầy nghi hoặc.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt39749708",
-      "type": "series",
-      "name": "Luật Sư Gian Ác",
-      "poster": "https://phimimg.com/upload/vod/20260611-1/0b239961133502bff970d03aeeab453b.jpg",
-      "description": "Bị đổ oan cho một tội ác tàn bạo, một luật sư trẻ phó mặc mạng sống của mình vào tay một luật sư bào chữa nhẫn tâm để minh oan và tìm ra sự thật.",
-      "releaseInfo": "2026",
+      "name": "Laws Of Attraction: Luật Hấp Dẫn",
+      "poster": "https://phimimg.com/uploads/movies/20261208/laws-of-attraction-luat-hap-dan-poster.webp",
+      "description": "Laws of Attraction: Luật Hấp Dẫn kể về câu chuyện của Charn và Tin. Charn là một luật sư thông minh, thích xử lý các vụ án với phần thưởng cao hoặc đem lại danh tiếng cho bản thân. Bất kể sử dụng phương pháp nào, anh ta đều có thể biến sai thành đúng. Nhưng một ngày nọ, anh bị loại khỏi một vụ án cao cấp mà không biết tại sao, điều này khiến anh ta cảm thấy xấu hổ và có lỗi với chính mình. Charn nghi ngờ rằng phải có một số manh mối trong vụ án này, vì vậy chính vì lợi ích của mình mà anh ấy cũng phải tìm ra chúng. Anh quyết định đổi phe để giúp đỡ Tin ở phe còn lại, chú của Tonkao, người đã chết oan trong một vụ tai nạn xe hơi. Tin làm mọi thứ có thể để cố gắng đòi lại công bằng cho đứa cháu của mình, nhưng những tuyên bố của anh lại gây tác dụng ngược. Charn và Tin cùng nhau điều tra sự thật của vụ án. Nhưng họ càng điều tra, nguy hiểm càng lớn.",
+      "releaseInfo": "2023",
       "imdbRating": "7.5"
     },
     {
-      "id": "tt27525140",
+      "id": "tt28776339",
       "type": "series",
-      "name": "Tình Yêu Phản Bội",
-      "poster": "https://phimimg.com/upload/vod/20260403-1/b21288eb60ac6655368a9186cc5cfe60.jpg",
-      "description": "Sau lần đổ vỡ trong tình yêu, một cô dâu mới cưới sẵn sàng bắt đầu lại. Nhưng khi phát hiện chồng mình lại là bạn với mối tình đầu, cô quyết định giữ kín quá khứ của họ.",
-      "releaseInfo": "2026",
+      "name": "Tần Số Thấp",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tan-so-thap-poster.webp",
+      "description": "Tần Số Thấp là câu chuyện xoay quanh Mon, một nhà trang trí nội thất trẻ tuổi, có khả năng nhìn thấy linh hồn. Mon gặp Thames, một diễn viên trẻ tài năng nhưng bị trở thành chàng hoàng tử ngủ trong rừng sau khi gặp một tai nạn. Hai người họ trở thành đồng đội và cùng nhau giải quyết các vụ án, truy bắt kẻ xấu. Trong quá trình này, tình yêu giữa họ nảy nở. Cuối cùng, khi thủ phạm bị bắt, Mon và Thames gặp lại ở thế giới thực và trải qua những khoảnh khắc hạnh phúc bên nhau.",
+      "releaseInfo": "2023",
+      "imdbRating": "5.8"
+    },
+    {
+      "id": "tt29549910",
+      "type": "series",
+      "name": "Bướng Bỉnh Anh Lại Nghĩ Em Quậy",
+      "poster": "https://phimimg.com/uploads/movies/20261208/buong-binh-anh-lai-nghi-em-quay-poster.webp",
+      "description": "Naughty Babe: Bướng Bỉnh Anh Lại Nghĩ Em Quậy",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt31633032",
+      "type": "series",
+      "name": "Deep Night: Đêm Nay Chỉ Có Chúng Ta",
+      "poster": "https://phimimg.com/uploads/movies/20261208/deep-night-dem-nay-chi-co-chung-ta-poster.webp",
+      "description": "Deep Night: Đêm Nay Chỉ Có Chúng Ta kể về câu chuyện tại Deep Night Club, một câu lạc bộ nổi tiếng với những buổi biểu diễn múa mạo hiểm và khác biệt so với những quán bar khác. CLB thuộc sở hữu của bà 'Freya' (Tanya). Bà là mẹ của 'Khemthit' (Shogun) người sẽ tiếp quản kinh doanh sau khi Freya nghỉ hưu. Khemthit thực sự không thích câu lạc bộ này, nhưng khi anh gặp 'Vela' (First), một người bạn đại học và cũng là một trong những người chủ nhà hàng đầu ở đây, anh đã bị quyến rũ và muốn mở lòng với ngưừi ấy và nghề nghiệp này. Tuy nhiên, vì sự khác biệt về địa vị xã hội, điều này làm cho câu chuyện tình yêu này không dễ dàng và cả hai đều cần phải chứng minh niềm tin vào tình yêu này cùng nhau. Tuy nhiên, bà Freya không thể chấp nhận rằng con trai mình yêu một nhân viên và có 'Meiji' (Ning), người bạn thân nhất của bà, bên cạnh để vượt qua thời kỳ khó khăn. Khemthit phải chứng minh cho cả mẹ và Vela và anh đã thực hiện điều đó bắt đầu làm việc từ vị trí thấp nhất.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt29965244",
+      "type": "series",
+      "name": "Oppa Xã Hội Đen Thân Yêu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/oppa-xa-hoi-den-than-yeu-poster.webp",
+      "description": "Phim chưa có nội dung.",
+      "releaseInfo": "2023",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt33183893",
+      "type": "series",
+      "name": "Beyond The Star: Con Đường Tình Yêu Chinh Phục Vì Sao",
+      "poster": "https://phimimg.com/uploads/movies/20261208/beyond-the-star-con-duong-tinh-yeu-chinh-phuc-vi-sao-poster.webp",
+      "description": "Kể về một dự án kết hợp giữa tuổi trẻ và ước mơ. Khi các công ty lớn như \"KJ Agency\" muốn thực hiện ước mơ của mình bằng cách sản xuất hàng loạt dự án lớn để tiếp tục tạo ra những siêu sao. Vì vậy, những diễn viên, nghệ sĩ xuất sắc nhất đã được tập trung vào trại huấn luyện và chỉ có 8 người được chọn. Cạnh tranh nội bộ bắt đầu. Bằng chứng về tình yêu, tình bạn, liệu họ có thành công? Công ty nổi tiếng \"KJ Agency\" có kế hoạch sản xuất một bộ phim truyền hình dài tập, công ty quy tụ những người trẻ có ước mơ tham gia trại huấn luyện trở thành nghệ sĩ, diễn viên. Tám thực tập sinh sẽ được chọn để trở thành siêu sao.",
+      "releaseInfo": "2023",
+      "imdbRating": "5.1"
+    },
+    {
+      "id": "tt31188494",
+      "type": "series",
+      "name": "To Be Continued",
+      "poster": "https://phimimg.com/uploads/movies/20261208/to-be-continued-poster.webp",
+      "description": "Sau nhiều năm kết thúc tình bạn dần trở nên thân mật, một bác sĩ hoạt bát và một nghệ sĩ rụt rè vật lộn với cảm xúc khi gặp lại lúc đã trưởng thành.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt20238770",
+      "type": "series",
+      "name": "Công Chúa Ngổ Ngáo: Bạch Tuyết",
+      "poster": "https://phimimg.com/uploads/movies/20261208/cong-chua-ngo-ngao-bach-tuyet-poster.webp",
+      "description": "Vẻ đẹp của Bạch Tuyết đã từng là mối nguy hiểm của cô, nhưng đối với nàng Bạch Tuyết của hiện đại, xấu xí mới thật đáng sợ. Không có nhan sắc cô ấy bị tấn công bởi các phương tiện truyền thông, mạng xã hội. Cho dù bị bắt nạt đến mức nào, thì nàng Bạch Tuyết thời đại mới vẫn hiên ngang sống tốt.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt21332800",
+      "type": "series",
+      "name": "Chuyện Kinh Dị Trường Học",
+      "poster": "https://phimimg.com/uploads/movies/20261208/chuyen-kinh-di-truong-hoc-2022-poster.webp",
+      "description": "Nỗi kinh hoàng khôn tả lang thang khắp các hành lang của trường cấp ba trong hợp tuyển chuyện ma này do các đạo diễn phim kinh dị giàu kinh nghiệm của Thái Lan chỉ đạo.",
+      "releaseInfo": "2022",
+      "imdbRating": "5.4"
+    },
+    {
+      "id": "tt19496238",
+      "type": "series",
+      "name": "Công Chúa Ngổ Ngáo: Lọ Lem",
+      "poster": "https://phimimg.com/uploads/movies/20261208/cong-chua-ngo-ngao-lo-lem-poster.webp",
+      "description": "Một câu chuyện Lọ lem hiện đại khác xa với phiên bản cổ tích. Nàng Lọ lem không hề nhờ đến sự giúp đỡ của bà Tiên để biến điều ước thành hiện thực. Dù cuộc sống khó khăn, thiếu thốn nhưng cô sẽ tự tìm ra con đường cho mình. Lọ lem thay đổi ngoại hình, đi dép thủy tinh và bắt đầu theo đuổi trái tim của “hoàng tử”. Liệu sự chủ động này có mang đến cho Lọ lem một cái kết như trong truyện cổ tích?",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt31158582",
+      "type": "series",
+      "name": "Bác Sĩ Chăn Gối",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bac-si-chan-goi-poster.webp",
+      "description": "Những năm 1970 ở Thái Lan, một bác sĩ da liễu bất ngờ bắt đầu thức tỉnh nhận thức diện rộng về tình dục sau khi trở thành Bác sĩ chăn gối, người phụ trách chuyên mục phá bỏ cấm kỵ.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt23834158",
+      "type": "series",
+      "name": "Big Dragon The Series",
+      "poster": "https://phimimg.com/uploads/movies/20261208/big-dragon-the-series-poster.webp",
+      "description": "Kể về câu chuyện về Mangkorn và Yhai Hai kẻ thù cùng yêu cùng một người phụ nữ nhưng sau đó lại tình cờ quan hệ tình dục vì họ say rượu tại quán rượu SUNRISE thuộc sở hữu của Yhai, người thừa kế của gia đình nổi tiếng. “Singhawattanachoke” Yhai không thể chấp nhận lời nói của Mangkorn về đêm đó, rằng anh ấy đã chiến thắng tất cả và mong muốn chiến thắng. Do đó, anh ấy đã cố gắng phá hủy quán rượu với hy vọng xóa đi những ký ức tồi tệ mà anh ấy đã mất trước Mangkorn. lần duy nhất cha của Yai, Borom, muốn cải tạo lại quán rượu. Do đó, ông buộc phải nhận trách nhiệm này. Thay vì đến Maldives cùng bạn bè. Tuy nhiên, mọi chuyện không đơn giản như ai cũng có thể tưởng tượng khi Một trong những kiến trúc sư được thuê là Mungkorn, một sinh viên kiến trúc năm thứ 5 đến làm việc tại Công ty Thiết kế G. Liệu có phải sự tình cờ đã đưa họ trở lại với nhau từ ghét thành yêu? Điều gì sẽ xảy ra tiếp theo với sự cải tạo của quán rượu này. . .?",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt30176429",
+      "type": "series",
+      "name": "Bí Mật Của Chúng Ta",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bi-mat-cua-chung-ta-poster.webp",
+      "description": "Sau cuộc chia tay tàn khốc, hai người phụ nữ nọ có duyên gặp lại và phải xoay xở với tình yêu, sự không chắc chắn và quá khứ trước khi nối lại tình xưa.",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt31158586",
+      "type": "series",
+      "name": "Thứ Ba Kinh Hoàng Chuyện Rùng Rợn",
+      "poster": "https://phimimg.com/uploads/movies/20261208/thu-ba-kinh-hoang-chuyen-rung-ron-poster.webp",
+      "description": "Lấy cảm hứng từ chương trình phát thanh kinh dị Thái Lan \"Angkhan Khlumpong\", loạt phim này mang đến tám câu chuyện dựa trên những trải nghiệm thực tế được người nghe chia sẻ.",
+      "releaseInfo": "2024",
+      "imdbRating": "5.8"
+    },
+    {
+      "id": "tt32215550",
+      "type": "series",
+      "name": "Tình Yêu Này Không Có Đậu Đũa",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tinh-yeu-nay-khong-co-dau-dua-poster.webp",
+      "description": "Đầu bếp tre siêu hot sở hữu một nhà hàng nổi tiếng với món ăn pad krapow (thịt xào húng quế) của Thái Lan, Chef Aob muốn cho thuê nhà hàng của mình cho người thật sự yêu thích pad krapow, với điều kiện người đó không được bán lại nhà hàng cho bất kỳ ai. Sau đó, một cuộc thi tuyển chọn đầu bếp tiếp theo đã diễn ra và khiến Chef Oab gặp đượcmột chàng người mẫu trẻ tuổi “Whale”, người đã thay đổi cuộc đời khi được phân công tham gia cuộc thi món ăn pad krapow này để trở thành chủ nhà hàng. Nhưng mục tiêu thực chất là bán nhà hàng đi sau khi giành chiến thắng. Trong khi mối quan hệ giữa Whale và Chef Oab ngày càng bền chặt với những khoảnh khắc ngọt ngào lẫn cay đắng, Chef Oab phát hiện ra động cơ thực sự của Whale và quyết định để lại nhà hàng yêu quý của mình cho anh ta. Whale cảm thấy tội lỗi và hy vọng một ngày nào đó Chef Oab sẽ quay trở lại.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt32215946",
+      "type": "series",
+      "name": "Mánh Khóe Tình Yêu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/manh-khoe-tinh-yeu-poster.webp",
+      "description": "Siang Plaing và Wan Wanviwah lớn lên trong cùng một gia đình nhưng có địa vị khác nhau. Plaing là con của chủ nhà, trong khi Wan làm việc trong nhà. Mặc dù họ chưa bao giờ nghĩ đến việc phải chia xa, nhưng một ngày nọ, Wan nói với Plaing rằng cô cuối cùng cũng phải kết hôn. Plaing lên kế hoạch tìm cho Wan một người đàn ông tốt để tránh cô đơn. Tuy nhiên, kế hoạch này lại khiến Plaing nhận ra tình cảm của mình dành cho Wan. Khi tình yêu của họ ngày càng sâu đậm, Plaing mất cả cha lẫn mẹ vì một vụ làm ăn thất bại và bỏ đi, chỉ để lại cho Wan một bức thư tình. Sau này, họ gặp lại nhau, nhưng Wan đã đính hôn.",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt19045982",
+      "type": "series",
+      "name": "Theo Ý Vì Sao",
+      "poster": "https://phimimg.com/uploads/movies/20261208/theo-y-vi-sao-poster.webp",
+      "description": "Daonuea (Natachai Boonprasert) phải sang Đức học cấp 3 nên anh đã đi nhờ mọi người ký tên và ghi lời chúc lên áo đồng phục của mình. Dao thích thầm Kluen, trước khi đi, Dao đã đến gặp Kabkluen (Archen Aydin). Daonuea đã thổ lộ lòng mình với anh ấy nhưng không nhận được câu trả lời.Sau khi học xong tại Đức, Daonuea lại trở về Thái Lan để học đại học. Trùng hợp thay, Danuea lại học chung trường, thậm chí là ở cùng ký túc xá với Kabkluen. Sau khi gặp lại, Kabkluen dần dần rung động trước Daonuea nhưng Daonuea lại không muốn mở lòng với ai nữa. Từ đây, cả hai bắt đầu hành trình đi tìm cảm xúc thật sự của mình.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt32880015",
+      "type": "series",
+      "name": "Song Trùng",
+      "poster": "https://phimimg.com/uploads/movies/20261208/song-trung-2025-poster.webp",
+      "description": "Bộ phim là câu chuyện về hai người phụ nữ có ngoại hình giống hệt nhau nhưng lại sống hai cuộc đời hoàn toàn khác biệt. Nuengdiao Ananthikhun là chủ một hộp đêm ở Bangkok với quá khứ đen tối. Còn Lea Wu là một cô gái Singapore giàu có sống dưới sự bảo vệ của một ông trùm dược phẩm. Họ vô tình gặp nhau trong một tai nạn bí ẩn và linh hồn hoán đổi cho nhau. Một người phải bắt đầu học cách sinh tồn trong thế giới thượng lưu đầy mưu mô, người kia phải đối mặt sự nguy hiểm của thế giới ngầm mà cô chưa từng biết đến. Trong quá trình cả hai học cách thích nghi với cuộc sống mới, những bí mật được chôn giấu bấy lâu dần dần được hé lộ.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt16410470",
+      "type": "series",
+      "name": "Di Chúc Của Thần Tình Yêu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/di-chuc-cua-than-tinh-yeu-poster.webp",
+      "description": "Trong phim đam mỹ, boy love",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt31891466",
+      "type": "series",
+      "name": "Two Worlds: Hai Thế Giới, Một Trái Tim",
+      "poster": "https://phimimg.com/uploads/movies/20261208/two-worlds-hai-the-gioi-mot-trai-tim-poster.webp",
+      "description": "Two Worlds: Hai Thế Giới, Một Trái Tim kể về câu chuyện của Kram, vì mất đi người thân là Phupa mà quyết định đi đến Hồ Thác Bóng Trăng - nơi có truyền thuyết kể rằng có thể khiến người chết sống lại. Kram vô tình rơi xuống hồ và xuyên qua một thế giới song song. Bất ngờ thay tại đây, Kram đã tìm thấy người ấy - Phupa vẫn còn sống! Kram muốn sửa những điều đã xảy ra trong quá khứ để có thể cứu mạng Phupa, thứ mà anh ấy không thể làm được ở thế giới bên kia. Kram phải bất đắc dĩ nhờ đến sự giúp đỡ của Thai, một người đàn ông bí ẩn để cứu Phupa và Thai đã đồng ý giúp đỡ. Nhưng khi họ ở bên nhau, tim Kram đập ngày càng nhanh hơn mỗi khi ở bên Thai và Thai dường như cũng có tình cảm với Kram! Liệu Kram có cứu được mạng Phupa không? Và liệu anh có thể yêu Thai ở thế giới khác hay không?. Phim được phát sóng với phụ đề tiếng Việt trên iQIYI và iQ.com",
+      "releaseInfo": "2024",
       "imdbRating": "7.2"
     },
     {
-      "id": "tt38938066",
+      "id": "tt21080234",
       "type": "series",
-      "name": "Ngô Ngạn (Phật Tứ Diện)",
-      "poster": "https://phimimg.com/upload/vod/20260603-1/7ab61e141ad982e0e05816d646530d45.jpg",
-      "description": "Sau một vụ tai nạn xe hơi, một người thừa kế tàn nhẫn người Thái và một giám đốc điều hành công ty kín tiếng bị mắc kẹt trong một trò chơi ham muốn nguy hiểm dẫn đến ám ảnh.",
+      "name": "Suptar 2550",
+      "poster": "https://phimimg.com/uploads/movies/20261208/suptar-2550-poster.webp",
+      "description": "Kịch tính nổ ra khi hai tình cũ tái hợp trên màn ảnh trong tư cách là vai chính, đánh dấu sự trở lại trong loạt truyền hình sắp ra mắt",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt21988062",
+      "type": "series",
+      "name": "Bài Ca Yêu Thương",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bai-ca-yeu-thuong-poster.webp",
+      "description": "Duan Yi, một nhà soạn nhạc nổi tiếng đã nhận được một dự án mới từ công ty để sáng tác bài hát tình yêu. Duan Yi đang loay hoay sáng tác một bài hát và đánh mất niềm đam mê của mình. Và nguồn cảm hứng sáng tác đầu tiên của Duen Yi đã trở lại khi anh gặp Handsome barista Pleng Ruk. Nốt cuối cùng của bố cục Nó giống như giọt cà phê cuối cùng.",
+      "releaseInfo": "2022",
+      "imdbRating": "5.6"
+    },
+    {
+      "id": "tt32758863",
+      "type": "series",
+      "name": "Phép Màu Tình Yêu Trăm Năm",
+      "poster": "https://phimimg.com/uploads/movies/20261208/phep-mau-tinh-yeu-tram-nam-poster.webp",
+      "description": "San chung thủy hết lòng vì tình yêu của mình. Anh đã dành cả cuộc đời để chờ đợi người yêu đã mất của mình, Wad, tái sinh sau cái chết của cô một thế kỷ trước. Nhưng khi màn đêm buông xuống, anh sẽ bị sức mạnh của đá ngũ sắc hành hạ. Nếu anh ta không tìm thấy trong cửa sổ thời gian của thế kỷ này, anh ta chắc chắn sẽ phải chịu một cái chết bi thảm mãi mãi. Năm cuối cùng của thế kỷ sắp kết thúc trước khi sức mạnh của viên đá biến thành lời nguyền vĩnh cửu của anh. Anh gặp Vee, một nữ thần phù phiếm, quyến rũ, người dường như có mối liên hệ với cuộc đời anh. San cảm thấy kinh hoàng trước Vee ngay từ cái nhìn đầu tiên, nhưng cậu bé không liên quan này thực sự là Wad yêu quý của anh, người mà anh đã mong đợi gần một thế kỷ.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt30324299",
+      "type": "series",
+      "name": "Love Senior: Tiền Bối Kỷ Luật Yêu Em Được Không?",
+      "poster": "https://phimimg.com/uploads/movies/20261208/love-senior-tien-boi-ky-luat-yeu-em-duoc-khong-poster.webp",
+      "description": "Love Senior: Tiền Bối Kỷ Luật Yêu Em Được Không? là câu chuyện về Manao, cô nữ sinh mới nhập học, vô tình bị cuốn vào lời nói của Gyoza, học sinh lớp trên nghịch ngợm, và phải đại diện cho khoa kỹ thuật để tham gia cuộc thi Freshy. Một câu chuyện hỗn loạn bắt đầu khi học sinh lớp trên, người mà ai cũng coi là xấu xa, lại đáng yêu đến mức trái tim của cô nữ sinh nhỏ bỏ một nhịp. Càng gần hơn, trái tim cô càng đập mạnh. Trong câu chuyện này, liệu có phải là cô nữ sinh nhỏ đã chinh phục được trái tim của đàn chị lớp trên? Hay là cô nàng học sinh lớp trên đã phải lòng cô bé nữ sinh mới và không thể rời xa?",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt32586038",
+      "type": "series",
+      "name": "Phải Lòng Đại Dương",
+      "poster": "https://phimimg.com/uploads/movies/20261208/phai-long-dai-duong-poster.webp",
+      "description": "‘Tongrak' là một anh chàng đẹp trai và nóng bỏng, xuất thân từ một gia đình giàu có, đồng thời là tác giả của những cuốn tiểu thuyết lãng mạn nổi tiếng. Trong khi đi du lịch để tìm cảm hứng cho cuốn tiểu thuyết gần đây nhất của mình, anh tình cờ gặp 'Mahasamut', một người đàn ông miền Nam trẻ tuổi, cáu kỉnh và ngốc nghếch. Tuy nhiên, khi họ lên giường cùng nhau, Tongrak thấy mình bị cuốn hút.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt33111239",
+      "type": "series",
+      "name": "Trăng Đêm",
+      "poster": "https://phimimg.com/uploads/movies/20261208/trang-dem-poster.webp",
+      "description": "Một ngôi biệt thự cổ hai tầng uy nghi nằm dưới chân đồi và được bao quanh bởi thiên nhiên. Bầu không khí nó toát ra vừa hấp dẫn vừa bí ẩn. Nó háo hức chờ đợi sự xuất hiện của một nhóm người từ nơi xa xôi. Trong số đó có một copywriter trẻ năng động, người sẽ thực hiện chiến dịch tiếp thị cho khu nghỉ dưỡng thiên về bảo tồn này.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt39629111",
+      "type": "series",
+      "name": "7 Chiến Sĩ Huyền Thoại",
+      "poster": "https://phimimg.com/uploads/movies/20261208/7-chien-si-huyen-thoai-poster.webp",
+      "description": "Một cựu binh mang nặng ám ảnh quá khứ tập hợp nhóm chiến binh không ai ngờ tới để phá bỏ một đế chế tội phạm quyền lực đang đe dọa cả đất nước.",
+      "releaseInfo": "2026",
+      "imdbRating": "4.8"
+    },
+    {
+      "id": "tt14433660",
+      "type": "series",
+      "name": "Thực Tập Sinh Trong Trái Tim Tôi",
+      "poster": "https://phimimg.com/uploads/movies/20261208/thuc-tap-sinh-trong-trai-tim-toi-poster.webp",
+      "description": "Ray là một thực tập sinh có khả năng đặc biệt để nhìn ra danh tính thực sự của sếp mình, Rin, người mà mọi người coi là ác quỷ. Tuy nhiên, anh sẽ làm mọi cách để chiếm được trái tim cô.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt32907375",
+      "type": "series",
+      "name": "Mùa Hoa Nở Gặp Lại Người",
+      "poster": "https://phimimg.com/uploads/movies/20261208/mua-hoa-no-gap-lai-nguoi-poster.webp",
+      "description": "Chàng thiếu gia phong lưu xa hoa của Kim gia, Kim Tiểu Bảo tuy ham hố sắc đẹp nhưng cũng hài hước và ân cần. Nhưng trong một đêm hôm khuya khoắt, người trong mộng lại xuất hiện trước mặt anh ta! Không ngờ, cô nương Hoài Ân có vẻ đẹp tuyệt sắc và khí chất lạnh lùng lại vướng vào một thảm họa sát thân làm sao Tiểu Bảo có thể bỏ lỡ cơ hội cứu mỹ nhân được! Nhưng vừa ra tay, anh không những không cưới được mỹ nhân làm thiếu phu nhân mà còn đánh mất bản thân! Không chỉ giới tính của \"mỹ nhân\" này là điều bí ẩn mà thân thế cũng liên quan mật thiết đến Kim gia... Khi Tiểu Bảo và Hoài Ân nhận rõ ra nhau, liệu họ còn đủ dũng khí để nối lại mối lương duyên?",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt28092405",
+      "type": "series",
+      "name": "House Of Stars: Học Viện Đào Tạo Ngôi Sao",
+      "poster": "https://phimimg.com/uploads/movies/20261208/house-of-stars-hoc-vien-dao-tao-ngoi-sao-poster.webp",
+      "description": "Mỗi căn nhà đều có những quy tắc riêng. Vậy nếu đó là căn nhà của một người quản lý của các ngôi sao hàng đầu, nơi mà nhiều diễn viên hàng đầu đều tập trung. Họ phải sống chung với nhau dưới những quy tắc và cạnh tranh cho công việc của mình. Trái tim và khát vọng của họ đều mong muốn trở thành số một trong ngành công nghiệp. Nhưng luôn có một bí mật đằng sau màn đêm. Liệu họ có thể kiềm chế những khao khát trong đầu? Liệu họ có thể giấu kín những bí mật của chính mình? Hãy đến và chứng minh điều đó trong House of Stars: Học Viện Đào Tạo Ngôi Sao.",
+      "releaseInfo": "2023",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt30797941",
+      "type": "series",
+      "name": "For Him",
+      "poster": "https://phimimg.com/uploads/movies/20261208/for-him-poster.webp",
+      "description": "Mối quan hệ của tôi và anh ấy bắt đầu như tình một đêm, nhưng anh ấy không muốn nó kết thúc như vậy. Anh ấy ngày càng bước vào cuộc sống của tôi nhiều hơn và chẳng bao lâu sau, tôi nghĩ mình đã đầu hàng anh ấy.",
+      "releaseInfo": "2023",
+      "imdbRating": "5.8"
+    },
+    {
+      "id": "tt30581662",
+      "type": "series",
+      "name": "Dead Friend Forever",
+      "poster": "https://phimimg.com/uploads/movies/20261208/dead-friend-forever-poster.webp",
+      "description": "DFF: Dead Friend Forever xoay quanh câu chuyện về những người bạn cùng nhau đi du lịch đến một ngôi nhà nghỉ dưỡng giữa rừng để chia tay một người bạn sắp lên đường du học. Chuyến đi chia tay này khiến họ nhớ lại quá khứ và không thể ngờ rằng nó lại mang đến nhiều sự cố nguy hiểm đến tính mạng. Chẳng bao lâu, họ nhận ra đây không phải là một chuyến đi chia tay như đơn giản bình thường mà là một chuyến đi khủng khiếp với những thảm họa đang chờ đợi họ ở phía trước.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt24244286",
+      "type": "series",
+      "name": "Ai Long Nhai The Series",
+      "poster": "https://phimimg.com/uploads/movies/20261208/ai-long-nhai-the-series-poster.webp",
+      "description": "Kể về câu chuyện của chàng thiếu gia nhà giàu tên Ai đang đi du học tại Canada. Anh chàng vì một số lý do mà buộc phải quay trở lại Thái Lan, tại đây anh gặp gỡ Nhai - người bạn có nỗi ám ảnh về chiếc móc khóa hình con vịt màu vàng. Ai biết mình đã yêu ngay Nhai từ cái nhìn đầu tiên và một mối tình lãng mạn ập đến và câu chuyện tình yêu bắt đầu từ đây.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt26342149",
+      "type": "series",
+      "name": "2 Moons The Ambassador",
+      "poster": "https://phimimg.com/uploads/movies/20261208/2-moons-the-ambassador-poster.webp",
+      "description": "2 Moons: The Ambassador (VietSub - Thuyết Minh) Lomnaw là Mặt Trăngcủa khoa Nông nghiệp và cũng là em trai của Phana nên được nhiều người chú ý, nhưng cậu lại chỉ đứng hạng cuối trong bảng xếp hạng Mặt Trăng của trường. Thực ra trong khoa Nông nghiệp có một Tarntat huyền thoại đẹp trai không thua kém gì Phana, nhưng cậu ấy không muốn tham gia cuộc thi. Vì vậy mà khiến mọi người trong khoa đều tiếc nuối. Khi các khoa Nông nghiệp của các trường đại học thi đấu chọn ra người đại diện, Lomnaw phải miễn cưỡng tham gia cuộc thi dưới sự giám sát của Tarntat, và trong quá trình đó quan hệ giữa họ dần dần trở nên thân thiết hơn. Tuy nhiên sau sự xuất hiện của Phanon, người bạn tốt của Lomnaw thì mối quan hệ của cả hai lại gặp trục trặc. Vì Phanon yêu thầm Lomnaw, nên cậu ấy quyết định lấy lại những gì thuộc về mình, đồng thời cũng muốn báo thù Tarntat đã cướp mất nửa kia của người anh em sinh đôi Phara của mình. Sau đó Phanon quyết tâm giành lấy Lomnaw. Ngoài ra, phần này còn có cả những câu chuyện về 3 cặp đôi: Phana-Wayo, Ming-Kit, Forth-Beam. Tình cảm giữa Lomnaw-Tarntat và ba cặp còn lại sẽ phát triển thế nào? Các mối quan hệ phức tạp cuối cùng sẽ làm nên tình yêu chân thành nhất.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt28275597",
+      "type": "series",
+      "name": "Be Mine. Superstar",
+      "poster": "https://phimimg.com/uploads/movies/20261208/be-mine-superstar-poster.webp",
+      "description": "Bộ phim kể về câu chuyện giữa ngôi sao truyền hình Ashi và thực tập sinh Pun. Thực tập sinh Pun đã yêu Ashi được chín năm. Mục tiêu cuối cùng của Pun là biến Ashi thành bạn trai của mình. Mặc dù Ashi đã từ bỏ mọi ý định về một mối quan hệ từ lâu nhưng Pun sẽ làm mọi cách để chứng minh tình yêu của mình dành cho Ashi. Cho đến khi Ashi nhận được một vai trong một bộ phim Nhật Bản. Ashi chưa bao giờ trải qua một mối quan hệ đồng tính, và anh ấy nghĩ rằng anh ấy có thể hiểu nhân vật này hơn nếu anh ấy có kinh nghiệm. Vì vậy, anh ấy quyết định mở lòng với Pun và để anh ấy bước vào cuộc đời mình. Điều này dẫn đến việc Title, người phải lòng Ashi, muốn hủy hoại mối quan hệ của họ. Còn siêu sao Nhật Bản Kevin cũng công khai rằng anh cũng thích Ashi. Mọi thứ trở nên phức tạp. Tình yêu của họ sẽ thành công hay thất bại?",
+      "releaseInfo": "2023",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt20902398",
+      "type": "series",
+      "name": "Tôi Đến Vì Linh Hồn",
+      "poster": "https://phimimg.com/uploads/movies/20261208/toi-den-vi-linh-hon-poster.webp",
+      "description": "Prakan Pitakjiti là một trong những bác sĩ Khoa Ngoại tuyệt vời nhất tại bệnh viện. Anh ta có một thiên phú đặc biệt là có thể nhìn thấy thần chết. Prakan gọi thần chết là Tua-Phee (vé quỷ), vì anh ta luôn xuất hiện trong phòng phẫu thuật với tấm vé màu trắng, điều đó có nghĩa là bệnh nhân của Prakan sẽ chết. Tua-Phee trở thành người mà Prakan không muốn gặp vì sự hiện diện của anh ta đồng nghĩa với việc Prakan không thể cứu được bệnh nhân. Tuy nhiên, tín ngưỡng đã đưa họ đến với nhau, vì sự thật chứng minh Tua-Phee sống ở bên cạnh Prakan.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt32159578",
+      "type": "series",
+      "name": "City Of Star: Thành Phố Thịnh Vượng",
+      "poster": "https://phimimg.com/uploads/movies/20261208/city-of-star-thanh-pho-thinh-vuong-poster.webp",
+      "description": "Bạn đã từng nghe đến ứng dụng Zendaya chưa? Đây là một ứng dụng mạng xã hội yêu cầu mọi bài đăng chỉ chứa nội dung tích cực. Những hạn chế trong ý tưởng của ứng dụng đã khiến nó ít phổ biến hơn cho đến khi nhân vật phản diện nổi tiếng nhất Thái Lan \"FeungNakhon\" đăng ký và đăng thông điệp đầu tiên: \"Hãy gửi năng lượng tích cực cho nhau\" đã tạo nên một làn sóng chấn động. Zendaya bị nhiều người dùng Thái Lan tấn công và lan truyền nhanh chóng...thậm chí còn làm rung chuyển văn phòng nhỏ của Zendaya ở Thung lũng Silicon. Kommata, một nhân viên người Thái ban đầu dự định quay lại Thái Lan để nghỉ dưỡng, cũng đã phải ngồi co ro để giải quyết việc ứng dụng đột nhiên trở nên phổ biến này. Hơn nữa... ai có thể ngờ rằng người gây ra hỗn loạn như Fueng Nakorn lại xuất hiện trước cửa và bấm chuông, xin mẹ anh ta nấu cơm cho ăn.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt21096658",
+      "type": "series",
+      "name": "Unforgotten Night: Đêm Khó Quên",
+      "poster": "https://phimimg.com/uploads/movies/20261208/unforgotten-night-dem-kho-quen-poster.webp",
+      "description": "Bộ phim kể về câu chuyện của một ông trùm băng đảng gặp một cậu bé buồn bã. Kim cần người ôm anh một đêm. Đây là đêm duy nhất mà bạn biết mình thực sự muốn gì. Đây cũng là đêm duy nhất mà trùm xã hội đen “Kamol” không muốn Kim thuộc về ai; Kim, một nhân viên văn phòng 25 tuổi, đã yêu tiền bối rất lâu. Để quên đi anh ấy và tiếp tục cuộc sống của mình, anh quyết định tình một đêm với một người lạ mà anh gặp trong quán bar. Điều anh không biết là người xa lạ này sẽ bắt đầu thích anh đến mức không thể quay lại; Kamol một tay xã hội đen 30 tuổi, có một số nhu cầu đặc biệt trên giường nên liên tục thay đổi bạn tình nhưng không ai có thể thỏa mãn. Một đêm nọ, anh gặp Kim, người đáp ứng nhu cầu của anh một cách hoàn hảo. Sau đó Kamol quyết định biến người đàn ông này thành của riêng mình và bắt đầu theo đuổi anh ta.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt22098698",
+      "type": "series",
+      "name": "Bad Guys",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bad-guys-poster.webp",
+      "description": "Trở lại sau khi bị đình chỉ, viên thanh tra nọ tập hợp đội điều tra đặc biệt không chính thống để tóm một tên sát nhân hàng loạt.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt18303546",
+      "type": "series",
+      "name": "Cutie Pie",
+      "poster": "https://phimimg.com/uploads/movies/20261208/cutie-pie-poster.webp",
+      "description": "Nó kể về câu chuyện của hai người đã kết hôn từ khi còn nhỏ. Nhưng khi lớn lên, cả hai dường như đều có thân phận bí mật cần che dấu. Vì vậy, điều này cũng dẫn đến việc họ muốn tìm ra sự thật. Cuộc hôn nhân này có thực sự biến thành sự thực không?",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt29901768",
+      "type": "series",
+      "name": "MY STAND-IN: Chức Nghiệp Thế Thân",
+      "poster": "https://phimimg.com/uploads/movies/20261208/my-standin-chuc-nghiep-the-than-poster.webp",
+      "description": "Joe, một diễn viên đóng thế cho Tong, một ngôi sao trẻ nổi tiếng, tình cờ gặp Ming. Hai người có một mối quan hệ sâu sắc mà Joe không hề biết rằng Ming luôn xem anh như người thay thế cho Tong. Khi sự thật được phơi bày, Joe phải làm việc trên một bộ phim nước ngoài và một tai nạn đáng tiếc đã cướp đi mạng sống của anh. Joe tỉnh dậy trong cơ thể của một chàng trai tên Joe, người đã gặp tai nạn vào cùng ngày và được mẹ chăm sóc cùng sự giúp đỡ từ Wut. Mọi thứ đưa Joe trở lại cuộc sống như trước đây, với những người và Joe gặp lại Ming. Trong cuộc sống này, Ming muốn Joe trở lại bên mình như trước đây. Ming cố gắng tìm hiểu sự thật về việc Joe còn sống để đưa anh trở lại bên mình và kể cho anh lý do tại sao anh không có cơ hội để nói cho Joe biết trước khi quá muộn...",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt32641589",
+      "type": "series",
+      "name": "SunsetxVibes: Rung Cảm Hoàng Hôn",
+      "poster": "https://phimimg.com/uploads/movies/20261208/sunsetxvibes-rung-cam-hoang-hon-poster.webp",
+      "description": "Phim chưa có nội dung.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt32787481",
+      "type": "series",
+      "name": "Trận Bóng Này Cho Anh",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tran-bong-nay-cho-anh-poster.webp",
+      "description": "Câu chuyện về tình yêu, ước mơ và con đường đến chiến thắng của một đội bóng rổ tuổi teen. Được dẫn dắt bởi \"Ryu\" và \"Zen\", hai người bạn thân nhất đã gắn bó với nhau qua việc chơi bóng rổ từ khi còn nhỏ đến mức mối quan hệ của họ phát triển hơn cả tình bạn.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt33050131",
+      "type": "series",
+      "name": "Trò Chơi Đại Tác Chiến",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tro-choi-dai-tac-chien-poster.webp",
+      "description": "Bộ phim theo chân câu chuyện của một nhà văn tên là Ob-un (Yim). Anh bị buộc tội sao chép tác phẩm của một tiểu thuyết gia khác tên là Chan (Tutor). Ob-un cố gắng minh oan cho bản thân nhưng mọi nỗ lực đều trở nên vô ích. Mọi chuyện thay đổi khi cả hai hợp tác với nhau trong một dự án chung.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt29919840",
+      "type": "series",
+      "name": "Bắt Cóc",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bat-coc-2024-poster.webp",
+      "description": "Cần tiền mua thuốc cho anh trai, Min đi làm kẻ bắt cóc. Khi người chủ của anh ta yêu cầu anh ta giết chàng trai trẻ giàu có mà anh ta đã bắt cóc, Min không thể tự mình bóp cò. Thay vào đó, anh ta nói với họ rằng công việc đã hoàn thành và đưa anh ta về nhà để giấu đi.",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt33054648",
+      "type": "series",
+      "name": "Jack And Joker: Người Đánh Cắp Trái Tim Tôi!",
+      "poster": "https://phimimg.com/uploads/movies/20261208/jack-and-joker-nguoi-danh-cap-trai-tim-toi-poster.webp",
+      "description": "Số phận đưa hai chàng trai trẻ vào mối quan hệ yêu ghét lẫn nhau. Jack, một võ sĩ taekwondo dự bị 18 tuổi không có cơ hội trở thành một tuyển thủ lên đài, quyết định từ bỏ sự nghiệp không may mắn này. Vì phải kiếm tiền nuôi gia đình, anh đã vay tiền để mở một trung tâm phát triển thanh thiếu niên trong cộng đồng và cũng làm nghề thu nợ với vẻ ngoài hung dữ nhưng có một trái tim nhân hậu. Jack gặp Joker, một tên cướp với nghìn khuôn mặt, cải trang thành nhân viên ngân hàng để lừa gia đình của mình rằng anh ta có một cuộc sống thành đạt và giàu có. Anh chàng là một người đàn ông quyến rũ và sắc sảo nhưng thực chất không giỏi về bất cứ điều gì, vậy nên anh ta quyết định lừa mọi người từ ngày này qua ngày khác. Cho đến khi bị cuốn vào một tình huống phức tạp, từ cướp để sinh tồn nay trở thành trả thù và Jack và Joker hợp tác để chuẩn bị thực hiện một phi vụ lớn của cả hai!",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt34929482",
+      "type": "series",
+      "name": "Ai Nói Bọn Nó Không Ưa Nhau",
+      "poster": "https://phimimg.com/uploads/movies/20261208/ai-noi-bon-no-khong-ua-nhau-poster.webp",
+      "description": "Mối oan gia hoàn toàn thay đổi khi Jerome phát hiện ra một khả năng lạ lùng hé lộ một tương lai kinh ngạc—rằng kẻ thù không đội trời chung của anh lại chính là người bạn đời (hoặc định mệnh) của mình.",
       "releaseInfo": "2025",
       "imdbRating": "7.9"
     },
     {
-      "id": "tt27097227",
+      "id": "tt34929679",
       "type": "series",
-      "name": "Món Quà Của Kluay",
-      "poster": "https://phimimg.com/upload/vod/20260206-1/c9ef6e808516789d85fcb8cfe129dd61.jpg",
-      "description": "Lên đường tìm người mẹ mất tích, người thừa kế giàu có nọ nhờ một cô gái trẻ có năng lực ngoại cảm giúp vén màn những bí mật của gia đình mình.",
+      "name": "Only Friends: Dream On",
+      "poster": "https://phimimg.com/uploads/movies/20261208/only-friends-dream-on-poster.webp",
+      "description": "Câu chuyện lấy bối cảnh đại học nghệ thuật, nơi “vở kịch của khoa” là cuộc chiến danh dự khiến ai cũng muốn thắng. Năm nay, sinh viên năm 4 Jack tiếp tục giữ vai trò đạo diễn và quyết định dựng Romeo & Romeo, phiên bản chuyển thể từ Romeo & Juliet theo góc nhìn tình yêu giữa hai chàng trai và hứa hẹn một “happy ending”. Nhưng ngay khi việc phân vai bắt đầu, mọi thứ nhanh chóng biến thành một mạng lưới cạnh tranh và cảm xúc chồng chéo. Tâm điểm là cuộc giằng co giữa diễn viên kỳ cựu đồng thời là người yêu cũ của Jack là Dean và cậu bạn cùng khoa đã thầm thích Jack suốt nhiều năm là Raffy. Dean tin chắc Jack sẽ lại chọn mình như mọi lần trước, còn Raffy thì vừa khát khao vai “Romeo”, vừa khao khát cả thứ mà Dean từng có: vị trí trong lòng Jack. Khi tình cảm cũ chưa kịp nguội, cạnh tranh trên sân khấu lại càng đẩy những ranh giới riêng tư trở nên mong manh. Sự rối rắm tiếp tục tăng cấp khi Rome bước vào dự án với vai trò âm thanh/sound cho vở diễn. Sự xuất hiện của Rome vô tình trở thành “biến số” khiến kế hoạch của mỗi người lung lay, kéo theo nghi ngờ, ghen tuông và những màn đấu trí ngầm ngay trong nhóm làm kịch. Song song đó là một tuyến tình cảm khác: Tua là người luôn tìm cách ở gần người mình thích đưa Arnold (nam thần khoa múa, chưa có kinh nghiệm diễn kịch) vào dự án để nhận vai nam chính, từ đó mở ra một mối quan hệ vừa ngọt vừa dễ tổn thương. Giữa một quá trình dựng kịch hỗn loạn, nơi ai cũng phải “diễn” cả trên sân khấu lẫn ngoài đời, câu chuyện đặt cược bằng tình yêu, tình bạn và những bí mật không ai muốn bị lộ. Và đúng như tinh thần của series: trong vở kịch này, không ai là vai phụ, mỗi người đều là nhân vật chính với lựa chọn, tham vọng và nỗi sợ của riêng mình.",
       "releaseInfo": "2026",
-      "imdbRating": "4.9"
+      "imdbRating": "7.4"
     },
     {
-      "id": "tt40608336",
+      "id": "tt29573345",
       "type": "series",
-      "name": "Tan Vỡ Vì Tình",
-      "poster": "https://phimimg.com/upload/vod/20260331-1/56388fa096e170dbba84cbb4ab5d3699.jpg",
-      "description": "Alisa lên kế hoạch trả thù một nhà tư bản mà cô tin là kẻ đứng sau cái chết của mẹ mình. Tuy nhiên, trong quá trình thực hiện kế hoạch, cô lại đem lòng yêu chính con gái của kẻ thù, khiến cô rơi vào giằng xé giữa tình yêu và sự trả thù.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
+      "name": "Knock Knock, Boys!",
+      "poster": "https://phimimg.com/uploads/movies/20261208/knock-knock-boys-poster.webp",
+      "description": "Bốn chàng trai độc thân với những phong cách khác nhau là Peak, Thanwa, Latte và Almond dọn vào căn nhà cho thuê Knock Knock vì các lý do của cá nhân họ. Để giành được quyền ở miễn phí trong vòng một năm, họ đã bắt đầu hành động...",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8"
     },
     {
-      "id": "tt35006947",
+      "id": "tt8507498",
       "type": "series",
-      "name": "Luật Cấm Yêu Em",
-      "poster": "https://phimimg.com/upload/vod/20260311-1/66497c2b4712eb6e0db16dda17fe1225.jpg",
-      "description": "Bộ phim khám phá những mối quan hệ đan xen phức tạp của sáu người phụ nữ. Trung tâm của câu chuyện là Bambi, người bất ngờ xuất hiện trở lại trong cuộc đời của bạn gái cũ. Cô thuê Prim — một doanh nhân đang lên, người cùng bạn thân Min điều hành một công ty quảng cáo — để dẫn dắt chiến dịch cho thương hiệu thời trang mới của mẹ mình. Chiến dịch này quy tụ một đội ngũ đầy năng động: Gorya, đàn em khóa dưới thời trung học của Prim, được chỉ định làm stylist cho dự án; trong khi đó, nàng mẫu đầy lôi cuốn Shasha trở thành gương mặt đại diện cho chiến dịch. Sự phức tạp càng tăng thêm khi Praew — một nhiếp ảnh gia tài năng tại hộp đêm mà Min thường ghé thăm — cũng tham gia vào đội ngũ sản xuất. Thông qua những mối liên kết ngày càng rắc rối giữa họ, bộ phim hé lộ lý do tại sao các quy tắc luôn tồn tại trong cả kinh doanh lẫn tình yêu, và điều gì sẽ xảy ra khi những ranh giới đó bị vượt qua.",
-      "releaseInfo": "2026",
+      "name": "Bộ Đôi Võ Sư",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bo-doi-vo-su-poster.webp",
+      "description": "Lấy cảm hứng từ điệu múa Khon và võ thuật Thái, một võ sĩ ôm nỗi đau quá khứ hợp lực với một cảnh sát đầy quyết tâm để chiến đấu chống lại băng đảng tội phạm có tổ chức.",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt11822994",
+      "type": "series",
+      "name": "Đêm Trắng: Mất Ngủ",
+      "poster": "https://phimimg.com/uploads/movies/20261208/dem-trang-mat-ngu-poster.webp",
+      "description": "Bị đeo bám bởi những hình ảnh lặp đi lặp lại, người phụ nữ trẻ mắc chứng mất ngủ đã về ngôi nhà xưa để tìm lời giải cho một bí ẩn và chấm dứt những cơn ác mộng của mình.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt28209430",
+      "type": "series",
+      "name": "Pit Babe The Series",
+      "poster": "https://phimimg.com/uploads/movies/20261208/pit-babe-the-series-poster.webp",
+      "description": "Kể về mối quan hệ phức tạp giữa Babe-tay đua xe nổi tiếng với danh hiệu, vua đường đua, và Charlie- một mọt sách gợi cảm với ước mơ được gia nhập một đội đua. Charlie muốn tham gia đội đua đến mức đồng ý với lời đề nghị kỳ lạ của Babe để là trở thành nô lệ của cậu. Khi Babe đánh mất trái tim của mình cho Charlie, cậu ta liên tục phát hiện ra rằng mối quan hệ không như cậu mong đợi, và mục đích thực sự của Charlie khi tiếp cận cậu là để tiêu diệt cậu.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt12048276",
+      "type": "series",
+      "name": "Vì Chúng Ta Là Một đôi",
+      "poster": "https://phimimg.com/uploads/movies/20261208/vi-chung-ta-la-mot-doi-poster.webp",
+      "description": "Để tránh một người ngưỡng mộ mình, một sinh viên vờ như mình đang yêu một chàng trai khác, và chuyện dần trở thành sự thật. Chuyển thể từ tiểu thuyết của JittiRain.",
+      "releaseInfo": "2020",
       "imdbRating": "7.6"
     },
     {
-      "id": "tt13660288",
+      "id": "tt21349568",
       "type": "series",
-      "name": "Vườn Sao Băng: Bản Thái",
-      "poster": "https://phimimg.com/upload/vod/20260525-1/573872a6cf0c5c83a69f80fd84c2d905.jpg",
-      "description": "Gorya, một cô gái xuất thân từ một gia đình nghèo khó, vô cùng hạnh phúc khi trúng tuyển vào một ngôi trường cấp ba danh giá dành cho giới thượng lưu. Thế nhưng, cuộc sống học đường của cô hoàn toàn bị đảo lộn khi cô trở thành mục tiêu bắt nạt của F4 – nhóm bốn chàng công tử nhà giàu, ngạo mạn và hống hách nhất trường.",
+      "name": "Không Khí Tình Yêu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/khong-khi-tinh-yeu-poster.webp",
+      "description": "Love In The Air (Không Khí Tình Yêu) kể về câu chuyện của bốn người, khi mà bầu trời và cơn mưa rơi xuống dường như muốn trêu chọc hai người bạn thân đang gặp rắc rối là Rain và Sky, thì họ gặp được Payu và Prapai, những người không chỉ là những vị cứu tinh xảo quyệt mà còn là những người sẽ làm mưa làm gió trong trái tim của cặp bạn thân này. Tại sao vậy nhỉ? Xem đón xem câu chuyện tình yêu của Payu, Rain” Prapai và Sky trong Love in The Air The Series (Không Khí Tình Yêu) nhé.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt12659696",
+      "type": "series",
+      "name": "Cú Đấm Móc",
+      "poster": "https://phimimg.com/uploads/movies/20261208/cu-dam-moc-poster.webp",
+      "description": "Bất chấp sự ganh đua của cha mình, hai sinh viên đại học đã kết bạn tại một phòng tập đấm bốc khi họ giải quyết những rắc rối trong gia đình, chuyện tình cảm và khủng hoảng cá nhân.",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt33332566",
+      "type": "series",
+      "name": "Yêu Phải Gã Sếp Xấu Xa",
+      "poster": "https://phimimg.com/uploads/movies/20261208/yeu-phai-ga-sep-xau-xa-poster.webp",
+      "description": "Pat phải lòng ông chủ đa chủng tộc nghiêm khắc của mình tên là Eris. Tuy nhiên, với địa vị của họ, Pat chỉ có thể giữ bí mật tình cảm của mình, cố gắng duy trì mối quan hệ của họ với tư cách là sếp và trợ lý. Dù Pat đã đặt ra ranh giới nhưng Eris cũng không hề tạo điều kiện dễ dàng cho anh ấy. Đi theo anh khắp nơi và giữ chặt Pat để anh có thể ở bên cạnh anh giữa cuộc chiến kinh doanh trị giá hàng tỷ đô la, nơi các đối thủ cũng để mắt tới cô trợ lý trẻ. Eris phải rũ bỏ thái độ kiêu ngạo và rũ bỏ hình ảnh 'ông chủ tồi', không được người khác yêu mến, dù việc rũ bỏ con người cũ không dễ như cởi bỏ bộ đồ trợ lý!",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt32851042",
+      "type": "series",
+      "name": "Gặp Anh Trong Mơ",
+      "poster": "https://phimimg.com/uploads/movies/20261208/gap-anh-trong-mo-poster.webp",
+      "description": "Yu là anh trai nhà bên của Ai, cả hai cùng lớn lên từ nhỏ. Nhưng bỗng không biết từ khi nào, Yu bắt đầu thường xuyên xuất hiện trong giấc mơ của Ai, và còn là kiểu giấc mơ rất lãng mạn. Nhưng trên thực tế, những lúc hai người gặp nhau thường cãi nhau ỏm tỏi. Vậy làm sao Yu lại xuất hiện trong giấc mơ lãng mạn của Ai? Vả lại dường như giấc mơ sắp trở thành hiện thực... Điều này khiến Ai hoài nghi chính mình. Hãy cùng xem \"Gặp Anh Trong Mơ\" để giải mã bí ẩn về giấc mơ của Ai! Lý do xếp hạng độ tuổi: Đề tài đồng tính",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt23874762",
+      "type": "series",
+      "name": "Trái Tim Không Giả Tạo",
+      "poster": "https://phimimg.com/uploads/movies/20261208/trai-tim-khong-gia-tao-poster.webp",
+      "description": "Trái Tim Không Giả Tạo - Beauty Newbie kể về cô gái tên Liu có ngoại hình xấu xí. Cô đã đi chỉnh sửa khuôn mặt với hy vọng có thể tìm được tình yêu. Thế nhưng, dù dung nhan đã thay đổi nhưng Liu vẫn không dám đến với anh chàng điển trai tên Guy vì cô tin rằng Faye với vẻ ngoài xinh đẹp tự nhiên vẫn phù hợp với Guy hơn cô ấy. Mọi chuyện càng thêm rắc rối khi quá khứ của Liu bị lộ...",
+      "releaseInfo": "2024",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt23558096",
+      "type": "series",
+      "name": "Xác Suất Tình Yêu 12%",
+      "poster": "https://phimimg.com/uploads/movies/20261208/xac-suat-tinh-yeu-12-poster.webp",
+      "description": "My Only 12% (Xác Suất Tình Yêu 12%) kể về câu chuyện của Cake và See-ew, là hai người bạn từ nhỏ. Hai người là hàng xóm của nhau và cùng nhau lớn lên. Nhưng tính cách của họ lại hoàn toàn trái ngược nhau. Cake thân thiện và hướng ngoại, còn See-ew là người hướng nội và hay xấu hổ. Hai người với cuộc sống hoàn toàn khác nhau, cuối cùng họ sẽ ở bên nhau như thế nào…",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt21954480",
+      "type": "series",
+      "name": "Tìm Lại Cầu Vồng",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tim-lai-cau-vong-poster.webp",
+      "description": "Bộ phim xoay quanh mối tình kéo dài 30 năm của Nont (God Itthipat Thanit) và Fern (Aom Sushar Manaying), trải qua vô vàn biến cố của lịch sử và xã hội. Nont yêu Fern từ khi còn trẻ. Sau đó, vì một vài sự việc mà họ chia xa. Sau nhiều năm, cả hai gặp lại nhau, nhưng lúc này Fern đang là vị hôn phu của doanh nhân Wilson giàu có.",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt19370256",
+      "type": "series",
+      "name": "Thiếu Gia Xã Hội Đen Yêu Tôi",
+      "poster": "https://phimimg.com/uploads/movies/20261208/thieu-gia-xa-hoi-den-yeu-toi-poster.webp",
+      "description": "Thiếu Gia Xã Hội Đen Yêu Tôi (KinnPorsche The Series) xoay quanh câu chuyện của hai chị em Jennaree và Lalisa, họ muốn trở thành cảnh sát để trả thù cho cha. Họ vào văn phòng của Công tố viên Non, người đã xử lí vụ án Sakda, tên mafia giết cha họ. Cả hai đều hài lòng với vụ án này. Nhưng cuối cùng, Jennaree đã giết chết Sakda do nhầm lẫn. Thuộc hạ của Sakda sau đó đã trả thù bằng cách giết mẹ của họ. Điều này khiến Lalisa rất giận Jennaree, tạo nên rạn nứt không thể hàn gắn giữa hai chị em. Công tố viên Non cố gắng giúp Jennaree, nhưng thay vào đó lại tạo ra mối tình tay ba cho ba người họ. Lalisa trở nên ghen tị với Jennaree khi cô phát hiện ra những gì Công tố viên Non đã làm cho Jennaree. Công tố viên Non đợi Jennaree quay lại bên mình, nhưng Jennaree lại luôn tránh xa anh, khiến mặt tốt xấu của hai chị em đối lập nhau. Xung đột khó tránh khỏi này có khả năng giúp cả hai yêu thương nhau lần nữa.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt29297772",
+      "type": "series",
+      "name": "Ngày Mưa Mang Em Đến",
+      "poster": "https://phimimg.com/uploads/movies/20261208/ngay-mua-mang-em-den-poster.webp",
+      "description": "Plaifon works as a social worker for children and women. She meets a boy named Mawin. Mawin and his mother are on the run from an abusive father and hope to find shelter at the foundation where Plaifon works. When his mother suddenly dies, Mawins world comes apart at the seams, and Plaifon is the only support in his life. Plaifon knows that love can give and take everything from a person, leaving a long trail of regret. She decides to leave Mawin to avoid the unwanted mistake. Will their paths cross again? Can they ever let go of their past?",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt32758238",
+      "type": "series",
+      "name": "Người Vợ Thân Quen (Bản Thái)",
+      "poster": "https://phimimg.com/uploads/movies/20261208/nguoi-vo-than-quen-ban-thai-poster.webp",
+      "description": "Được làm lại từ phim Hàn Quốc cùng tên, Người Vợ Thân Quen (Bản Thái) là câu chuyện \"đổi vợ\" đầy oái oăm của Poom. Thường xuyên cãi vã với cô vợ Prapye, Poom luôn bất mãn với cuộc hôn nhân hiện tại. Một ngày nọ, Poom bất ngờ được tái sinh vào một cuộc sống mới sung túc và cả một người vợ mới là Nalin, người thương thời đại học mà anh vẫn còn vương vấn bấy lâu nay. Poom cứ tưởng mình đã có được cuộc hôn nhân trong mơ, nhưng \"vợ cũ\" Prapye lại xuất hiện trong kiếp mới của anh, và giữa họ vẫn tồn tại một sức hút vô hình.",
+      "releaseInfo": "2024",
+      "imdbRating": "9.3"
+    },
+    {
+      "id": "tt15758362",
+      "type": "series",
+      "name": "7 Project",
+      "poster": "https://phimimg.com/uploads/movies/20261208/7-project-poster.webp",
+      "description": "7 Project là bộ series phim Thái Lan bao gồm 7 câu chuyện, 7 chủ đề nội dung đến từ Studio Wabi Sabi, với sự quy tụ của dàn diễn viên Thái Lan trẻ được yêu thích như Plan, Art, Boun, Prem, Peak, Boom, Santa, Earth, Soodyacht, và Sammy. Tên của 7 tập phim trong 7 Project là: Ngọt Ngào Tuổi Mới Lớn (50% My Puppy Love), Tình Yêu Đối Đầu (VS LOVE), Gương Vỡ Lại Lành (Breakup Zone), Nhịp Điệu Trái Tim (Rhythm's Heart), Hồi Ức (Remember), Góc Khuất Tình Yêu (Once Upon A Time), Làm Người Yêu Anh Nhé (Would You Be My Love?).",
+      "releaseInfo": "2021",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt26457505",
+      "type": "series",
+      "name": "Ngang Qua Bầu Trời",
+      "poster": "https://phimimg.com/uploads/movies/20261208/ngang-qua-bau-troi-poster.webp",
+      "description": "Một chàng trai trẻ chuyển đến Thái Lan để theo học tại một học viện danh tiếng và thực hiện ước mơ trở thành một nghệ sĩ âm nhạc nổi tiếng giống như người cha quá cố của mình.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt14168868",
+      "type": "series",
+      "name": "Chiến Nào, Ma Kia!",
+      "poster": "https://phimimg.com/uploads/movies/20261208/chien-nao-ma-kia-thai-lan-poster.webp",
+      "description": "Một sinh viên y khoa cố dùng năng lực siêu nhiên của mình để kiếm tiền bằng cách đấu với hồn ma – cho đến khi linh hồn lang thang nọ mang đến một chuyện tình.",
+      "releaseInfo": "2021",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt16393038",
+      "type": "series",
+      "name": "Vé Xem Phim Chuyện Tình Đã Qua",
+      "poster": "https://phimimg.com/uploads/movies/20261208/ve-xem-phim-chuyen-tinh-da-qua-poster.webp",
+      "description": "Nang Rak Rueang Thi Laeo nói về Pukao và Kongkwan là bạn thời ấu thơ và gia đình của họ cũng rất thân thiết với nhau. Nhưng mọi thứ đột ngột biến thành địa ngục vào cái ngày chị gái của Kongkwan sát hại anh trai của Pukao. Sự kiện thảm khốc này đã đặt dấu chấm hết cho tình bạn của cả hai. Từ đây, Pukao không ngừng trả thù Kongkwan, bất chấp sự thật rằng cô vô tội.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt19729114",
+      "type": "series",
+      "name": "Chú Gấu Bông Kỳ Diệu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/chu-gau-bong-ky-dieu-poster.webp",
+      "description": "Khi chú gấu bông của một thiếu niên hé lộ hình hài con người của mình, chú cố gắng tìm hiểu về quá khứ của bản thân trước khi thời gian mang hình người kết thúc.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt29768087",
+      "type": "series",
+      "name": "We Are Series: Chính Là Ta Yêu Nhau",
+      "poster": "https://phimimg.com/uploads/movies/20261208/we-are-series-chinh-la-ta-yeu-nhau-poster.webp",
+      "description": "We Are Series: Chính Là Ta Yêu Nhau mang đến câu chuyện miêu tả cuộc sống đầy những biến động của những người bạn đại học. Dù có học tập chăm chỉ đến đâu, họ cũng phải trải qua những câu chuyện khiến họ đau đầu khi vướng vào những khoảnh khắc phức tạp và những vướng mắc lãng mạn không ngừng nghỉ! Chúng ta là…bạn bè, nhưng sau đó chúng ta lại là kẻ thù của nhau. Chúng ta có tình cảm với nhau, tán tỉnh nhau, và làm thế nào chúng ta có thể yêu nhau đây? Chúng ta hãy cùng nhau khám phá những mối quan hệ đặc biệt này nhé. Đừng bỏ lỡ !!! Phim sẽ phát sóng trên app iQIYI và iQ.com với phụ đề tiếng Việt",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt16077338",
+      "type": "series",
+      "name": "Khát Khao Hạnh Phúc",
+      "poster": "https://phimimg.com/uploads/movies/20261208/khat-khao-hanh-phuc-poster.webp",
+      "description": "Một giám đốc tiếp thị thời trang 33 tuổi tại một công ty kênh mua sắm tại nhà đã phát triển một lớp vỏ bên ngoài cứng rắn và gai góc để thành công ở nơi làm việc. Sau nhiều lần thất bại trong các mối quan hệ, cô đã từ bỏ ý định tìm kiếm tình yêu. Một nhạc sĩ 26 tuổi với tinh thần vô tư trở về nhà sau mười bảy năm sống ở nước ngoài. Được nuôi dưỡng bởi bạn của mẹ anh và con gái của bà, người hiện là giám đốc tiếp thị thời trang 33 tuổi. Nhưng cô chỉ nhớ về anh như một đứa trẻ mà cô buộc phải chơi cùng khi mẹ cô quá bận. Khi hai người gặp lại nhau, anh ấy cố gắng hàn gắn cảm giác lãng mạn đã cạn kiệt của cô ấy.",
+      "releaseInfo": "2021",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt21302562",
+      "type": "series",
+      "name": "Rừng Hoa Rực Lửa",
+      "poster": "https://phimimg.com/uploads/movies/20261208/rung-hoa-ruc-lua-poster.webp",
+      "description": "Đối với Pongdanai, người thừa kế của một tập đoàn nhập khẩu lớn, phụ nữ chỉ là những bông hoa tô điểm cho cuộc đời, anh có thể chọn lựa, vui đùa, rồi vứt bỏ. Thế nhưng, những người phụ nữ vẫn chấp nhận trở thành đóa hoa trong tay anh để đạt được mục đích riêng của mình. Và khi khu rừng ấy có quá nhiều bông hoa thì cuộc chiến để trở thành bông hoa duy nhất trong lòng Pongdanai cũng trở nên quyết liệt hơn bao giờ hết.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt20122362",
+      "type": "series",
+      "name": "Tìm Thấy Tình Yêu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tim-thay-tinh-yeu-poster.webp",
+      "description": "Bộ phim được chuyển thể từ bộ phim nổi tiếng Trạm Kế Tiếp Là Hạnh Phúc (Trung Quốc), cả hai bộ phim đều lấy cảm hứng từ bộ phim đình đám Chị Đẹp Mua Cơm Ngon Cho Tôi cực kỳ nổi tiếng và ăn khách của xứ sở Kim Chi. Chị Đẹp Mua Cơm Ngon Cho Tôi (Bản Thái) xoay quanh câu chuyện tình yêu của Yin, một cô nàng mê công việc và Chain chàng thực tập sinh kém 15 tuổi. Yin quyết định thử hẹn hò với Chain trong 3 tháng. Cùng lúc đó, Ray - một thương nhân tỷ phú cũng tiếp cận và tán tỉnh Yin. Đồng nghiệp và bố mẹ cô đều ủng hộ cho Ray. Yin đã tự hỏi lòng mình xem cô ấy có cảm xúc với Chain - một người chu đáo hay Ray - một sự lựa chọn hoàn hảo hơn, người mà ai ai cũng thấy rất hợp với cô.",
+      "releaseInfo": "2023",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt21054088",
+      "type": "series",
+      "name": "Là Em",
+      "poster": "https://phimimg.com/uploads/movies/20261208/la-em-poster.webp",
+      "description": "Là em kể câu chuyện của chàng trai Kaokla (Mario Maurer). Anh đến không gian hiện tại từ một dòng thời gian khác và tình cờ gặp gỡ Saikim (Yaya Urassaya) - một cô gái có cuộc sống vô cùng cô độc. Cả hai đã phải lòng nhau và cùng viết nên câu chuyện tình yêu ngọt ngào.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt10383558",
+      "type": "series",
+      "name": "Lời đáp Cho Thiên Giới",
+      "poster": "https://phimimg.com/uploads/movies/20261208/loi-dap-cho-thien-gioi-poster.webp",
+      "description": "Một thiên thần hạ phàm để điều tra lý do con người làm ít việc tốt hơn... và chạm mặt phóng viên điều tra tội ác đầy hung hăng cùng đội tin tức của anh ta.",
+      "releaseInfo": "2019",
+      "imdbRating": "6.0"
+    },
+    {
+      "id": "tt13666674",
+      "type": "series",
+      "name": "Hoa Hồng Đại Chiến",
+      "poster": "https://phimimg.com/uploads/movies/20261208/hoa-hong-dai-chien-2022-poster.webp",
+      "description": "Là nhân tình của một triệu phú giàu có, trong nhiều năm, Ornnapa đã phải chịu đựng tất cả các loại ngược đãi của Kannika, vợ hợp pháp của chồng mình. Khi chồng chết, Kannika đuổi Ornnapa và con gái Onsalao ra khỏi nhà của họ. Nhiều năm trôi qua, thế hệ thứ hai của gia đình trưởng thành, những ân oán từ quá khứ lại khơi mào cho một cuộc chiến giữa những người cùng dòng máu.Hoa Hồng Đại Chiến - The War Of Flowers, phim Thái hoa hồng đại chiến, xem phim hoa hong dai chien, hoa hong dai chien tap 1 2 3 4 5 6 7 8 9.., phim Thai the war of flowers,",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt27417159",
+      "type": "series",
+      "name": "Hát Lên Lần Nữa",
+      "poster": "https://phimimg.com/uploads/movies/20261208/hat-len-lan-nua-poster.webp",
+      "description": "Cô nàng ca sĩ tham vọng đoàn tụ với hội bạn thời thơ ấu để đạt được bước đột phá quan trọng, giúp mở đường cho hành trình trở thành ngôi sao âm nhạc.",
+      "releaseInfo": "2022",
+      "imdbRating": "5.2"
+    },
+    {
+      "id": "tt16351442",
+      "type": "series",
+      "name": "Thầm Ác Để Anh Đừng Yêu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tham-ac-de-anh-dung-yeu-poster.webp",
+      "description": "Thầm Ác Để Anh Đừng Yêu - Devil Sister là một câu chuyện tình phi công trẻ - máy bay bà già đầy sự dễ thương và ngọt ngào. Bộ phim hài hước lãng mạn chuyển thể từ tiểu thuyết kể về Irin, một cô nàng đanh đá vẫn chưa quên được người yêu cũ là một chàng bác sĩ thú y. Liệu mọi chuyện sẽ ra sao khi em gái của cô, Inn, lại đang trong quá trình cưa cẩm bạn trai cũ của chị gái. Hơn nữa, càng ngày cô càng nhận ra rằng anh chàng người yêu cũ vẫn còn vương vấn mình.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt16359914",
+      "type": "series",
+      "name": "Yêu Trước Mặt, Phản Sau Lưng",
+      "poster": "https://phimimg.com/uploads/movies/20261208/yeu-truoc-mat-phan-sau-lung-poster.webp",
+      "description": "Vào ngày cưới của Prae, một đoạn phim riêng tư của cô bị lộ ra ngoài. Quá tủi nhục, Prae đã quyết định tự kết liễu cuộc đời mình. Hóa ra, thủ phạm tung đoạn phim đó lại là một trong những người bạn thân của cô. Khi Meena, bạn thân nhất của Prae, quyết định điều tra kẻ chủ mưu, những sự thật không ngờ dần dần hé hộ, những yêu hận tình thù luôn hiện hữu trong mối quan hệ có tên gọi “tình bạn”.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt16296626",
+      "type": "series",
+      "name": "Đêm Đếm Sao",
+      "poster": "https://phimimg.com/uploads/movies/20261208/dem-dem-sao-poster.webp",
+      "description": "Đêm Đếm Sao - Astrophile kể về câu chuyện tình yêu đầy thú vị của anh chàng Mater (Bright Vachiravit) và MC bán hàng Nubdao (Mai Davika). Dù phải lòng Nubdao đã lâu, Mater không đủ dũng cảm để thổ lộ tình cảm của mình. Bẵng đi vài năm, Mater gặp lại Nubdao và quyết định theo đuổi cô, nhưng lúc này anh phải đối đầu với tình địch do Off Jumpol thủ vai.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt21036140",
+      "type": "series",
+      "name": "Trò Chơi Hủy Diệt Tình Yêu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/tro-choi-huy-diet-tinh-yeu-poster.webp",
+      "description": "Từng ngồi tù vì một tai nạn xe hơi, một kỹ sư cố gắng chuộc lỗi với người phụ nữ có chồng sắp cưới đã thiệt mạng trong vụ việc. Nhưng cô thề sẽ trả thù.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt21230094",
+      "type": "series",
+      "name": "Cô Dâu Của Thần Rắn",
+      "poster": "https://phimimg.com/uploads/movies/20261208/co-dau-cua-than-ran-poster.webp",
+      "description": "Chuyện phim bắt đầu từ một ngôi làng nhỏ. Một đợt dịch bệnh không rõ nguyên do khiến trẻ em ở làng có vảy kỳ lạ giống loài rắn. Lúc này, tiến sĩ Benedict phải tìm hiểu hiện tượng này nhanh nhất có thể. Asia, một họa sĩ minh họa y tế được chọn để giúp anh trong việc này. Trên đường đi, cả hai gặp Phumkhaobin, một anh chàng sôi nổi nhưng bí ẩn, và là em trai của Pheka. Khi tìm hiểu sự việc, họ không ngờ rằng ngoài những bí ẩn họ còn bị cuốn vào truyền thuyết cổ xưa về một ngôi làng thờ rắn của người bản địa.",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt28778495",
+      "type": "series",
+      "name": "Nếu Ốc Sên Có Tình Yêu (Bản Thái)",
+      "poster": "https://phimimg.com/uploads/movies/20261208/neu-oc-sen-co-tinh-yeu-ban-thai-poster.webp",
+      "description": "Wita là lính mới thiên tài trong nghiên cứu tâm lý. Trong đầu cô ấy như thể có một chiếc máy tính đang vận hành thần tốc, đây chính là năng khiếu bẩm sinh của cô gái ốc sên. Khi mới vào đội cảnh sát, cô phải đối mặt với việc bị đuổi khỏi đội vì thể lực không đạt yêu cầu. Chỉ có cảnh sát Prat giúp được cô ấy. Vì thế Wita nghĩ mọi cách xin Prat nhận cô làm học trò. Prat là đội trưởng Đội điều tra án đặc biệt của Cục cảnh sát, là thần thám hàng đầu trong đội cảnh sát, kinh nghiệm xử lý vụ án phong phú, võ nghệ hơn người. Ban đầu Prat không hề có thiện cảm với Wita, hai người có khác biệt lớn trong quan điểm phá án, nhưng sau khi cả hai bắt tay phá một loạt vụ án, Prat nảy sinh tình cảm với cô học trò thông minh ngây thơ của mình. Nhưng cô gái chậm chạp như “ốc sên” này không nhận được tín hiệu tình yêu. Khi hai người vừa tình cảm vừa phá án, vụ “giết người hàng loạt” yên ắng đã lâu lại xuất hiện, cuối cùng hai người nhận ra tình cảm đối với nhau trong quá trình điều tra nguy hiểm. Song lúc này, vụ án Luge mà Prat canh cánh trong lòng cũng được khởi động lại, cặp tình nhân nắm tay nhau bước vào hành trình tìm hung thủ đầy khó khăn, nguy hiểm.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt33417631",
+      "type": "series",
+      "name": "Bác Sĩ Hạnh Phúc",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bac-si-hanh-phuc-poster.webp",
+      "description": "Một bác sĩ phẫu thuật mắc chứng tự kỷ dựa vào đầu óc nhạy bén của mình để bù đắp việc thiếu kinh nghiệm khi làm việc tại khoa nhi của một bệnh viện có tình hình chính trị phức tạp.",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt14402214",
+      "type": "series",
+      "name": "Love Mechanics",
+      "poster": "https://phimimg.com/uploads/movies/20261208/love-mechanics-poster.webp",
+      "description": "Love Mechanics là câu chuyện thấy bạn mình được một đàn em theo đuổi, Vee - người luôn tin rằng cả đời chỉ có thể yêu duy nhất một người đành bất đắc dĩ phải kết thúc tình bạn với Mark. Nhưng một sự cố bất ngờ đã khiến mối quan hệ của họ nảy sinh một chút lạ thường. Mark lựa chọn tránh né, cậu cho rằng chuyện của hai người nên dừng lại ở đó. Nhưng Vee lại không ngừng dây dưa với cậu. Thực tế thì Mark cũng thích Vee, dù Vee đã có bạn gái, lại còn rất thương yêu cô bạn gái đó của mình. Chuyện tình yêu của hai anh em này sẽ đi về đâu? Sự ngượng ngùng của họ đến bao giờ mới có thể lên đến đỉnh điểm? Cuối cùng Vee sẽ quyết định như thế nào?",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt11281912",
+      "type": "series",
+      "name": "Chàng Chiến Binh Đáng Yêu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/chang-chien-binh-dang-yeu-poster.webp",
+      "description": "Chàng Chiến Binh Đáng Yêu Sky là một nữ thiên văn học độc thân xinh đẹp tại một cung thiên văn và đã nhận được một món quà: một cuốn sách bìa gỗ dày và cây bút thần từ Vanda, người cô đã chăm sóc Sky từ nhỏ và là một nhà văn điên loạn bị mất trí nhớ. Vanda là tác giả của một câu chuyện hoạt hình về một chiến binh và Sky cuối cùng phải lòng nhân vật hoạt hình tên là Hoshi – một chiến binh anh hùng đẹp trai, thông minh và tốt bụng. Vào đêm sinh nhật của Sky, cô ấy mong muốn có được tình yêu từ một người đàn ông như Hoshi, đã hoàn thành trong một lời cầu nguyện. Hoshi và công chúa xinh đẹp Luna – bạn gái của Hoshi – cùng với tình địch Cairo bất ngờ bỏ truyện tranh. Câu chuyện loạn lạc và tình yêu lãng mạn bắt đầu. Liệu tình yêu có thể tồn tại giữa con người và phim hoạt hình?",
+      "releaseInfo": "2019",
+      "imdbRating": "4.8"
+    },
+    {
+      "id": "tt32357421",
+      "type": "series",
+      "name": "Điện Hạ Và Phu Nhân Kamduang",
+      "poster": "https://phimimg.com/uploads/movies/20261208/dien-ha-va-phu-nhan-kamduang-poster.webp",
+      "description": "Cuộc gặp tình cờ với quan trấn phủ Thung Yai buộc Khun Aek và Kamduang phải diễn sâu hơn và học cách sống trong cuộc hôn nhân hạnh phúc giả tạo.",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt19759788",
+      "type": "series",
+      "name": "Nàng Vệ Sĩ Của Tôi",
+      "poster": "https://phimimg.com/uploads/movies/20261208/nang-ve-si-cua-toi-poster.webp",
+      "description": "bắt đầu từ sự kiện Chủ tịch Khanin, người sở hữu khối tài sản khổng lồ, cùng vợ đột ngột qua đời. Tuy nhiên, ông đã kịp thời làm di chúc trao lại toàn bộ tài sản cho con trai là bé Ekapop, đồng thời bổ nhiệm em vợ là Thewan, làm người quản lý toàn bộ tài sản thừa kế cũng như chăm sóc bé Ekapop. Nhưng điều này khiến người nhà của ông Kanin phẫn nộ và tìm cách hãm hại hai cậu cháu Thewan để cướp lấy tài sản thừa kế. Sau một lần gặp gỡ, Saraphi, cô gái xinh đẹp từng làm diễn viên đóng thế, đã được chọn làm vệ sĩ bảo vệ cho Ek và đồng hành cùng Thewan trong hành trình chống lại những kẻ xấu. Trong thời gian bên nhau, chính sự chân thành của Saraphi đã làm rung động trái tim lạnh giá của Thewan, và cả hai đã nảy sinh tình cảm với nhau.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt14984760",
+      "type": "series",
+      "name": "Bậc Thầy Tình Yêu",
+      "poster": "https://phimimg.com/uploads/movies/20261208/bac-thay-tinh-yeu-poster.webp",
+      "description": "Phat là một Bậc Thầy Tình Yêu, dưới vỏ bọc là thư ký riêng của Sia Wut - một ông chủ đào hoa hẹn hò với năm người bạn gái cùng một lúc. Sia Wut lúc nào cũng phải tìm cách tránh cho các cô bạn gái biết được sự tồn tại của nhau. Nhưng sau sự xuất hiện của thư ký mới là Cher - một người giỏi xem tướng thì mọi sự bình lặng vốn có liền trở nên phức tạp, vì cô ấy nói bản thân là một thám tử chuyên đi điều tra những anh chàng đào hoa. Phat liền rơi vào thế khó, thế là anh ta tìm đến cô em gái nuôi Pinky, một người rất giỏi diễn xuất, Jim Ben cùng Captain (đối thủ cạnh tranh của em trai Cher - Foie) để thành lập một liên minh. Đây là trò mèo vờn chuột giữa Phat và Cher cùng với bầu không khí vô cùng căng thẳng giữa hai người. Liên tục đối đầu như vậy, liệu Phat có kìm nén được tình cảm đối với kẻ thù không độ trời chung của mình không?",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt15964544",
+      "type": "series",
+      "name": "Hoán Đổi Thế Giới",
+      "poster": "https://phimimg.com/uploads/movies/20261208/hoan-doi-the-gioi-poster.webp",
+      "description": "Bộ phim xoay quanh Nisa (Aom Sushar thủ vai) – con gái của chủ sở hữu trò chơi Better World nổi tiếng. Cuộc sống của cô thay đổi hoàn toàn khi bị hoán đổi với nhân vật trong game. Từ đó, cả hai phải gắn bó với nhau nhằm tìm cách đưa mọi thứ trở về vị trí ban đầu. Trong khi đó, A-Kin là một anh hùng đấu tranh cho lẽ phải trong thế giới game có tên là Better World và luôn tìm kiếm sự thật về cái chết của cha mình. Đan xen giữa hai thế giới tách biệt, thì, tình yêu giữa A-Kin và Nisa sẽ ra sao? Liệu cả hai có đến được với nhau?",
       "releaseInfo": "2021",
       "imdbRating": "7.9"
     },
     {
-      "id": "tt39452164",
+      "id": "tt26756293",
       "type": "series",
-      "name": "Người Yêu Miền Quê",
-      "poster": "https://phimimg.com/upload/vod/20260407-1/dad52d55fc16488e0a5b223aab03fe71.jpg",
-      "description": "Si, một tiểu thư thừa kế của giới thượng lưu, luôn khao khát vị trí chủ tịch tập đoàn gia đình. Tuy nhiên, bố mẹ cô lại trao quyền điều hành cho người em gái, vì cho rằng Si quá nuông chiều bản thân, thiếu trách nhiệm và chỉ biết tiêu xài hoang phí. Khi công việc kinh doanh của gia đình rơi vào khủng hoảng do hợp đồng thuê đất quan trọng không được gia hạn, mọi nỗ lực thương lượng đều thất bại — cho đến khi Klaokavee, chủ sở hữu khu đất, đưa ra một đề nghị kỳ lạ: Cô sẽ gia hạn hợp đồng chỉ khi Si đồng ý kết hôn với mình. Bất chấp lối sống hoàn toàn trái ngược, cuộc hôn nhân sắp đặt này đã đưa cả hai vào một mối quan hệ đầy phức tạp và bất ngờ.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4"
+      "name": "Lạc Mất Nguồn Cội",
+      "poster": "https://phimimg.com/uploads/movies/20261208/lac-mat-nguon-coi-poster.webp",
+      "description": "Kể về hai chị em song sinh Kaew và Chidchanok bị chia cắt từ nhỏ vì âm mưu thâm hiểm của người chú, nhằm chiếm đoạt tài sản của cha họ. Sau đó Kaew lớn lên trong cảnh nghèo khó, trong khi Chidchanok sống cùng cha tại Pháp. Rồi Chidchanok quyết định về Thái Lan để tìm mẹ. Tại đây cặp song sinh hội ngộ và cùng nhau thoát khỏi người chú luôn mang dã tâm trừ khử cả hai.",
+      "releaseInfo": "2021"
     },
     {
-      "id": "tt40181533",
+      "id": "tt21301746",
       "type": "series",
-      "name": "Ôi! Tôi Là Thiếp!",
-      "poster": "https://phimimg.com/upload/vod/20260512-1/45370fcce1a5a8b67d41428c47336927.jpg",
-      "description": "Lina vốn chỉ là một thường dân, nhưng số phận lại đưa nàng vào hoàng cung với danh phận phi tần thấp kém, bị mọi người khinh miệt. Trong cung điện đầy rẫy luật lệ nghiêm khắc, nàng dần dần bị cuốn vào những âm mưu tranh đấu không hồi kết. Lina sẽ làm thế nào để sống sót trong chốn giữa chốn quyền lực xa hoa nhưng hiểm ác, nhất là khi nàng bắt đầu nảy sinh tình cảm thật sự với Vương tử Kiran?",
-      "releaseInfo": "2026"
+      "name": "Đi Tới Những Vì Sao",
+      "poster": "https://phimimg.com/uploads/movies/20261208/di-toi-nhung-vi-sao-poster.webp",
+      "description": "Đi Tới Những Vì Sao - Steps To The Star là bộ phim tâm lý, tình cảm đầy kịch tính của Thái Lan xoay quanh cặp vợ chồng Hemsuda (Cris Horwang) và Sharump (Atichart Chumnanon), tuy đã hết yêu nhau nhưng vì hình ảnh của bản thân ngoài xã hội mà vẫn duy trì hôn nhân. Lớp vỏ hạnh phúc giả dối của họ hoàn toàn thay đổi khi cả hai gặp được một cặp đôi đang yêu nhau là Theewin và Paitong. Hemsuda thích Theewin, trong khi Sharump cũng muốn có được Paitong và cả hai sử dụng mọi mánh khóe để phá hủy mối quan hệ của cặp tình nhân trẻ tuổi. Đồng thời họ cũng phải đấu đá với nhau hòng nhận được nhiều lợi ích nhất khi vụ ly hôn hoàn tất.",
+      "releaseInfo": "2020"
     },
     {
-      "id": "tt42117637",
+      "id": "tt23897266",
       "type": "series",
-      "name": "Dục Vọng Thầm Kín (Cánh Chim Giấu Tình)",
-      "poster": "https://phimimg.com/upload/vod/20260428-1/10603d35b81405c8b633a0a1b56e7fb2.jpg",
-      "description": "Shen, con gái của một gia đình thương gia giàu có, bị ép gả cho Phoem – một người đàn ông mang nặng toan tính làm ăn. Hôm sau, Phoem bỏ Shen lại để sang Penang công tác ba tháng. Khi Phoem trở về, anh trở nên xa cách và không còn đụng chạm đến vợ. Cuộc sống của Shen hoàn toàn sụp đổ. Liệu cô có thể chạy trốn để bắt đầu lại, hay sẽ mãi bị trói buộc bởi thù hận và định mệnh?",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt34903754",
-      "type": "series",
-      "name": "Yêu Thầy Bằng Cả Thế Giới",
-      "poster": "https://phimimg.com/upload/vod/20260316-1/2170bcd5e900bdde3c3d77dae92e94c7.jpg",
-      "description": "Giáo viên tiểu học Pobmek không thích trẻ con, nhưng bạn trai anh, giáo viên Solar, lại rất thích, và anh yêu Solar đủ để bù đắp cho điều đó. Tuy nhiên, khi Solar gặp tai nạn, anh bị tổn thương não, đôi khi trở về trạng thái tinh thần của một đứa trẻ bảy tuổi. Sau khi anh đưa Nong Solar về nhà, có những ngày Pobmek không được nghỉ ngơi chút nào khỏi lũ trẻ.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt36626289",
-      "type": "series",
-      "name": "Dòng Sông Mưu Mẹo",
-      "poster": "https://phimimg.com/upload/vod/20260323-1/bd347dcb38ff8dc21f27d6e3696721eb.jpg",
-      "description": "Giữa cuộc chiến quyền lực khốc liệt giữa \"Tập đoàn Vatin\" và \"Tập đoàn Vatchara\", Chonlada – cô con gái bí mật của ông trùm Pheemdet – bị biến thành quân cờ để phá hoại đối thủ cạnh tranh. Cô thâm nhập vào công ty với tư cách là một nhân viên lễ tân nhằm tiếp cận Apo, một nữ điều hành sắc sảo và đầy kinh nghiệm. Dù ngay từ đầu Apo đã nhìn thấu kế hoạch này, nhưng cô vẫn chọn cách thuận theo trò chơi để bảo vệ Lada khỏi những mối nguy hiểm đang rình rập. Trải qua những vụ bê bối và những cuộc khủng hoảng đe dọa đến tính mạng, những bức tường ngăn cách giữa họ dần sụp đổ, biến sự đối đầu thành sự quan tâm chân thành dành cho nhau.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt30176500",
-      "type": "series",
-      "name": "Hương Vị Tình Nhân (Mùi Hương Của Mali)",
-      "poster": "https://phimimg.com/upload/vod/20260227-1/6dac5a52524318714300d73836a1606d.jpg",
-      "description": "Bộ phim kể về hành trình minh oan và tìm kiếm hạnh phúc của Malee sau khi mẹ cô bị hàm oan và qua đời. Nhờ tài chế tạo hương liệu đặc biệt, cô gặp gỡ quan trẻ Luang-Inn người không chỉ cứu mạng mà còn cùng cô lật tẩy âm mưu của kẻ thủ ác Sriprai, vượt qua những rào cản gia tộc để tạo nên một đoạn tình duyên sâu sắc.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt40110542",
-      "type": "series",
-      "name": "Em Là Ánh Dương Của Tôi",
-      "poster": "https://phimimg.com/upload/vod/20260301-1/845147cf428e2d58acbd3c52ba9e571e.jpg",
-      "description": "Nữ diễn viên đang lên Sun đã dành nhiều năm để theo đuổi trái tim của Rafah – một nữ điều hành xe sang quyền lực và cũng là chị gái của bạn thân cô. Tuy nhiên, khi 'phản ứng hóa học' trên màn ảnh giữa Sun và một nam bạn diễn mới nổi làm bùng phát những tin đồn hẹn hò rầm rộ, những cảm xúc bị chôn giấu của Rafah bỗng chốc bùng nổ thành sự ghen tuông dữ dội. Giữa tâm bão của những vụ bê bối, ảnh rò rỉ và những lần bị bắt gặp đầy nghi vấn, Rafah đã dọn vào căn hộ của Sun để vừa bảo vệ, vừa kiểm soát cô. Thế nhưng, khi Sun bắt đầu xuất hiện ở những nơi mà cô thề rằng mình chưa từng đặt chân đến, cô bắt đầu nghi ngờ tất cả mọi thứ. Sự thật còn chấn động hơn bất kỳ lời đồn đại nào: Sun có một người chị em song sinh thất lạc từ lâu. Với một người tình cũ đang quyết tâm giành lại Rafah và một đoạn clip rò rỉ đe dọa hủy hoại sự nghiệp của Sun, tình yêu giờ đây trở thành một chiến trường của lòng tin, sự ám ảnh và những bí mật kinh hoàng.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8"
-    },
-    {
-      "id": "tt28259092",
-      "type": "series",
-      "name": "Đêm Đổi Đời",
-      "poster": "https://phimimg.com/upload/vod/20260422-1/f6bfd665811bb078a90e96c3fbbcb929.jpg",
-      "description": "Chuyến hành trình của một chàng trai trẻ để tham dự một đám tang và một đám cưới trong cùng một ngày đã trở thành bước ngoặt giúp anh khám phá lại bản thân. Mọi chuyện bắt đầu khi anh bị mê hoặc bởi một cuộc gặp gỡ tình cờ trên đường đi. Giữa ranh giới mong manh của sự mất mát và niềm hạnh phúc, cuộc gặp gỡ định mệnh này đã khiến anh thay đổi hoàn toàn cách nhìn về cuộc sống, tình yêu và những giá trị thực sự mà mình đang tìm kiếm.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.2"
+      "name": "Tội Ác Năm Ấy Chúng Ta Cùng Gây Ra",
+      "poster": "https://phimimg.com/uploads/movies/20261208/toi-ac-nam-ay-chung-ta-cung-gay-ra-poster.webp",
+      "description": "Một tin nhắn bí ẩn từ Lyla, một ngôi sao học đường đã tự sát năm năm trước, được gửi đến các bạn học cũ và em gái của cô khiến mọi người hoang mang. 12 người quay trở lại hoang đảo, nơi Lyla đã chết, để tưởng niệm cô và tìm ra ai là người gửi tin nhắn. Nhưng càng tiến gần đến sự thật, họ càng khám phá ra quá khứ tàn khốc của mình. Những bí mật đen tối của những người mà họ gọi là “bạn bè” đã biến hoang đảo này trở thành một đấu trường đẫm máu.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8"
     }
   ]
 }

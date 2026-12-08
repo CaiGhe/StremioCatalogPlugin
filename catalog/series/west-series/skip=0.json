@@ -1,6 +1,366 @@
 {
   "metas": [
     {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Hồi Sinh",
+      "poster": "https://phimimg.com/upload/vod/20250719-1/a20268535fe70784e36d7a98983a1ad2.jpg",
+      "description": "Sau một thời gian dài hôn mê, Dexter Morgan tỉnh lại trong cô độc – con trai anh, Harrison, đã biến mất không để lại dấu vết. Mang trong mình mặc cảm tội lỗi vì những gì từng gây ra cho con, Dexter lần theo dấu vết đến New York, quyết tâm tìm lại Harrison và sửa chữa những sai lầm quá khứ. Nhưng đường về không bao giờ dễ dàng. Khi Angel Batista từ Sở cảnh sát Miami xuất hiện với những nghi vấn cũ, bóng ma của quá khứ bắt đầu lộ diện. Trong thành phố không ngủ, hai cha con sớm nhận ra mình đã dấn thân quá sâu – và chỉ có một cách thoát ra: cùng nhau đối mặt.",
+      "releaseInfo": "2025",
+      "imdbRating": "9.0"
+    },
+    {
+      "id": "tt12908464",
+      "type": "series",
+      "name": "Chín Thi Thể Nơi Rừng Rậm Mexico",
+      "poster": "https://phimimg.com/upload/vod/20250327-1/f3442ffcc4e1c825d798e664776dd21c.jpg",
+      "description": "Hãy theo dõi câu chuyện về chín người xa lạ bị lạc trong một khu rừng hẻo lánh ở Mexico sau khi chiếc máy bay nhỏ chở họ từ Guatemala đến Mỹ gặp nạn. Từng người một trong số họ bị sát hại, buộc những người còn sống phải tìm ra bí ẩn kinh hoàng trước khi họ cũng trở thành nạn nhân tiếp theo.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt32063523",
+      "type": "series",
+      "name": "Học Viện Đỏ Đen",
+      "poster": "https://phimimg.com/upload/vod/20250516-1/a051bada065673ef180d7985b99aa964.jpg",
+      "description": "Tại một trường tư thục nơi cờ bạc quyết định địa vị xã hội, một học sinh mới tài năng có quá khứ bí ẩn đang khuấy động mọi chuyện và quyết tâm trả thù.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt9561862",
+      "type": "series",
+      "name": "Yêu, Sinh Tử Và Người Máy (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20241005-1/f1aece74a59cf248f8ba8676ec4bae77.jpg",
+      "description": "Các sinh vật đáng sợ, những bất ngờ kinh hoàng và hài kịch đen hội tụ trong tuyển tập hoạt hình do Tim Miller và David Fincher sáng tạo này. Chứa nội dung nhạy cảm.",
+      "releaseInfo": "2019",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt31456372",
+      "type": "series",
+      "name": "Tiên Đỡ Đầu Kỳ Quặc: Điều Ước Mới (Phần 2)",
+      "poster": "https://phimimg.com/upload/vod/20250613-1/0e31076fb3f99c0cf6dfadd0142d73d8.jpg",
+      "description": "Sau khi chuyển đến Thành phố Dimmadelphia cùng bố mẹ, Hazel phát hiện ra rằng hàng xóm sát nhà cô chính là các tiên đỡ đầu cải trang!",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt31510819",
+      "type": "series",
+      "name": "Lãnh Địa Tử Chiến (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20250407-1/ddc83aefe923808865af0b344d91e7ff.jpg",
+      "description": "Hai gia tộc tội phạm khét tiếng ở London, nhà Harrigan và nhà Stevenson, lao vào cuộc chiến sống còn để giành quyền kiểm soát thế giới ngầm. Trong khi bạo lực leo thang, Harry Da Souza – một \"fixer\" đầy mưu mô – bị cuốn vào cuộc chiến quyền lực tàn khốc này. Khi các thế lực đối đầu, lòng trung thành bị thử thách và mạng sống trở thành thứ để đặt cược. Trong thế giới mà ranh giới thiện - ác bị xóa nhòa, chỉ có một quy tắc duy nhất: Gia đình là trên hết.",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt13443470",
+      "type": "series",
+      "name": "Thứ Tư (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20250806-1/b1583a89ebe62e7b32887a38ef505666.jpg",
+      "description": "Thông minh, hay châm chọc và \"chết trong lòng\" một chút, Wednesday Addams điều tra một vụ giết người liên hoàn trong khi có thêm bạn và cả kẻ thù mới ở Học viện Nevermore.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt13159924",
+      "type": "series",
+      "name": "Thế Hệ V (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20250917-1/2d2c325735fab9297739654453d9c54d.jpg",
+      "description": "Tại trường đại học duy nhất dành cho siêu anh hùng ở Mỹ, những sinh viên tài năng đặt ra những ranh giới đạo đức để kiểm tra, cạnh tranh để giành thứ hạng cao nhất của trường đại học và có cơ hội gia nhập đội siêu anh hùng ưu tú của The Seven, Vought International. Khi những bí mật đen tối của trường được đưa ra ánh sáng, họ phải quyết định xem mình muốn trở thành loại anh hùng nào.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt3581920",
+      "type": "series",
+      "name": "Những Người Còn Sót Lại (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20240309-1/9d3c0aa43547c8e125758450ee2a3dc9.jpg",
+      "description": "Hai mươi năm sau khi nền văn minh hiện đại bị hủy diệt. Joel, một người sống sót cứng cỏi, được thuê để đưa Ellie, một bé gái 14 tuổi, ra khỏi khu cách ly đầy áp bức. Khởi đầu là một công việc nhỏ nhanh chóng trở thành một hành trình tàn khốc, đau lòng, khi cả hai phải băng qua nước Mỹ và phụ thuộc vào nhau để sinh tồn.",
+      "releaseInfo": "2023",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt11192306",
+      "type": "series",
+      "name": "Siêu Nhân Và Lois (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20250331-1/9faa4081d3ad9897d39303f15123086b.jpg",
+      "description": "Clark Ken/ Superman và người vợ Lois Lane chuyển về Smallville sống cùng 2 cậu con trai là Jonathan và Jordan. Tại đây, họ bắt đầu một cuộc phiêu lưu mới đầy thử thách, hiểm nguy và một kẻ thù mới đầy bí ẩn.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt13623632",
+      "type": "series",
+      "name": "Quái Vật Không Gian: Trái Đất",
+      "poster": "https://phimimg.com/upload/vod/20250814-1/4b400fb1136638894c6849aa45a9d889.jpg",
+      "description": "Alien: Earth (2025) là phần tiền truyện Alien, lấy bối cảnh Trái Đất năm 2120 – nơi các tập đoàn lớn kiểm soát mọi thứ. Sau khi tàu vũ trụ rơi, một hybrid trẻ tên Wendy cùng nhóm đồng minh phải đối đầu loài Xenomorph ngoài hành tinh. Phim pha trộn kinh dị sinh học, chính trị công nghệ và triết lý về ý thức.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt5180504",
+      "type": "series",
+      "name": "Thợ Săn Quái Vật (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20251031-1/1b4a415934db49d32e44629b624e8768.jpg",
+      "description": "Geralt xứ Rivia, một thợ săn quái vật đột biến, dấn thân vào hành trình đến với số phận trong thế giới hỗn loạn mà con người còn ác độc hơn cả quỷ dữ.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt12324366",
+      "type": "series",
+      "name": "Percy Jackson Và Các Vị Thần Trên Đỉnh Olympus (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20251212-1/d8a8b2951574ef7f11b15baa06a69c77.jpg",
+      "description": "Bộ phim kể về cuộc phiêu lưu của Percy Jackson, một cậu bé 12 tuổi từ New York, khi cậu phát hiện mình là con của vị thần biển Poseidon. Cùng với những người bạn thân thiết Annabeth Chase và Grover Underwood, Percy bắt đầu hành trình tìm kiếm tia sét của vị thần Zeus để giải oan cho bản thân.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt8962124",
+      "type": "series",
+      "name": "Emily Ở Paris (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20251219-1/34904d0db9a1495c91cda10ff04b3058.jpg",
+      "description": "Đam mê mới. Thời trang mới. Emily mới? Một chuyên gia tiếp thị người Mỹ can trường tự do trải nghiệm cuộc sống và tình yêu sau khi có được công việc mơ ước ở Paris.",
+      "releaseInfo": "2020",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt3986586",
+      "type": "series",
+      "name": "Gia Đình Fuller (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20251220-1/d0b7c9dc7a4f6f114ec4a5144dda06c3.jpg",
+      "description": "D.J. Tanner-Fuller là một góa phụ đang phải một mình nuôi dạy ba đứa con trai. Khi cuộc sống trở nên quá tải và khó lòng xoay sở, cô đã nhờ đến sự giúp đỡ của em gái Stephanie và người bạn thân nhất Kimmy. Cả ba người phụ nữ cùng chung sống dưới một mái nhà, tạo nên những tình huống gia đình vừa hài hước vừa ấm áp.",
+      "releaseInfo": "2016",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt19244304",
+      "type": "series",
+      "name": "Gã Hề Ma Quái: Chào Mừng Đến Derry (IT: Chào Mừng Tới Derry)",
+      "poster": "https://phimimg.com/upload/vod/20251028-1/b5bddfbdda2f71b20f0692ae9a7e982e.jpg",
+      "description": "Năm 1962, một cặp vợ chồng cùng con trai chuyển đến thị trấn **Derry, bang Maine**, đúng lúc một cậu bé khác đột nhiên mất tích. Kể từ khi họ xuất hiện, những sự việc kinh hoàng bắt đầu xảy ra liên tiếp trong thị trấn ấy.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Cậu Bé Mất Tích (Phần 5)",
+      "poster": "https://phimimg.com/upload/vod/20251127-1/88dfce03b997600f0a898945fe8facb2.jpg",
+      "description": "Khi một cậu bé mất tích, một thị trấn nhỏ khám phá ra một bí ẩn liên quan đến các thử nghiệm tối mật, sức mạnh siêu nhiên đáng sợ và một cô bé lạ lùng.",
+      "releaseInfo": "2025",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt5232792",
+      "type": "series",
+      "name": "Lạc Ngoài Không Gian (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20260109-1/84f57c9a57aa93ff595cc0874244fcd0.jpg",
+      "description": "Sau vụ nổ, con tàu của gia đình Robinson đã rơi xuống 1 hành tinh ngoài không gian. Tại đây, họ đã chiến đấu để chống lại mọi thứ và tìm cách sống sót, cũng như thoát khỏi hành tinh này. Nhưng họ luôn bị bao quanh bởi những thứ bí ẩn.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt33484460",
+      "type": "series",
+      "name": "Robin Hood",
+      "poster": "https://phimimg.com/upload/vod/20251102-1/ee364c67f40e6015076b4d704fd75ee2.jpg",
+      "description": "Sau cuộc xâm lược của người Norman vào nước Anh, Rob — con trai của một người tiều phu Saxon — và Marian, con gái của một lãnh chúa Norman, đem lòng yêu nhau và cùng chiến đấu vì công lý và tự do. Khi Rob trở thành thủ lĩnh của nhóm nghĩa sĩ ngoài vòng pháp luật, Marian lại thâm nhập vào tầng lớp quyền lực trong triều đình. Cả hai phối hợp để chống lại sự thối nát của hoàng quyền, với hy vọng mang lại hòa bình cho đất nước.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt2712516",
+      "type": "series",
+      "name": "Gia Đình Thunderman (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20250207-1/f0ef76b9933edea40a995f83e2ca8102.jpg",
+      "description": "Người chị sinh đôi cố gắng trở thành siêu anh hùng, còn cậu em trai khao khát trở thành siêu ác nhân, nhưng cả hai và gia đình phải giữ bí mật về siêu năng lực của họ.",
+      "releaseInfo": "2014",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt3596174",
+      "type": "series",
+      "name": "Siêu Anh Hùng Henry",
+      "poster": "https://phimimg.com/upload/vod/20260114-1/a30fbb0651149f624f8ff14e529aa3a0.jpg",
+      "description": "Một công việc bán thời gian mới buộc Henry Hart phải cân bằng giữa hai cuộc sống, một là cậu thiếu niên điển hình và một là Nhóc Nguy Hiểm – phụ tá siêu anh hùng bí mật.",
+      "releaseInfo": "2014",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt8740790",
+      "type": "series",
+      "name": "Gia Tộc Bridgerton (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20260129-1/87b74b6695de9d39cc82b9ca10551820.jpg",
+      "description": "Tám anh chị em thân thiết của gia đình Bridgerton tìm kiếm tình yêu và hạnh phúc trong xã hội thượng lưu London.",
+      "releaseInfo": "2020",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt29921437",
+      "type": "series",
+      "name": "Cuộc Chiến Của Nô Lệ: Gia Tộc Ashur (Spartacus: Gia Tộc Ashur)",
+      "poster": "https://phimimg.com/upload/vod/20251207-1/8a900bde610a19233c4be6cdf613e48c.jpg",
+      "description": "Trong một thế giới mà hắn đã sống sót sau sự kiện Spartacus (2010), Ashur đã giành được quyền lực, sở hữu chính đấu trường Ludus mà hắn từng sở hữu. Liên minh với một nữ đấu sĩ hung dữ, Ashur tạo ra một màn trình diễn mới khiến giới thượng lưu phải phẫn nộ.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt13918776",
+      "type": "series",
+      "name": "Đặc Vụ Đêm (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20260221-1/7b46bdedc4d668930d225a39b0ae0b15.jpg",
+      "description": "Bắt tay sau cuộc điện thoại lúc nửa đêm, một đặc vụ FBI và một chuyên gia an ninh mạng phải triệt phá mạng lưới âm mưu chính trị đang ngày một lớn mạnh.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt27497448",
+      "type": "series",
+      "name": "Kỵ Sĩ Của Bảy Vương Quốc",
+      "poster": "https://phimimg.com/upload/vod/20260119-1/3bd2a0297784e1717d4e8f0e97f49486.jpg",
+      "description": "1 thế kỷ trước Trò Chơi Vương Quyền, hiệp sĩ Ser Duncan the Tall và người hầu Egg chu du khắp Westeros, đối mặt với vận mệnh vĩ đại và kẻ thù hiểm ác.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt11737520",
+      "type": "series",
+      "name": "Đảo Hải Tặc (Live Action) (Phần 2)",
+      "poster": "https://phimimg.com/upload/vod/20260310-1/2a2baa14e21a3f633e7f06aed2f53dd6.jpg",
+      "description": "Với chiếc mũ rơm và nhóm bạn đủ thành phần, hải tặc trẻ Monkey D. Luffy có hành trình săn kho báu hoành tráng trong bản chuyển thể người đóng này của bộ manga nổi tiếng.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt14490706",
+      "type": "series",
+      "name": "XO, Kitty (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20260403-1/8ad00f588270184ee487020e5e0dd2ba.jpg",
+      "description": "Đi theo tiếng gọi trái tim đến một ngôi trường trung học danh giá ở Seoul, cô nàng mai mối tuổi teen Kitty nhận ra cuộc sống, tình yêu và gia đình phức tạp hơn cô từng tưởng tượng.",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt1190634",
+      "type": "series",
+      "name": "Siêu Anh Hùng Phá Hoại (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20260408-1/21fc8a48dbc875df8eac18f6cdd0e05b.jpg",
+      "description": "Trong một thế giới mà các siêu anh hùng chìm trong mặt tối của sự nổi tiếng và danh vọng to lớn của họ, THE BOYS tập trung vào một nhóm tự phát được biết đến với cái tên không chính thức là nhóm “Trai điên”, những người đặt ra mục tiêu hạ gục các siêu anh hùng tồi tệ này chỉ với sự gan góc và sẵn sàng chơi bẩn của họ.",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt6055498",
+      "type": "series",
+      "name": "Yêu Em Từ Cái Nhìn Đầu Tiên",
+      "poster": "https://phimimg.com/upload/vod/20260612-1/79818be642a47693926f2b33e9084cf7.jpg",
+      "description": "Bộ phim bắt đầu từ một câu chuyện tình yêu trên mạng. Sau khi “ly hôn” (trong trò chơi) với Chân Thủy Vô Hương – một cao thủ của game Giang Hồ Mộng Du, Bối Vi Vi (Trịnh Sảng) – hoa khôi khoa Công nghệ thông tin trường Đại học nổi tiếng A. Với nickname là Lô Vĩ Vi Vi đã “tái hôn” với Đại thần Nhất Tiếu Nại Hà (Dương Dương) – đệ nhất cao thủ trong game. Không ngờ khi hai người quyết định gặp mặt nhau ngoài đời, đệ nhất cao thủ Nhất Tiếu Nại Hà lại là Tiêu Nại – chàng trai đẳng cấp cao nhất của trường đại học Trùng Khánh mà biết bao cô gái ngưỡng mộ yêu thầm. Từ đó Vi Vi và Tiêu Nại bắt đầu một chuyện tình ngoài đời, không chỉ là cuộc “hôn nhân ảo trong game”. Từ khi quen biết đến khi yêu nhau, chuyện tình cảm của hai người không hề có thăng trầm sóng gió, chỉ tích lũy lại từng chút từng chút một, nhưng thấm sâu vào tận đáy lòng.",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt9018736",
+      "type": "series",
+      "name": "Thế Thần: Ngự Khí Sư Cuối Cùng (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20260625-1/b586a0fda67a399ce7af066af9b039a8.jpg",
+      "description": "Cậu bé nổi tiếng với danh xưng Thế thần phải thuần thục bốn sức mạnh nguyên tố để cứu thế giới đang chiến tranh... và chiến đấu với kẻ thù tàn nhẫn muốn ngăn cản mình.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt9140554",
+      "type": "series",
+      "name": "Loki (Phần 1)",
+      "poster": "https://phimimg.com/uploads/movies/20260713/loki-phan-1-poster.webp",
+      "description": "Khi Steve Rogers, Tony Stark và Scott Lang quay trở về cột mốc 2012, ngay khi trận chiến ở New York kết thúc, để “mượn tạm” quyền trượng của Loki. Nhưng một tai nạn bất ngờ xảy đến, khiến Loki nhặt được khối lặp phương Tesseract và tiện thể tẩu thoát. Cuộc trốn thoát này đã dẫn đến dòng thời gian bị rối loạn. Cục TVA – tổ chức bảo vệ tính nguyên vẹn của dòng chảy thời gian, buộc phải can thiệp, đi gô cổ ông thần này về làm việc. Tại đây, Loki có hai lựa chọn, một là giúp TVA ổn định lại thời gian, không thì bị tiêu hủy. Dĩ nhiên Loki chọn lựa chọn thứ nhất. Nhưng đây là nước đi vô cùng mạo hiểm, vì ông thần này thường lọc lừa, “lươn lẹo”, chuyên đâm lén như bản tính tự nhiên của gã.",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt9208876",
+      "type": "series",
+      "name": "Chim Ưng Và Chiến Binh Mùa Đông",
+      "poster": "https://phimimg.com/uploads/movies/20260718/chim-ung-va-chien-binh-mua-dong-poster.webp",
+      "description": "Giống với WandaVision, The Falcon and the Winter Soldier được lấy bối cảnh hậu sự kiện Avengers: Endgame. Nhờ vào cú búng tay của Hulk, sự trở lại của một nửa sinh linh Trái Đất đã mất trước đó tuy là một điều tốt đẹp, nhưng mặc khác, điều này cũng gây nên nhiều cuộc khủng hoảng trầm trọng trên toàn thế giới, và nước Mỹ cũng không nằm ngoài số đó. Lợi dụng tình hình loạn lạc hiện tại, một nhóm lính đánh thuê bí ẩn bắt đầu gây nên nhiều vụ khủng bố trầm trọng khiến chính quyền phải ra tay.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt11198330",
+      "type": "series",
+      "name": "Gia Tộc Rồng (Phần 3)",
+      "poster": "https://phimimg.com/upload/vod/20260622-1/ace539cd539e20a8fd3642678f65d525.jpg",
+      "description": "Kịch bản lấy bối cảnh 200 năm trước các sự kiện của Game of Thrones, kể về câu chuyện của dòng họ Targaryen. Họ chinh phục và thống trị lục địa Westeros trong thời gian dài nhờ khả năng điều khiển loài rồng. Tuy nhiên, cuộc nội chiến đẫm máu kéo dài để tranh giành Ngôi Báu Sắt đã khiến gia tộc này ngày càng suy yếu và đi đến bờ vực của sự diệt vong.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt9288030",
+      "type": "series",
+      "name": "Phát Súng Cuối Cùng (Phần 1)",
+      "poster": "https://phimimg.com/uploads/movies/20260817/phat-sung-cuoi-cung-phan-1-poster.webp",
+      "description": "Jack Reacher đã bị bắt vì tội giết người và bây giờ cảnh sát cần sự giúp đỡ của anh ta. Dựa trên những cuốn sách của Lee Child.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt10293938",
+      "type": "series",
+      "name": "Bí Mật Bị Vùi Lấp (Phần 1)",
+      "poster": "https://phimimg.com/uploads/movies/20260822/bi-mat-bi-vui-lap-phan-1-poster.webp",
+      "description": "Trên hòn đảo mà kẻ thì giàu có, người lại nghèo khó ở Bắc Carolina, John B và hội bạn thân khám phá bí ẩn và phiêu lưu trong khi truy tìm kho báu mất tích.",
+      "releaseInfo": "2020",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0071007",
+      "type": "series",
+      "name": "Ngôi Nhà Nhỏ Trên Thảo Nguyên (Phần 1)",
+      "poster": "https://phimimg.com/uploads/movies/20260902/ngoi-nha-nho-tren-thao-nguyen-phan-1-poster.webp",
+      "description": "Bộ phim này được sản xuất vào thập kỷ 1970 và thập kỷ 1980 (hơn 200 tập) dựa trên tác phẩm của Laura Wilder, kể về cuộc sống của gia đình Ingalls và nhiều gia đình khác trong quá trình khai hoang thị trấn Walnut Grove, Minnesota. Bộ phim đề cao tình cảm vợ chồng, cha mẹ và con cái, tình làng nghĩa xóm, tình bằng hữu luôn trong sáng, đậm đà và chan hòa mặc cho cuộc sống còn nhiều khó khăn gian khổ.",
+      "releaseInfo": "1974",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0455275",
+      "type": "series",
+      "name": "Vượt Ngục (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20240409-1/2c89ca8656f2c1703427def10106e569.jpg",
+      "description": "Prison Break là 1 serie phim truyền hình xuất sắc thuộc thể loại hình sự, bắt đầu được phát sóng tại Mỹ từ tháng 9 năm 2005, đến nay đã trải qua 4 seasons. Phần 1 với 22 tập và phần 4 vẫn đang chiếu. Phim chưa được phát sóng ở Việt Nam và cũng chưa được báo chí Việt Nam đưa tin mấy nên hầu như chúng ta vẫn chưa ai biết gì về nó . Thật đáng tiếc khi mà chúng ta vẫn đang phải đứng ngoài dòng chảy Prison Break trong khi cả thế giới đang lên cơn sốt với nó, độ hot không thua kém bất cứ 1 siêu phẩm phim nhựa nào của Hollywood đang được trình chiếu !!!",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt17491088",
+      "type": "series",
+      "name": "Nhà Ngoại Giao (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20251017-1/e8ad839ee4b7e08b0cee00209b642166.jpg",
+      "description": "Giữa khủng hoảng quốc tế, một nhà ngoại giao Hoa Kỳ vật lộn với công việc gây chú ý là đại sứ tại Vương quốc Anh và cuộc hôn nhân căng thẳng với một chính trị gia nổi tiếng.",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt31122067",
+      "type": "series",
+      "name": "Stokes Twins (Phần 1)",
+      "poster": "https://phimimg.com/uploads/movies/20261117/stokes-twins-phan-1-poster.webp",
+      "description": "Từ những căn phòng bí mật cho đến các trò chơi khăm và thử thách không tưởng, anh em nhà Stokes biến những điều bất khả thi thành hiện thực trong tuyển tập các video triệu view đình đám nhất của họ.",
+      "releaseInfo": "2026",
+      "imdbRating": "4.5"
+    },
+    {
+      "id": "tt39053780",
+      "type": "series",
+      "name": "Phòng Thí Nghiệm Crunch (Phần 1)",
+      "poster": "https://phimimg.com/upload/vod/20251120-1/e77dbcf7863883b5ef529eba57226452.jpg",
+      "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9"
+    },
+    {
       "id": "tt6151526",
       "type": "series",
       "name": "Kẻ Tạo Mưa",
@@ -8,6 +368,33 @@
       "description": "Vừa tốt nghiệp trường luật, Rudy Baylor phải đối mặt với hai đối thủ nặng ký: “con sư tử tòa án” lão luyện Leo Drummond và cả bạn gái cũ thời đại học, Sarah. Cùng với ông thầy “máu mặt” Bruiser và anh chàng phụ tá luật vụ luộm thuộm Deck, Rudy bất ngờ lật mở hai âm mưu đen tối có mối liên hệ với nhau — tất cả xoay quanh cái chết bí ẩn của con trai khách hàng họ đang đại diện.",
       "releaseInfo": "2025",
       "imdbRating": "7.1"
+    },
+    {
+      "id": "tt7183074",
+      "type": "series",
+      "name": "Cớm Tốt",
+      "poster": "https://phimimg.com/upload/vod/20240112-1/0b898be555214e6594017da21998d024.jpg",
+      "description": "Mỗi khi không phá án, một thám tử trung thực quá lố cố gắng để mắt đến bố mình, một người vốn tốt bụng nhưng có phần lươn lẹo.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt22227040",
+      "type": "series",
+      "name": "28 Ngày Ma Ám",
+      "poster": "https://phimimg.com/upload/vod/20240112-1/06992ba66595187c327244620687a958.jpg",
+      "description": "Ba đội, mỗi đội dành 28 ngày ở một số địa điểm ám ảnh nhất nước Mỹ theo thử nghiệm huyền bí dựa trên các giả thuyết của Ed và Lorraine Warren.",
+      "releaseInfo": "2022",
+      "imdbRating": "3.6"
+    },
+    {
+      "id": "tt9199798",
+      "type": "series",
+      "name": "Những Chú Chó",
+      "poster": "https://phimimg.com/upload/vod/20240116-1/132fdbf436dede507bb140f612be3392.jpg",
+      "description": "Những câu chuyện ấm lòng khám phá tình cảm bền chặt của loài chó dành cho người chăm sóc chúng, dù trong bất cứ hoàn cảnh nào.",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0"
     },
     {
       "id": "tt33539520",
@@ -46,24 +433,6 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Hồi Sinh",
-      "poster": "https://phimimg.com/upload/vod/20250719-1/a20268535fe70784e36d7a98983a1ad2.jpg",
-      "description": "Sau một thời gian dài hôn mê, Dexter Morgan tỉnh lại trong cô độc – con trai anh, Harrison, đã biến mất không để lại dấu vết. Mang trong mình mặc cảm tội lỗi vì những gì từng gây ra cho con, Dexter lần theo dấu vết đến New York, quyết tâm tìm lại Harrison và sửa chữa những sai lầm quá khứ. Nhưng đường về không bao giờ dễ dàng. Khi Angel Batista từ Sở cảnh sát Miami xuất hiện với những nghi vấn cũ, bóng ma của quá khứ bắt đầu lộ diện. Trong thành phố không ngủ, hai cha con sớm nhận ra mình đã dấn thân quá sâu – và chỉ có một cách thoát ra: cùng nhau đối mặt.",
-      "releaseInfo": "2025",
-      "imdbRating": "9.0"
-    },
-    {
-      "id": "tt39053780",
-      "type": "series",
-      "name": "Phòng Thí Nghiệm Crunch (Phần 3)",
-      "poster": "https://phimimg.com/upload/vod/20260327-1/bd8873c5088c4a133a24dc99539d5a97.jpg",
-      "description": "Chào mừng bạn đến với CrunchLabs, một sân chơi khoa học nơi Mark Rober – cựu kỹ sư NASA chuyển sang làm YouTuber – đối mặt với những thử thách đòi hỏi óc sáng tạo vượt giới hạn.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9"
-    },
-    {
       "id": "tt13158394",
       "type": "series",
       "name": "Danny Go! (Phần 2)",
@@ -80,15 +449,6 @@
       "description": "Từ bỏ ánh đèn thành phố, Sophie chuyển đến miền Đông Texas yên ả để bắt đầu cuộc sống mới. Tại đây, cô nhanh chóng bị cuốn vào thế giới hào nhoáng của một nữ xã hội thượng lưu và nhóm bạn nội trợ xinh đẹp, sang trọng. Nhưng đằng sau vẻ ngoài hoàn hảo ấy là những bí mật đen tối đến chết người.",
       "releaseInfo": "2025",
       "imdbRating": "6.8"
-    },
-    {
-      "id": "tt38885478",
-      "type": "series",
-      "name": "Bá Chủ Khu Thương Mại",
-      "poster": "https://phimimg.com/uploads/movies/20261123/ba-chu-khu-thuong-mai-poster.webp",
-      "description": "Mười đội chơi cùng dọn vào sống trong một trung tâm thương mại — nơi họ phải chinh phục các gian hàng, bắt tay lập liên minh và đấu trí vượt mặt đối thủ để giành lấy giải thưởng trị giá 1 triệu đô la trong chương trình truyền hình thực tế đầy kịch tính này.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8"
     },
     {
       "id": "tt36786185",
@@ -108,15 +468,6 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt31122067",
-      "type": "series",
-      "name": "Stokes Twins (Phần 2)",
-      "poster": "https://phimimg.com/uploads/movies/20261117/stokes-twins-phan-2-poster.webp",
-      "description": "Từ những căn phòng bí mật cho đến các trò chơi khăm và thử thách không tưởng, anh em nhà Stokes biến những điều bất khả thi thành hiện thực trong tuyển tập các video triệu view đình đám nhất của họ.",
-      "releaseInfo": "2026",
-      "imdbRating": "4.5"
-    },
-    {
       "id": "tt16358384",
       "type": "series",
       "name": "Ông Trùm Giang Hồ (Phần 4)",
@@ -124,15 +475,6 @@
       "description": "Sau khi ra tù, thủ lĩnh mafia Dwight \"The General\" Manfredi bị đày đến Tulsa, Oklahoma, nơi hắn xây dựng một đế chế tội phạm mới với một nhóm gồm những nhân vật không có khả năng.",
       "releaseInfo": "2026",
       "imdbRating": "7.9"
-    },
-    {
-      "id": "tt31510819",
-      "type": "series",
-      "name": "Lãnh Địa Tử Chiến (Phần 2)",
-      "poster": "https://phimimg.com/uploads/movies/20260921/lanh-dia-tu-chien-phan-2-poster.webp",
-      "description": "Sau những biến động và cuộc chiến đẫm máu ở mùa đầu tiên, gia đình tội phạm quyền lực nhà Harrigan bước sang mùa 2 trong tình trạng rạn nứt nghiêm trọng. Sức ép đè nặng khi các thành viên bắt đầu đối đầu lẫn nhau, đứng trước nguy cơ xảy ra một cuộc nội chiến thực sự.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3"
     },
     {
       "id": "tt17543592",
@@ -277,14 +619,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt42220724",
-      "type": "series",
-      "name": "Lương Tối Thiểu",
-      "poster": "https://phimimg.com/uploads/movies/20261027/luong-toi-thieu-poster.webp",
-      "description": "Dựa trên loạt video ngắn ăn khách trên mạng xã hội, loạt phim theo chân các thiếu niên vừa đi học vừa chật vật vận hành tiệm pizza với ông chủ thất thường và đồng lương tối thiểu.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt11743610",
       "type": "series",
       "name": "Danh Sách Tử Tù (Phần 2)",
@@ -355,31 +689,6 @@
       "description": "Khi cặp đôi trẻ thừa kế một dinh thự hàng trăm tuổi, hội hồn ma đủ thành phần trú ngụ tại đây cản trở kế hoạch biến nơi này thành nhà nghỉ của họ.",
       "releaseInfo": "2024",
       "imdbRating": "7.9"
-    },
-    {
-      "id": "tt17491088",
-      "type": "series",
-      "name": "Nhà Ngoại Giao (Phần 4)",
-      "poster": "https://phimimg.com/uploads/movies/20261016/nha-ngoai-giao-phan-4-poster.webp",
-      "description": "Giữa khủng hoảng quốc tế, một nhà ngoại giao Hoa Kỳ vật lộn với công việc gây chú ý là đại sứ tại Vương quốc Anh và cuộc hôn nhân căng thẳng với một chính trị gia nổi tiếng.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt35673115",
-      "type": "series",
-      "name": "Nghệ Thuật Hollywood",
-      "poster": "https://phimimg.com/uploads/movies/20261016/nghe-thuat-hollywood-poster.webp",
-      "description": "Đến giờ vào lớp tại Hollywood Arts! Biểu tượng tự phong Trina Vega quay lại dẫn dắt nhóm thiếu niên tài năng trên con đường tới hào quang, địa vị và những màn náo loạn hài hước.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt35051210",
-      "type": "series",
-      "name": "TYSON",
-      "poster": "https://phimimg.com/uploads/movies/20261014/tyson-poster.webp",
-      "description": "Loạt phim tài liệu bốn tập lôi cuốn này khám phá cuộc đời đầy giông bão của Mike Tyson, một trong những nhân vật đáng sợ và cuốn hút nhất lịch sử thể thao.",
-      "releaseInfo": "2026"
     },
     {
       "id": "tt26591147",
@@ -472,15 +781,6 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt0455275",
-      "type": "series",
-      "name": "Vượt Ngục (Phần 5)",
-      "poster": "https://phimimg.com/upload/vod/20240409-1/d2f1e11648689897162e2cc874265c82.jpg",
-      "description": "Lincoln và Sara tái ngộ sau khi họ khám phá ra rằng Michael vẫn còn sống trong một nhà tù ở Yemen. Và họ lên kế hoạch vượt ngục cực kì lớn với sự giúp đỡ của những người bạn cũ.",
-      "releaseInfo": "2017",
-      "imdbRating": "8.3"
-    },
-    {
       "id": "tt1837642",
       "type": "series",
       "name": "Báo Thù (Phần 4)",
@@ -506,15 +806,6 @@
       "description": "Maggie và Negan du hành đến Manhattan hậu tận thế, nơi từ lâu đã bị cắt đứt khỏi đất liền. Thành phố này đầy những người chết và cư dân ở đây đã biến New York thành thế giới của riêng họ.",
       "releaseInfo": "2026",
       "imdbRating": "7.0"
-    },
-    {
-      "id": "tt9288030",
-      "type": "series",
-      "name": "Phát Súng Cuối Cùng (Phần 4)",
-      "poster": "https://phimimg.com/uploads/movies/20260817/phat-sung-cuoi-cung-phan-4-poster.webp",
-      "description": "Jack Reacher 2022: Phát Súng Cuối Cùng, kể về câu chuyện của Jack Reacher, một cựu cảnh sát hình sự, bị vướng vào một âm mưu vu oan to lớn, được thực hiện bởi một nhóm cảnh sát, doanh nhân lẫn chính trị gia biến chất. Reacher và vợ sẽ phải làm gì để thoát khỏi âm mưu này, nhất là sau cái chết của người anh mình?",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
     },
     {
       "id": "tt14452776",
@@ -588,15 +879,6 @@
       "imdbRating": "4.5"
     },
     {
-      "id": "tt0071007",
-      "type": "series",
-      "name": "Ngôi Nhà Nhỏ Trên Thảo Nguyên (Phần 9)",
-      "poster": "https://phimimg.com/uploads/movies/20260902/ngoi-nha-nho-tren-thao-nguyen-phan-9-poster.webp",
-      "description": "Bộ phim này được sản xuất vào thập kỷ 1970 và thập kỷ 1980 (hơn 200 tập) dựa trên tác phẩm của Laura Wilder, kể về cuộc sống của gia đình Ingalls và nhiều gia đình khác trong quá trình khai hoang thị trấn Walnut Grove, Minnesota. Bộ phim đề cao tình cảm vợ chồng, cha mẹ và con cái, tình làng nghĩa xóm, tình bằng hữu luôn trong sáng, đậm đà và chan hòa mặc cho cuộc sống còn nhiều khó khăn gian khổ.",
-      "releaseInfo": "1982",
-      "imdbRating": "7.6"
-    },
-    {
       "id": "tt31260386",
       "type": "series",
       "name": "Sắc Đen Huyền Diệu (Phần 3)",
@@ -613,284 +895,6 @@
       "description": "Khi chồng bỏ cô để đi theo người phụ nữ khác, người mẹ miền Nam kiên cường nọ bắt đầu làm lại cuộc đời với sự ủng hộ của gia đình yêu thương nhưng cũng rất thẳng thắn.",
       "releaseInfo": "2026",
       "imdbRating": "7.2"
-    },
-    {
-      "id": "tt1519931",
-      "type": "series",
-      "name": "Thị Trấn Haven (Phần 5)",
-      "poster": "https://phimimg.com/uploads/movies/20260826/thi-tran-haven-phan-5-poster.webp",
-      "description": "Đặc vụ FBI Audrey Parker nhận nhiệm vụ đến một thị trấn nhỏ ở Haven, Maine để điều tra một vụ giết người, nhưng nhanh chóng khám phá ra rất nhiều bí mật ở thị trấn này - đó là chiếc chìa khóa quan trọng để cô tìm ra những bí ẩn trong quá khứ của chính mình.",
-      "releaseInfo": "2014",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt2395695",
-      "type": "series",
-      "name": "Vũ Trụ Kỳ Diệu (Phần 2)",
-      "poster": "https://phimimg.com/uploads/movies/20260826/vu-tru-ky-dieu-phan-2-poster.webp",
-      "description": "Vũ Trụ (Cosmos) tiếp nối series phim tài liệu khám phá vũ trụ nổi tiếng Cosmos: A Pesonal Voyage. Series này sẽ giới thiệu các câu chuyện chưa từng được kể về cuộc hành trình tìm kiếm tri thức, đưa khán giả đến với các thế giới mới khắp thiên hà để tìm hiểu về vũ trụ cả trên một quy mô rộng lớn nhất lẫn nhỏ nhất. Phim gồm 3 phần. Phần 1: Đặc Biệt gồm 4 tập. Phần 2: Chuyến Du Hành Không Thời Gian gồm 13 tập. Phần 3: Những thế giới có thể sống được gồm 13 tập.",
-      "releaseInfo": "2020",
-      "imdbRating": "9.2"
-    },
-    {
-      "id": "tt10293938",
-      "type": "series",
-      "name": "Bí Mật Bị Vùi Lấp (Phần 5)",
-      "poster": "https://phimimg.com/uploads/movies/20260822/bi-mat-bi-vui-lap-phan-5-poster.webp",
-      "description": "Trên hòn đảo mà kẻ thì giàu có, người lại nghèo khó ở Bắc Carolina, John B và hội bạn thân khám phá bí ẩn và phiêu lưu trong khi truy tìm kho báu mất tích.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt8778064",
-      "type": "series",
-      "name": "Xã Hội",
-      "poster": "https://phimimg.com/uploads/movies/20260822/xa-hoi-poster.webp",
-      "description": "Khi những người khác biến mất một cách bí ẩn khỏi thị trấn West Ham giàu có, các bạn trẻ buộc phải xây dựng một hội riêng của mình để sống sót.",
-      "releaseInfo": "2019",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt12327578",
-      "type": "series",
-      "name": "Star Trek: Những Miền Đất Mới (Phần 4)",
-      "poster": "https://phimimg.com/uploads/movies/20260816/star-trek-nhung-mien-dat-moi-phan-4-poster.webp",
-      "description": "Là phần tiền truyện của bộ phim gốc của Star Trek, bộ phim Star Trek: Strange New Worlds này sẽ theo chân phi hành đoàn của tàu USS Enterprise dưới sự chỉ huy của Thuyền trưởng Christopher Pike.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt21375036",
-      "type": "series",
-      "name": "Bên Trong Chính Thể / Chế Độ",
-      "poster": "https://phimimg.com/uploads/movies/20260821/ben-trong-chinh-the-che-do-poster.webp",
-      "description": "\"Tại một quốc gia giả tưởng ở Trung Âu, nữ Thủ tướng độc tài đương đầu với những vấn đề cấp bách của quốc gia trong khi phải đối phó với cả những vấn đề cá nhân có thể gây hậu quả to lớn cho sự cai trị của bà.\"",
-      "releaseInfo": "2024",
-      "imdbRating": "6.0"
-    },
-    {
-      "id": "tt34866681",
-      "type": "series",
-      "name": "Cuộc Đua Sinh Tử",
-      "poster": "https://phimimg.com/uploads/movies/20260718/cuoc-dua-sinh-tu-poster.webp",
-      "description": "Một cựu tội phạm đã hoàn lương buộc phải đối mặt với quá khứ và quay trở lại các hoạt động bất hợp pháp cho một phi vụ cuối cùng, với hy vọng giành được tự do và chấm dứt cuộc sống cũ mãi mãi.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt6473344",
-      "type": "series",
-      "name": "Đội Đặc Nhiệm SEAL (Phần 7)",
-      "poster": "https://phimimg.com/uploads/movies/20260819/doi-dac-nhiem-seal-phan-7-poster.webp",
-      "description": "SEAL Team 2017: kể về cuộc sống của những người lính đặc nhiệm. Chúng ta sẽ biết được họ sống, tập luyện, lên kế hoạch và thực hiện những nhiệm vụ khó khăn nhất, để phục vụ và bảo vệ cho đất nước của mình như thế nào.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt26448526",
-      "type": "series",
-      "name": "Tâm Trí Rực Rỡ (Phần 2)",
-      "poster": "https://phimimg.com/upload/vod/20251010-1/9e857cffbf53f56dbb06c61bc3ac4a95.jpg",
-      "description": "Bộ phim đưa khán giả vào một thế giới đầy mê hoặc của khoa học thần kinh, nơi những khám phá mới về bộ não liên tục được hé lộ. Qua đó, khán giả sẽ cùng các nhân vật trải nghiệm những cảm xúc thăng trầm, những mối quan hệ phức tạp và những câu hỏi về bản chất con người.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt31491435",
-      "type": "series",
-      "name": "Lốp Xe (Phần 3)",
-      "poster": "https://phimimg.com/uploads/movies/20260816/lop-xe-phan-3-poster.webp",
-      "description": "Tại tiệm ô tô của bố mình, chàng quản lý xui xẻo nỗ lực cải thiện dịch vụ khách hàng và tăng lợi nhuận trong khi kiểm soát người em họ ưa gây rối.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt8080122",
-      "type": "series",
-      "name": "Bố Già Vùng Harlem (Phần 4)",
-      "poster": "https://phimimg.com/uploads/movies/20260816/bo-gia-vung-harlem-phan-4-poster.webp",
-      "description": "Lấy cảm hứng từ trùm tội phạm khét tiếng Bumpy Johnson, người sau mười năm trong tù trở về vào đầu thập niên 1960 và chứng kiến khu phố từng dưới quyền kiểm soát của mình rơi vào hỗn loạn. Với những con phố nay nằm trong tay mafia Ý, Bumpy quyết tâm giành lại vị thế của mình ở Harlem.",
-      "releaseInfo": "2025",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt0397442",
-      "type": "series",
-      "name": "Hội Bà Tám / Cô Nàng Lắm Chuyện (Phần 6)",
-      "poster": "https://phimimg.com/uploads/movies/20260816/hoi-ba-tam-co-nang-lam-chuyen-phan-6-poster.webp",
-      "description": "Những học sinh thượng lưu ở trường tư thục Manhattan dường như được quyền tự tung tự tác. Ngoại trừ việc một blogger ẩn danh đang theo dõi mọi hành vi của họ.",
-      "releaseInfo": "2012",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0972534",
-      "type": "series",
-      "name": "Cô Bé Internet Carly (Phần 6)",
-      "poster": "https://phimimg.com/uploads/movies/20260816/co-be-internet-carly-phan-6-poster.webp",
-      "description": "Hãy theo chân Carly, Sam và Freddie khi họ cố gắng cân bằng cuộc sống của những học sinh lớp 8 bình thường với sự nổi tiếng bất ngờ từ việc quản lý và đóng chính trong chương trình phát trực tuyến đỉnh nhất trên mạng internet.",
-      "releaseInfo": "2012",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt35618070",
-      "type": "series",
-      "name": "Sterling Point",
-      "poster": "https://phimimg.com/uploads/movies/20260812/sterling-point-poster.webp",
-      "description": "Sau khi phát hiện mình được thừa kế một hòn đảo hẻo lánh ở Canada từ ông ngoại — người mà cô chưa từng được phép gặp mặt, cô gái 17 tuổi Annie Jacobson quyết định lên đường tìm hiểu sự thật. Chuyến đi đã kéo cô vào một thế giới của những bí mật bị chôn giấu, tình chị em bất ngờ và một lịch sử gia đình phức tạp mà cô chưa từng được định sẵn để khám phá.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt43673968",
-      "type": "series",
-      "name": "MOURINHO",
-      "poster": "https://phimimg.com/uploads/movies/20260812/mourinho-poster.webp",
-      "description": "Bộ phim tài liệu đầy ắp danh hiệu và tiết lộ nội bộ này tái hiện hành trình José Mourinho vươn tầm thành nhà cầm quân hàng đầu thế giới tại các câu lạc bộ bóng đá danh giá nhất.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt11198330",
-      "type": "series",
-      "name": "Gia Tộc Rồng (Phần 3)",
-      "poster": "https://phimimg.com/upload/vod/20260622-1/ace539cd539e20a8fd3642678f65d525.jpg",
-      "description": "Kịch bản lấy bối cảnh 200 năm trước các sự kiện của Game of Thrones, kể về câu chuyện của dòng họ Targaryen. Họ chinh phục và thống trị lục địa Westeros trong thời gian dài nhờ khả năng điều khiển loài rồng. Tuy nhiên, cuộc nội chiến đẫm máu kéo dài để tranh giành Ngôi Báu Sắt đã khiến gia tộc này ngày càng suy yếu và đi đến bờ vực của sự diệt vong.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt10160804",
-      "type": "series",
-      "name": "Hawkeye: Thần Tiễn (Mắt Diều Hâu)",
-      "poster": "https://phimimg.com/uploads/movies/20260810/hawkeye-than-tien-mat-dieu-hau-poster.webp",
-      "description": "Cũng giống như Captain America, Black Widow hay Iron Man, Hawkeye đã rút lui khỏi Avengers. Vì vậy, anh cần có một người kế nhiệm. Ở series Hawkeye, người kế nhiệm của anh chính thức ra mắt khán giả, cô Kate Bishop (Hailee Steinfeld) - một nữ cung thủ được Hawkeye Clint Barton huấn luyện để thay thế mình trong sự nghiệp siêu anh hùng.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt16418808",
-      "type": "series",
-      "name": "Thám Tử Sugar (Phần 2)",
-      "poster": "https://phimimg.com/upload/vod/20260622-1/d6476ee9f35ad61ed03b527097b0f8ff.jpg",
-      "description": "Colin Farrell vào vai John Sugar, một thám tử tư hào hoa đang len lỏi qua những góc khuất tăm tối của vùng đất LA đầy nắng. Dù luôn nhìn thấy điểm tốt ở con người, Sugar lại bị ám ảnh bởi một bí mật quá đỗi nguy hiểm để có thể phơi bày.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt10016724",
-      "type": "series",
-      "name": "Góc Tối Nhân Bản",
-      "poster": "https://phimimg.com/upload/vod/20260624-1/95306f54f4f39c93a66c6fca28c57ac2.jpg",
-      "description": "Orphan Black: Echoes là phần ngoại truyện của Orphan Black, lấy bối cảnh năm 2052, khoảng 37 năm sau các sự kiện của loạt phim gốc. Câu chuyện xoay quanh Lucy (Krysten Ritter), một phụ nữ tỉnh dậy mà không có ký ức về bản thân. Cô nhanh chóng phát hiện mình không phải con người bình thường mà là một “bản in sinh học” (print-out) được tạo ra bằng công nghệ tiên tiến.",
-      "releaseInfo": "2024",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt2805096",
-      "type": "series",
-      "name": "Sở Cảnh Sát Chicago (Phần 5)",
-      "poster": "https://phimimg.com/upload/vod/20240608-1/e4b4b8099dcabd264bb9279be1efdec9.jpg",
-      "description": "Một bộ phim cảnh sát hấp dẫn kể về những người đàn ông và phụ nữ thuộc Quận 21 của Sở Cảnh sát Chicago, những người đã sẵn sàng cống hiến hết mình để phục vụ và bảo vệ cộng đồng của mình. Quận 21 được tạo thành từ hai nhóm khác nhau rõ rệt: cảnh sát mặc đồng phục tuần tra và đối đầu với tội phạm đường phố của thành phố và Đơn vị Tình báo chống lại các tội phạm lớn của thành phố - tội phạm có tổ chức, buôn bán ma túy, giết người nổi tiếng và hơn thế nữa.",
-      "releaseInfo": "2017",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt34675596",
-      "type": "series",
-      "name": "Dòng Sông Tội Ác (Phần 1)",
-      "poster": "https://phimimg.com/upload/vod/20260607-1/7b3448a362987d1b32f70a6a49126267.jpg",
-      "description": "Bão tố đang kéo đến với hai luật sư tưởng như đang có cuộc hôn nhân hoàn hảo, khi kẻ sát nhân khét tiếng trong quá khứ của họ được trả tự do.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt13592494",
-      "type": "series",
-      "name": "Vụ Đánh Bom Máy Bay Pan Am 103",
-      "poster": "https://phimimg.com/uploads/movies/20260731/vu-danh-bom-may-bay-pan-am-103-poster.webp",
-      "description": "Ngày 21 tháng 12 năm 1988. Vụ nổ máy bay kinh hoàng trên trời thiêu rụi thị trấn Lockerbie của Scotland, dẫn đến cuộc tìm kiếm trong tuyệt vọng những người sống sót và câu trả lời.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt3322314",
-      "type": "series",
-      "name": "Marvel's Luke Cage (Phần 1)",
-      "poster": "https://phimimg.com/uploads/movies/20260730/marvels-luke-cage-phan-1-poster.webp",
-      "description": "Marvel's Luke Cage kể về Luke Cage có được các khả năng vật lý siêu phàm khi trải qua 1 cuộc thử nghiệm làm tăng quá trình tái tạo tế bào cơ thể. Sau sự kiện tại Series Jessica Jones, anh tạm rời Hell's Kitchen và trở về khu Harlem, quê nhà của anh nhằm giải quyết bọn tội phạm nơi đây.",
-      "releaseInfo": "2016",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0106179",
-      "type": "series",
-      "name": "Hồ Sơ Tuyệt Mật (Phần 11)",
-      "poster": "https://phimimg.com/uploads/movies/20260730/ho-so-tuyet-mat-phan-11-poster.webp",
-      "description": "Trong bộ phim, đặc vụ FBI Fox Mulder (David Duchovny) do muốn tìm lại người em gái mất tích của mình, đã dấn thân vào điều tra tại \"X-files\" với niềm tin rằng em gái của anh đã bị bắt cóc bởi người ngoài Trái Đất. Mulder rất tin tưởng vào sự tồn tại của người ngoài Trái Đất trong khi người tham gia điều tra cùng Fox Mulder là đặc vụ Dana Scully (Gillian Anderson). Ban đầu, Scully không tin vào những điều mà Fox Mulder nói, nhưng với những bằng chứng cụ thể cùng với những vụ án thực tế cô và Mulder trải qua, dần dần Scully đã tin vào những hiện tượng kỳ bí. Tuy nhiên, tới cuối phim thì nhân vật Fox Mulder xuất hiện ít hơn và có thêm sự xuất hiện của một nhân vật chính khác là đặc vụ John Doggett (Robert Patrick). Tới phiên mình, John Doggett lại nghi ngờ tính xác thực của các vụ án trong X-files và lúc này, chính đặc vụ Scully là người đã khiến cho John Doggett dần dần tin vào X-files.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt5057054",
-      "type": "series",
-      "name": "Siêu Điệp Viên (Phần 4)",
-      "poster": "https://phimimg.com/uploads/movies/20260730/sieu-diep-vien-phan-4-poster.webp",
-      "description": "Phim Siêu Điệp Viên với sự xuất hiện của “kho báu quốc gia” John Krasinski. Lần này, anh sẽ vào vai một chuyên viên phân tích CIA bị tình thế đưa đẩy phải trở thành một đặc vụ nằm vùng. Mặc dù nhân vật này trước đây từng được rất nhiều nam diễn viên nổi tiếng khác như Alec Baldwin, Harrison Ford, Ben Affleck và Chris Pine thủ vai trên màn ảnh rộng, nhưng Krasinski sẽ là người đầu tiên đảm nhận nhân vật này trên màn ảnh nhỏ.",
-      "releaseInfo": "2023",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt43680755",
-      "type": "series",
-      "name": "Án Mạng Ở Đại Học Idaho: Ác Mộng Sinh Viên",
-      "poster": "https://phimimg.com/uploads/movies/20260730/an-mang-o-dai-hoc-idaho-ac-mong-sinh-vien-poster.webp",
-      "description": "Ngày 13 tháng 11 năm 2022. Một cuộc gọi khẩn cấp 911 đầy kinh hoàng đã lật mở vụ giết bốn người, gây chấn động cả một thị trấn nhỏ yên bình ở Idaho.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt2632424",
-      "type": "series",
-      "name": "Ma Cà Rồng Nguyên Thủy (Phần 5)",
-      "poster": "https://phimimg.com/upload/vod/20251102-1/4466f4213389c3c57449fe24a96f57e8.jpg",
-      "description": "Klaus Mikaelson nhận được tin có thế lực siêu nhiên đang vùng dậy chống lại hắn ở New Orleans. Những nghi vấn của Klaus đưa hắn về gặp lại tên đệ tử xảo quyệt của hắn, Marcel, một trùm ma cà rồng điều khiển tất cả ma cà rồng lẫn người dân nơi đây. Vì muốn giúp em trai mình hối cải, Elijah theo Klaus quay về New Orleans và nhanh chóng phát hiện ra cô người sói Hayley cũng đến đây để tìm manh mối về dòng tộc mình, và bị rơi vào tay của một phù thủy quyền năng tên Sophie. Căng thẳng xảy ra trên thị trấn này khi những luật lệ mà Marcel đưa ra buộc dân chúng phải tuân theo đang có nguy cơ bị phá vỡ. Vì Klaus, tìm cho ra câu trả lời vì sao đệ tử hắn lại có được mọi thứ đáng lý ra phải là của hắn. Trong khi chờ đợi liệu em gái họ, Rebekah, có rời Mystic Falls để gặp lại gia đình không, Klaus và Elijah ép buộc phù thủy nơi đây lập liên minh để đảm bảo New Orleans một lần nữa sẽ dưới quyền cai trị của Những Ma Cà Rồng Nguyên Thủy.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt3960394",
-      "type": "series",
-      "name": "Phỏng Vấn Ma Cà Rồng (Phần 3)",
-      "poster": "https://phimimg.com/uploads/movies/20260726/phong-van-ma-ca-rong-phan-3-poster.webp",
-      "description": "Một ma cà rồng từ New Orleans tái ngộ với một phóng viên ốm yếu để kể lại cuộc đời khát máu và mối tình độc hại với gã người Pháp nham hiểm đã biến anh thành ma cà rồng.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt36614693",
-      "type": "series",
-      "name": "WWE: Hậu Trường (Phần 3)",
-      "poster": "https://phimimg.com/uploads/movies/20260726/wwe-hau-truong-phan-3-poster.webp",
-      "description": "Từ Monday Night RAW đến WrestleMania, loạt phim này đưa bạn vào hậu trường cùng các Siêu sao và đội ngũ nhân viên của WWE khi họ tạo nên những sự kiện hoành tráng nhất của công ty.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt8080054",
-      "type": "series",
-      "name": "Đạo Luật Yêu Nước Với Hasan Minhaj (Phần 5)",
-      "poster": "https://phimimg.com/uploads/movies/20260726/dao-luat-yeu-nuoc-voi-hasan-minhaj-phan-5-poster.webp",
-      "description": "Trong thế giới ngày càng loạn, tiếng nói của Hasan Minhaj quan trọng hơn bao giờ hết khi anh phân tích những chủ đề thịnh hành bằng sự thật, bình luận và khiếu hài hước.",
-      "releaseInfo": "2019",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt28088031",
-      "type": "series",
-      "name": "Ransom Canyon (Phần 2)",
-      "poster": "https://phimimg.com/uploads/movies/20260726/ransom-canyon-phan-2-poster-2.webp",
-      "description": "Đam mê sục sôi tại một thị trấn nhỏ ở Texas, khi ba triều đại chăn nuôi đấu đá nhau vì đất đai, di sản và những người họ trân quý.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8"
     }
   ]
 }
