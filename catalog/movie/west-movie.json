@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt12704978",
+      "type": "movie",
+      "name": "Những Đứa Trẻ của Audrey",
+      "poster": "https://phimimg.com/uploads/movies/20261211/audrey-s-children-poster.webp",
+      "description": "Philadelphia. 1969. British physician, Dr. Audrey Evans, is newly recruited to a world-renowned children's hospital and battles sexism, medical conventions, and the subterfuge of her peers to develop revolutionary treatments, purchase the first Ronald McDonald House for families of patients and, ultimately, impact the lives of millions of children around the world. Based on a true story.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt0111070",
+      "type": "movie",
+      "name": "Ông Già Tuyết",
+      "poster": "https://phimimg.com/upload/vod/20251214-1/f903e5cd35e0ac274bba6869f6be4671.jpg",
+      "description": "Vào đêm Giáng sinh, ông bố đã ly hôn Scott Calvin và con trai phát hiện ra ông già Noel đã bị ngã khỏi mái nhà của họ. Khi Scott cầm dây cương của cỗ xe tuần lộc phép thuật, anh nhận ra rằng mình đã trở thành ông già Noel mới, và phải thuyết phục một thế giới đầy những người không tin vào phép màu, bao gồm cả chính bản thân anh.",
+      "releaseInfo": "1994",
+      "imdbRating": "6.6"
+    },
+    {
       "id": "tt10954718",
       "type": "movie",
       "name": "Siêu Cảnh Khuyển",
@@ -863,24 +881,6 @@
       "description": "Một tiểu thuyết gia chuyên viết truyện kinh dị đã ly hôn, trong lúc đang cố gắng vượt qua nỗi đau từ sự mất tích bí ẩn của người con trai nhỏ, đã thừa kế một căn biệt thự cổ kính của người cô vừa qua đời — nơi ngự trị của những thực thể siêu nhiên đầy tà tà tàn ác.",
       "releaseInfo": "1985",
       "imdbRating": "6.1"
-    },
-    {
-      "id": "tt0116671",
-      "type": "movie",
-      "name": "Người Tuyết Sát Nhân",
-      "poster": "https://phimimg.com/uploads/movies/20260927/nguoi-tuyet-sat-nhan-poster.webp",
-      "description": "Trên đường bị đưa đi thi hành án tử hình, chiếc xe chở tên sát nhân hàng loạt khét tiếng Jack Frost va chạm với một xe chở hóa chất nguy hiểm. Hóa chất biến hắn thành một sinh vật đột biến phủ đầy tuyết và xổng ra tàn phá thị trấn Snomonton yên bình mà không ai hay biết.",
-      "releaseInfo": "1997",
-      "imdbRating": "4.6"
-    },
-    {
-      "id": "tt0090327",
-      "type": "movie",
-      "name": "Bàn Cầu Cơ",
-      "poster": "https://phimimg.com/uploads/movies/20260927/ban-cau-co-1986-poster.webp",
-      "description": "Trong lúc chơi đùa với một chiếc bàn cầu cơ (Ouija board), một nhóm ba người bạn đã liên lạc thành công với linh hồn của một cậu bé. Rắc rối và tai họa thực sự bắt đầu khi linh hồn tà tà tàn bạo Malfeitor chiếm đoạt thể xác của một người trong số họ.",
-      "releaseInfo": "1986",
-      "imdbRating": "5.7"
     }
   ]
 }
