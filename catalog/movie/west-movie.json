@@ -510,14 +510,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt10794054",
-      "type": "movie",
-      "name": "Trọng Lượng",
-      "poster": "https://phimimg.com/uploads/movies/20261023/trong-luong-poster.webp",
-      "description": "Khi Samuel bị tách khỏi con gái mình và bị đưa đến nhà tù tàn bạo, Warden Clancy đưa ra cho anh một đề nghị mạo hiểm: buôn lậu vàng ra khỏi một khu mỏ hẻo lánh cùng với một nhóm tù nhân nguy hiểm và anh sẽ giành được tự do.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt34379051",
       "type": "movie",
       "name": "Bằng Mọi Giá",
@@ -561,15 +553,6 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt6262770",
-      "type": "movie",
-      "name": "Tenzing: Vươn Tới Đỉnh Everest",
-      "poster": "https://phimimg.com/uploads/movies/20261019/tenzing-vuon-toi-dinh-everest-poster.webp",
-      "description": "Một người đàn ông quyết chí dấn thân vào một sứ mệnh rủi ro—và vượt qua những khó khăn không tưởng để hoàn thành ước mơ trở thành người đầu tiên lên đỉnh Everest.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt29630464",
       "type": "movie",
       "name": "Đừng Di Chuyển",
@@ -577,15 +560,6 @@
       "description": "Sâu trong khu rừng rậm rạp được bao phủ bởi một mê cung tơ nhện, cả nhóm bị săn đuổi bởi một loài nhện tiền sử đáng sợ — sinh vật săn mồi dựa vào độ rung cảm. Khi mỗi bước đi đều có thể là bước đi cuối cùng, họ chỉ có duy nhất một lựa chọn: Đứng yên. Mọi hy vọng giờ đây đè nặng lên vai Megan để kết nối những người còn sống sót và dẫn dắt họ thoát khỏi vùng đất chết.",
       "releaseInfo": "2026",
       "imdbRating": "6.7"
-    },
-    {
-      "id": "tt37281055",
-      "type": "movie",
-      "name": "Buddy",
-      "poster": "https://phimimg.com/uploads/movies/20261019/buddy-poster.webp",
-      "description": "Một kỳ lân màu cam kỳ diệu, biết hát đang bắt giữ dàn diễn viên của mình làm con tin trong một chiều không gian chương trình truyền hình siêu thực, khi hắn ngày càng trở nên điên loạn và quái đản hơn.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6"
     },
     {
       "id": "tt43739386",
@@ -803,14 +777,6 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt36983905",
-      "type": "movie",
-      "name": "Tro Tàn Vùng Lên",
-      "poster": "https://phimimg.com/uploads/movies/20261001/tro-tan-vung-len-poster.webp",
-      "description": "Giữa nước Anh thế kỷ 14 bị dịch bệnh tàn phá, một người nông dân nghèo vô tình châm ngòi cho làn sóng phản kháng chống lại Vua Richard II. Từ một kẻ vô danh dưới đáy xã hội, ông trở thành huyền thoại của những con người không còn gì để mất.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tt0102926",
       "type": "movie",
       "name": "Sự Im Lặng Của Bầy Cừu",
@@ -880,6 +846,42 @@
       "poster": "https://phimimg.com/uploads/movies/20260929/ngoi-nha-ma-quai-1985-poster.webp",
       "description": "Một tiểu thuyết gia chuyên viết truyện kinh dị đã ly hôn, trong lúc đang cố gắng vượt qua nỗi đau từ sự mất tích bí ẩn của người con trai nhỏ, đã thừa kế một căn biệt thự cổ kính của người cô vừa qua đời — nơi ngự trị của những thực thể siêu nhiên đầy tà tà tàn ác.",
       "releaseInfo": "1985",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt0116671",
+      "type": "movie",
+      "name": "Người Tuyết Sát Nhân",
+      "poster": "https://phimimg.com/uploads/movies/20260927/nguoi-tuyet-sat-nhan-poster.webp",
+      "description": "Trên đường bị đưa đi thi hành án tử hình, chiếc xe chở tên sát nhân hàng loạt khét tiếng Jack Frost va chạm với một xe chở hóa chất nguy hiểm. Hóa chất biến hắn thành một sinh vật đột biến phủ đầy tuyết và xổng ra tàn phá thị trấn Snomonton yên bình mà không ai hay biết.",
+      "releaseInfo": "1997",
+      "imdbRating": "4.6"
+    },
+    {
+      "id": "tt0090327",
+      "type": "movie",
+      "name": "Bàn Cầu Cơ",
+      "poster": "https://phimimg.com/uploads/movies/20260927/ban-cau-co-1986-poster.webp",
+      "description": "Trong lúc chơi đùa với một chiếc bàn cầu cơ (Ouija board), một nhóm ba người bạn đã liên lạc thành công với linh hồn của một cậu bé. Rắc rối và tai họa thực sự bắt đầu khi linh hồn tà tà tàn bạo Malfeitor chiếm đoạt thể xác của một người trong số họ.",
+      "releaseInfo": "1986",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt0120744",
+      "type": "movie",
+      "name": "Người Mang Mặt Nạ Sắt",
+      "poster": "https://phimimg.com/uploads/movies/20260925/nguoi-mang-mat-na-sat-poster.webp",
+      "description": "Trong bộ phim phiêu lưu quy tụ dàn sao đình đám này, các chàng lính ngự lâm lừng danh lên kế hoạch thay thế Vua Louis XIV nhẫn tâm bằng người anh em song sinh bị giam cầm oan uổng.",
+      "releaseInfo": "1998",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt0385752",
+      "type": "movie",
+      "name": "Chiếc La Bàn Vàng",
+      "poster": "https://phimimg.com/uploads/movies/20260923/chiec-la-ban-vang-poster.webp",
+      "description": "Cô bé mồ côi từ nhỏ Lyra đánh đổi cuộc sống vô tư trong khuôn viên Đại học Jordan của mình để có một cuộc phiêu lưu ở thế giới khác, nơi phương Bắc xa xôi.",
+      "releaseInfo": "2007",
       "imdbRating": "6.1"
     }
   ]
