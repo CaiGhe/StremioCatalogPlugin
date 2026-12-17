@@ -862,15 +862,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt1743990",
-      "type": "series",
-      "name": "Cinemassacre's Monster Madness",
-      "poster": "https://image.tmdb.org/t/p/w500/uC6ziTvMIZBoWdQx2Z0k9Ye3Ea5.jpg",
-      "description": "In the series James Rolfe, known for his role as Angry Video Game Nerd, reviews a horror movie in every single day of October.",
-      "releaseInfo": "2007",
-      "imdbRating": "8.8"
-    },
-    {
       "id": "tt0426342",
       "type": "series",
       "name": "Cash in the Attic",
@@ -896,6 +887,15 @@
       "description": "Prematurely deceased people are given the opportunity to correct something that went wrong in their lives and thus change them for the better.",
       "releaseInfo": "1999",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0417306",
+      "type": "series",
+      "name": "CMT Crossroads",
+      "poster": "https://image.tmdb.org/t/p/w500/9MTPbHCZx4CvLEISPdoWRBe97Ar.jpg",
+      "description": "Country music stars collaborate with performers from other musical genres and exchange stories about their mutual love for music.",
+      "releaseInfo": "2002",
+      "imdbRating": "7.8"
     }
   ]
 }
