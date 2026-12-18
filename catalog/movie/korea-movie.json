@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt0126838",
+      "type": "movie",
+      "name": "Cá màu xanh lục",
+      "poster": "https://phimimg.com/uploads/movies/20261218/green-fish-poster-2.webp",
+      "description": "Returning home and finding his town drastically changed, a former soldier falls in with gangsters.",
+      "releaseInfo": "1997",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt29927663",
+      "type": "movie",
+      "name": "Đại Hồng Thủy",
+      "poster": "https://phimimg.com/upload/vod/20251220-1/aa015742d7890f5bf4fc3af9e1bb59f4.jpg",
+      "description": "Đây có thể là ngày cuối cùng của Trái Đất và cuộc vật lộn sinh tử trong một căn hộ ngập nước nhanh chóng trở thành hi vọng sống sót duy nhất của nhân loại.",
+      "releaseInfo": "2025",
+      "imdbRating": "5.4"
+    },
+    {
       "id": "tt39308490",
       "type": "movie",
       "name": "Tình Đầu Khó Nói",
@@ -52,7 +70,7 @@
       "poster": "https://phimimg.com/uploads/movies/20261205/tazza-the-song-of-beelzebub-poster-2.webp",
       "description": "Jang Taeyoung, who believes he has everything after building a successful online casino business, loses it all to his former best friend and namesake, Park Taeyoung. The two reunite on the international poker circuit for a high-stakes battle of revenge.",
       "releaseInfo": "2026",
-      "imdbRating": "5.7"
+      "imdbRating": "5.9"
     },
     {
       "id": "tt33514451",
@@ -878,23 +896,6 @@
       "description": "Cho Nam Bong và Lee Mae Ja là cặp vợ chồng già bên nhau 45 năm và cùng mắc căn bệnh mất trí nhớ. Tuy nhiên, khi ký ức dần mất đi, tình yêu và ước mơ từng bị bỏ quên của họ lại dần nhen nhóm lại.",
       "releaseInfo": "2019",
       "imdbRating": "6.8"
-    },
-    {
-      "id": "tt38954189",
-      "type": "movie",
-      "name": "Chợ Đen Thời Tận Thế",
-      "poster": "https://phimimg.com/upload/vod/20260402-1/731e2598c87f4a7ff8220b94f0757afe.jpg",
-      "description": "Sau đại địa chấn xóa sổ thế giới, Seoul trở thành đống đổ nát, tòa chung cư duy nhất còn sót lại có thể sinh tồn đã biến thành \"chợ đen\"- nơi mạng đổi mạng và niềm tin lại là món đồ xa xỉ bậc nhất.",
-      "releaseInfo": "2025",
-      "imdbRating": "5.3"
-    },
-    {
-      "id": "tt39578533",
-      "type": "movie",
-      "name": "BTS: SỰ TRỞ LẠI",
-      "poster": "https://phimimg.com/upload/vod/20260322-1/e408239112e024541eec7219f669d449.jpg",
-      "description": "Chương trình \"BTS THE COMEBACK LIVE | ARIRANG\" là sự kiện trình diễn trực tiếp độc quyền trên Netflix, đánh dấu sự trở lại của BTS với đội hình đầy đủ.",
-      "releaseInfo": "2026"
     }
   ]
 }
