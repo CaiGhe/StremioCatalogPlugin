@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt11022284",
+      "type": "movie",
+      "name": "Phiêu Lưu Cùng Vật Lý Lượng Tử",
+      "poster": "https://phimimg.com/upload/vod/20260410-1/6806cb197e17e00e2ae7e47a1d9ef884.jpg",
+      "description": "Đánh liều mở hộp đêm hạng sang với mong muốn đổi đời, Lee Chan Woo lại vô tình bị kéo vào một vụ án nguy hiểm. Dưới sự săn đuổi của các thế lực, anh phải chiến đấu để sống sót và phơi bày sự thật.",
+      "releaseInfo": "2019",
+      "imdbRating": "5.8"
+    },
+    {
+      "id": "tt26730336",
+      "type": "movie",
+      "name": "Sự Thật Sau Giấc Ngủ",
+      "poster": "https://phimimg.com/upload/vod/20260409-1/054939b7aab94b8d0076bd5dce622787.jpg",
+      "description": "Joon Seok và Deok Hee đã sống rất bình yên, cho đến khi chứng mất trí nhớ chọn lọc của cô hé lộ những điều kỳ lạ. Sau cái chết của Joon Seok, cô dần lần theo ký ức và phát hiện sự thật chấn động.",
+      "releaseInfo": "2024",
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt10713818",
+      "type": "movie",
+      "name": "Nhà Của Chúng Mình",
+      "poster": "https://phimimg.com/upload/vod/20260409-1/d30107a2d5e2cfac4f63ad2da82a02f1.jpg",
+      "description": "Vốn sống trong gia đình đầy sóng gió, Hana cùng hai cô bé nhỏ bước vào những chuyến phiêu lưu nơi bờ biển. Giờ đây, em mới biết đến sự ấm áp và bình yên mà mình chưa từng có.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.0"
+    },
+    {
       "id": "tt21190408",
       "type": "movie",
       "name": "Người Lạ Chung Nhà",
@@ -869,33 +896,6 @@
       "description": "Lấy bối vào cuối thời Goryeo, thời đại được trị vì bởi các thanh kiếm, Memories of the Sword là câu chuyện về ba vị kiếm khách. Yoo Baek (Lee Byung Hun), một con người ham muốn quyền lực. Wol So (Jeon Do Yeon), nữ kiếm khách mù có dung mạo của một nữ vương, luôn ra tay bảo vệ chính nghĩa và Hong Yi, cô gái ôm trong lòng mối thù phải trả. Mười tám năm trước, nhà vua đã có một giấc mơ về sự phản bội của những thanh kiếm. Không thoát khỏi định mệnh, ba vị kiếm khách tài danh với những lý tưởng riêng đã gặp nhau.",
       "releaseInfo": "2015",
       "imdbRating": "6.3"
-    },
-    {
-      "id": "tt2195490",
-      "type": "movie",
-      "name": "Người Hàng Xóm Bí Ẩn (Kẻ Sát Nhân)",
-      "poster": "https://phimimg.com/upload/vod/20250808-1/2c15b02e24b97e973060bbef4b709006.jpg",
-      "description": "Mang trong mình tội lỗi khi không cứu được con riêng của chồng khỏi kẻ giết người, Gyung Hee cố dốc sức để bắt hung thủ. Và cô bé Yeo Seon lại thành mục tiêu tiếp theo của tên sát nhân đó.",
-      "releaseInfo": "2012",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt33048542",
-      "type": "movie",
-      "name": "Điểm Hẹn Tử Thần",
-      "poster": "https://phimimg.com/upload/vod/20250808-1/c0c421cd5ffb36f45b6daa431b96af87.jpg",
-      "description": "Bốn đạo diễn - bốn câu chuyện nghẹt thở đen tối, chẳng thể đoán trước. Những cuộc gặp xa lạ lại đủ thay đổi số phận của một gã đàn ông, một nữ bartender, ba tên tội phạm và hai sát thủ.",
-      "releaseInfo": "2024",
-      "imdbRating": "5.5"
-    },
-    {
-      "id": "tt5729348",
-      "type": "movie",
-      "name": "Ký Ức Của Kẻ Sát Nhân",
-      "poster": "https://phimimg.com/upload/vod/20250804-1/1e301b550c98320e34d2058998d6c2a3.jpg",
-      "description": "Che giấu quá khứ giết người của chính mình, người đàn ông mắc bệnh Alzheimer phải bảo vệ con gái mình khỏi tên bạn trai vì nghi ngờ hắn cũng là sát nhân hàng loạt.",
-      "releaseInfo": "2017",
-      "imdbRating": "7.2"
     }
   ]
 }
