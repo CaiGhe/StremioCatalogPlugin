@@ -41,7 +41,7 @@
       "type": "movie",
       "name": "Chainsaw Man - The Movie: Chương Reze",
       "poster": "https://image.tmdb.org/t/p/w500/kywH6s7qTa64i0drx3pNvpQufWR.jpg",
-      "description": "Tiếp nối series anime chuyển thể đình đám, Chainsaw Man lần đầu tiên oanh tạc màn ảnh rộng trong một cuộc phiêu lưu hoành tráng, ngập tràn các phân cảnh hành động. Ở phần trước, ta đã biết Denji từng làm Thợ Săn Quỷ cho yakuza để trả món nợ của cha mẹ nhưng bị họ phản bội và trừ khử. Trong khoảnh khắc hấp hối, chú chó quỷ cưa máy Pochita (người bạn đồng hành trung thành của Denji) đã đưa ra một khế ước, cứu sống cậu và hợp thể cùng cậu. Từ đó, một Quỷ Cưa bất khả chiến bại ra đời. Giờ đây ở Chainsaw Man – The Movie: Chương Reze, trong cuộc chiến tàn khốc giữa quỷ dữ, thợ săn quỷ và những kẻ thù trong bóng tối, một cô gái bí ẩn tên Reze xuất hiện trong thế giới của Denji. Denji buộc phải đối mặt với trận chiến sinh tử khốc liệt nhất của mình, một trận chiến được tiếp sức bởi tình yêu trong một thế giới nơi mọi người phải sinh tồn mà không biết bất kỳ luật lệ nào.",
+      "description": "Denji là cậu thiếu niên mang trái tim của quỷ, đã trở thành \"Chainsaw Man\" và làm thợ săn quỷ trong Đội Đặc nhiệm số 4 thuộc Sở Trị An. Đang lâng lâng sau buổi hẹn hò với Makima, người trong mộng của mình, Denji phải tìm chỗ trú giữa cơn mưa bất chợt và tình cờ gặp Reze, một cô gái làm việc ở quán cà phê gần đó. Cô mỉm cười dịu dàng với cậu, và cả hai nhanh chóng trở nên thân thiết. Từ cuộc gặp gỡ ấy, cuộc sống thường ngày của Denji bắt đầu thay đổi...",
       "releaseInfo": "2025",
       "imdbRating": "8.3"
     },
@@ -100,15 +100,6 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt5323662",
-      "type": "movie",
-      "name": "Dáng Hình Thanh Âm",
-      "poster": "https://image.tmdb.org/t/p/w500/aqri8up06zMaCn0oyYcZporiwj3.jpg",
-      "description": "Nishimiya Shouko, một cô bé bị điếc từ nhỏ, đã chuyển trường vào lớp của cậu bé Ishida Shouya. Để thỏa mãn sự tò mò của mình, cậu bé Shouya đã khơi mào trò bắt nạt Shouko vì tật khiếm thính. Trong một lần bắt nạt quá đà, Shouko đã bị chảy máu tai, và sau đó cô bé phải tiếp tục chuyển trường. Shouya, thay cho Shouko, bị cả lớp tẩy chay và bắt nạt. Mãi cho tới khi bước vào cao trung, Shouya, bị hành hạ và ân hận bởi những gì mình đã làm trong quá khứ, quyết định rằng cậu phải gặp lại Shouko một lần nữa. Shouya muốn bù đắp lại những tổn thương mà cậu đã gây ra cho Shouko và thực lòng muốn làm bạn với cô bé.",
-      "releaseInfo": "2016",
-      "imdbRating": "8.2"
-    },
-    {
       "id": "tt0094625",
       "type": "movie",
       "name": "Chúa Tể Akira",
@@ -118,22 +109,13 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt0169858",
+      "id": "tt5323662",
       "type": "movie",
-      "name": "新世紀エヴァンゲリオン劇場版 Air／まごころを、君に",
-      "poster": "https://image.tmdb.org/t/p/w500/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg",
-      "description": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
-      "releaseInfo": "1997",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt38201958",
-      "type": "movie",
-      "name": "Doraemon: Nobita và Lâu Đài Dưới Đáy Biển",
-      "poster": "https://image.tmdb.org/t/p/w500/68GLX3MVuwd2gNQSOnjSKEU3LpF.jpg",
-      "description": "Nobita và bạn bè tìm thấy một lâu đài bí mật dưới đáy biển đầy ắp bí ẩn và kho báu. Với những bảo bối công nghệ cao của Doraemon, họ lao vào chuyến phiêu lưu đại dương hòa quyện hài hước, tinh thần đồng đội và trí tưởng tượng trong một thế giới thủy cung ngoạn mục.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
+      "name": "Dáng hình thanh âm",
+      "poster": "https://image.tmdb.org/t/p/w500/aqri8up06zMaCn0oyYcZporiwj3.jpg",
+      "description": "Ishida Shoya là một cậu bé ghét sự nhàm chán hơn bất cứ điều gì. Hồi tiểu học, vốn nghịch ngợm và hay cầm đầu đám bạn, cậu nảy sinh sự tò mò hồn nhiên với cô bạn mới chuyển trường Nishimiya Shoko. Từ ngày cô bé đến, cậu có được những ngày tháng không còn nhàm chán. Thế nhưng, vì một biến cố giữa hai người, Shoya bị mọi người xung quanh cô lập. Năm năm trôi qua, cả hai đều đã là học sinh cấp ba ở hai nơi khác nhau. Kể từ biến cố ấy, Shoya luôn khép chặt lòng mình, nhưng nay cậu tìm đến gặp Shoko. Đây là câu chuyện về một cậu thiếu niên cố gắng chấp nhận cô gái ấy, những người xung quanh và cả chính mình.",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt0156887",
@@ -145,22 +127,22 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt0092067",
+      "id": "tt38201958",
       "type": "movie",
-      "name": "Laputa: Lâu Đài Trên Không",
-      "poster": "https://image.tmdb.org/t/p/w500/l15RDgdYu62b3xHDPOodlWdMCnz.jpg",
-      "description": "Bộ phim hoạt hình phiêu lưu cho trẻ em kể về cậu bé thợ mỏ và cô bé bí ẩn. Hai em khao khát tìm kiếm hòn đảo mất tích đã lâu mà mọi người đồn rằng có rất nhiều của cải.",
-      "releaseInfo": "1986",
-      "imdbRating": "8.0"
+      "name": "Doraemon: Nobita và Lâu Đài Dưới Đáy Biển",
+      "poster": "https://image.tmdb.org/t/p/w500/68GLX3MVuwd2gNQSOnjSKEU3LpF.jpg",
+      "description": "Nobita và bạn bè tìm thấy một lâu đài bí mật dưới đáy biển đầy ắp bí ẩn và kho báu. Với những bảo bối công nghệ cao của Doraemon, họ lao vào chuyến phiêu lưu đại dương hòa quyện hài hước, tinh thần đồng đội và trí tưởng tượng trong một thế giới thủy cung ngoạn mục.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
     },
     {
-      "id": "tt9426210",
+      "id": "tt11032374",
       "type": "movie",
-      "name": "Đứa Con Của Thời Tiết",
-      "poster": "https://image.tmdb.org/t/p/w500/3agCPmRZg0G9nS2Go0uzftE9gmr.jpg",
-      "description": "Mùa hè năm lớp 10, Hodaka bỏ nhà, rời hòn đảo xa để lên Tokyo. Nhưng chẳng bao lâu, cậu rơi vào cảnh túng thiếu. Sau những ngày cô độc, công việc cậu mãi mới tìm được lại là viết bài cho một tờ tạp chí có vẻ mờ ám chuyên về chuyện kỳ bí. Như báo trước tương lai của cậu, trời cứ đổ mưa hết ngày này qua ngày khác. Giữa lúc ấy, ở một góc nhỏ nơi đô thị đông đúc, Hodaka gặp một cô gái tên Hina. Vì hoàn cảnh riêng, chỉ có hai chị em sống cùng nhau, nhưng cô vẫn luôn lạc quan và mạnh mẽ. Hina có một năng lực kỳ lạ. \"Này, trời sắp nắng rồi đấy.\" Mưa dần tạnh, những dãy phố bắt đầu bừng sáng tuyệt đẹp. Đó là sức mạnh khiến bầu trời hửng nắng chỉ bằng lời cầu nguyện.",
-      "releaseInfo": "2019",
-      "imdbRating": "7.5"
+      "name": "Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận",
+      "poster": "https://image.tmdb.org/t/p/w500/2MJz10b6ItzpKm3vb95S3X5Vcna.jpg",
+      "description": "Trên đường điều tra sự mất tích của các Kiếm Sĩ thuộc Đội Diệt Quỷ, Tanjiro và các đồng đội cùng Viêm Trụ Rengoku rơi vào Huyết Quỷ Thuật ảo mộng của Quỷ Hạ Huyền Enmu. Cả bọn phải hiệp lực để bảo toàn tính mạng cho 200 hành khách trên chuyến tàu Vô Tận. Nhờ sự hi sinh của Viêm Trụ Rengoku, Quỷ Hạ Huyền đã bị đánh bại và mọi người được sống sót",
+      "releaseInfo": "2020",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt41293342",
@@ -181,6 +163,33 @@
       "imdbRating": "7.3"
     },
     {
+      "id": "tt0169858",
+      "type": "movie",
+      "name": "新世紀エヴァンゲリオン劇場版 Air／まごころを、君に",
+      "poster": "https://image.tmdb.org/t/p/w500/j6G24dqI4WgUtChhWjfnI4lnmiK.jpg",
+      "description": "SEELE orders an all-out attack on NERV, aiming to destroy the Evas before Gendo can advance his own plans for the Human Instrumentality Project. Shinji is pushed to the limits of his sanity as he is forced to decide the fate of humanity.",
+      "releaseInfo": "1997",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt9426210",
+      "type": "movie",
+      "name": "Đứa con của thời tiết",
+      "poster": "https://image.tmdb.org/t/p/w500/3agCPmRZg0G9nS2Go0uzftE9gmr.jpg",
+      "description": "\"Tôi đã muốn thử bước vào luồng sáng ấy.\" Mùa hè năm lớp 10, Hodaka bỏ nhà, rời hòn đảo xa xôi để lên Tokyo. Nhưng chẳng bao lâu, cuộc sống của cậu đã rơi vào cảnh túng quẫn. Sau những ngày tháng cô đơn, công việc cậu mãi mới tìm được lại là viết bài cho một tờ tạp chí huyền bí có phần đáng ngờ. Trời cứ mưa không ngớt ngày này qua ngày khác, như ngầm báo trước tương lai của cậu. Giữa lúc ấy, ở một góc nhỏ của thành phố đông đúc, Hodaka gặp Hina, cô gái tuy có hoàn cảnh riêng nhưng vẫn cùng cậu em trai sống thật vui tươi và mạnh mẽ. Cô có một năng lực kỳ lạ. \"Này, trời sắp nắng rồi đấy.\" Từng chút một, mưa dần tạnh, phố xá bắt đầu sáng bừng lên thật đẹp. Đó là sức mạnh khiến bầu trời quang đãng trở lại chỉ bằng lời cầu nguyện.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0092067",
+      "type": "movie",
+      "name": "Laputa: Lâu Đài Trên Không",
+      "poster": "https://image.tmdb.org/t/p/w500/l15RDgdYu62b3xHDPOodlWdMCnz.jpg",
+      "description": "Bộ phim hoạt hình phiêu lưu cho trẻ em kể về cậu bé thợ mỏ và cô bé bí ẩn. Hai em khao khát tìm kiếm hòn đảo mất tích đã lâu mà mọi người đồn rằng có rất nhiều của cải.",
+      "releaseInfo": "1986",
+      "imdbRating": "8.0"
+    },
+    {
       "id": "tt0876563",
       "type": "movie",
       "name": "Cô Bé Ponyo",
@@ -188,15 +197,6 @@
       "description": "Cậu bé năm tuổi Sosuke làm bạn với Ponyo – cô công chúa cá vàng tha thiết muốn trở thành con người.",
       "releaseInfo": "2008",
       "imdbRating": "7.6"
-    },
-    {
-      "id": "tt11032374",
-      "type": "movie",
-      "name": "Thanh Gươm Diệt Quỷ: Chuyến Tàu Vô Tận",
-      "poster": "https://image.tmdb.org/t/p/w500/2MJz10b6ItzpKm3vb95S3X5Vcna.jpg",
-      "description": "Trên đường điều tra sự mất tích của các Kiếm Sĩ thuộc Đội Diệt Quỷ, Tanjiro và các đồng đội cùng Viêm Trụ Rengoku rơi vào Huyết Quỷ Thuật ảo mộng của Quỷ Hạ Huyền Enmu. Cả bọn phải hiệp lực để bảo toàn tính mạng cho 200 hành khách trên chuyến tàu Vô Tận. Nhờ sự hi sinh của Viêm Trụ Rengoku, Quỷ Hạ Huyền đã bị đánh bại và mọi người được sống sót",
-      "releaseInfo": "2020",
-      "imdbRating": "8.2"
     },
     {
       "id": "tt39123115",
@@ -208,15 +208,6 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt0851578",
-      "type": "movie",
-      "name": "Kẻ Trộm Giấc Mơ",
-      "poster": "https://image.tmdb.org/t/p/w500/a7r2jDONMLbwuKjLjjq03Q1n0zr.jpg",
-      "description": "Tiến sĩ Atsuko Chiba làm việc như một nhà khoa học vào ban ngày và với mật danh \"Paprika\", là một thám tử giấc mơ vào ban đêm. Atsuko và các đồng nghiệp của cô đang làm việc trên một thiết bị có tên là DC Mini, nhằm mục đích giúp đỡ những bệnh nhân tâm thần, nhưng khi vào tay kẻ xấu, nó có thể phá hủy tâm trí của mọi người. Khi một mẫu thử nghiệm bị đánh cắp, Atsuko / Paprika bắt đầu hoạt động để phục hồi nó trước khi thiệt hại xảy ra.",
-      "releaseInfo": "2006",
-      "imdbRating": "7.7"
-    },
-    {
       "id": "tt0113568",
       "type": "movie",
       "name": "Vỏ Bọc Ma",
@@ -226,22 +217,13 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt1568921",
+      "id": "tt31711040",
       "type": "movie",
-      "name": "Thế Giới Bí Mật Của Arrietty",
-      "poster": "https://image.tmdb.org/t/p/w500/dLQKL4jQN8jA11RgLVebZAVHVWF.jpg",
-      "description": "Khi \"người vay mượn\" nhỏ bé tên Arrietty kết bạn với cậu nhóc to lớn hơn cô gấp nhiều lần, cô cũng phải bảo vệ gia đình mình trước những người khổng lồ cao chót vót.",
-      "releaseInfo": "2010",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0104652",
-      "type": "movie",
-      "name": "Chú Heo Màu Đỏ",
-      "poster": "https://image.tmdb.org/t/p/w500/kIB9M1smkCSQ12he2cMlwe0meft.jpg",
-      "description": "Không tặc hoành hành khắp vùng biển Adriatic và chỉ có tay phi công người Ý này mới đủ can trường để đương đầu với chúng. Có điều, ông ta là phi công nửa người nửa heo.",
-      "releaseInfo": "1992",
-      "imdbRating": "7.7"
+      "name": "Look Back: Liệu ta có dám nhìn lại?",
+      "poster": "https://image.tmdb.org/t/p/w500/rgalULTP8ksPrcZbC0SxG5N81zT.jpg",
+      "description": "Fujino là cô bé lớp 4 thường vẽ truyện tranh bốn ô cho báo trường, luôn tự tin vào khả năng của mình khi được bạn bè khen ngợi. Một ngày nọ, thầy giáo nhờ em nhường lại một góc trên báo cho Kyomoto, cô bạn cùng khối sống khép kín, không bao giờ đến lớp. Thấy nét vẽ của Kyomoto vượt xa mình, Fujino sinh lòng ganh tị rồi lao vào luyện tập không ngừng. Dù tính cách trái ngược, niềm say mê vẽ manga vẫn dần gắn kết cả hai thành đôi bạn cùng sáng tác, cho đến khi một biến cố bất ngờ ập đến và phá vỡ tất cả.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8"
     },
     {
       "id": "tt38872297",
@@ -253,6 +235,24 @@
       "imdbRating": "7.1"
     },
     {
+      "id": "tt0851578",
+      "type": "movie",
+      "name": "Kẻ Trộm Giấc Mơ",
+      "poster": "https://image.tmdb.org/t/p/w500/a7r2jDONMLbwuKjLjjq03Q1n0zr.jpg",
+      "description": "Tiến sĩ Atsuko Chiba làm việc như một nhà khoa học vào ban ngày và với mật danh \"Paprika\", là một thám tử giấc mơ vào ban đêm. Atsuko và các đồng nghiệp của cô đang làm việc trên một thiết bị có tên là DC Mini, nhằm mục đích giúp đỡ những bệnh nhân tâm thần, nhưng khi vào tay kẻ xấu, nó có thể phá hủy tâm trí của mọi người. Khi một mẫu thử nghiệm bị đánh cắp, Atsuko / Paprika bắt đầu hoạt động để phục hồi nó trước khi thiệt hại xảy ra.",
+      "releaseInfo": "2006",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0104652",
+      "type": "movie",
+      "name": "Chú Heo Màu Đỏ",
+      "poster": "https://image.tmdb.org/t/p/w500/kIB9M1smkCSQ12he2cMlwe0meft.jpg",
+      "description": "Không tặc hoành hành khắp vùng biển Adriatic và chỉ có tay phi công người Ý này mới đủ can trường để đương đầu với chúng. Có điều, ông ta là phi công nửa người nửa heo.",
+      "releaseInfo": "1992",
+      "imdbRating": "7.7"
+    },
+    {
       "id": "tt16428256",
       "type": "movie",
       "name": "Khóa Chặt Cửa Nào Suzume",
@@ -260,69 +260,6 @@
       "description": "Câu chuyện bắt đầu khi Suzume vô tình gặp chàng trai Souta đến thị trấn nơi cô sinh sống với mục đích tìm kiếm \"một cánh cửa\". Để bảo vệ Nhật Bản khỏi thảm họa, những cánh cửa rải rác khắp nơi phải được đóng lại, và bất ngờ thay Suzume cũng có khả năng đóng cửa đặc biệt này. Từ đó cả hai cùng nhau thực hiện sự mệnh \"khóa chặt cửa\"!",
       "releaseInfo": "2022",
       "imdbRating": "7.6"
-    },
-    {
-      "id": "tt31711040",
-      "type": "movie",
-      "name": "Look Back: Liệu Ta Có Dám Nhìn Lại?",
-      "poster": "https://image.tmdb.org/t/p/w500/rgalULTP8ksPrcZbC0SxG5N81zT.jpg",
-      "description": "Fujino là cô bé lớp 4 thường vẽ truyện tranh bốn ô cho báo trường, luôn tự tin vào khả năng của mình khi được bạn bè khen ngợi. Một ngày nọ, thầy giáo nhờ em nhường lại một góc trên báo cho Kyomoto, cô bạn cùng khối sống khép kín, không bao giờ đến lớp. Thấy nét vẽ của Kyomoto vượt xa mình, Fujino sinh lòng ganh tị rồi lao vào luyện tập không ngừng. Dù tính cách trái ngược, niềm say mê vẽ manga vẫn dần gắn kết cả hai thành đôi bạn cùng sáng tác, cho đến khi một biến cố bất ngờ ập đến và phá vỡ tất cả.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt39110207",
-      "type": "movie",
-      "name": "Dược Sư Tự Sự: Kho Báu Của Hoàng Hậu Đã Khuất",
-      "poster": "https://image.tmdb.org/t/p/w500/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
-      "description": "Bức màn mở ra một bí ẩn mới xoay quanh kho báu bí mật được giấu trong một thành phố trên mặt nước. Hoàng đế giao cho Jinshi một mệnh lệnh: thực hiện di nguyện cuối cùng của một phi tần đã qua đời năm năm trước — đưa nàng trở về quê hương. Để đưa nàng về với gia đình, Jinshi kiểm tra hài cốt và phát hiện chúng còn nguyên vẹn đến lạ thường, nàng vẫn xinh đẹp như thể còn đang sống. Để giải mã bí ẩn về hài cốt, Jinshi kéo Maomao cùng lên đường đến Binan-shu, tỉnh phía nam do gia tộc Bi cai quản. Họ đến một thành phố sầm uất trên mặt nước. Maomao háo hức trước những dược liệu chưa từng thấy, nhưng không khí nơi đây căng thẳng tột độ khi bọn cướp biển đang ráo riết truy lùng kho báu mà thủ lĩnh quá cố của chúng đã giấu đi. Vào ngày tang lễ của phi tần, một biến cố lớn xảy ra, kéo theo chuỗi sự kiện không ai lường trước được.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt0930902",
-      "type": "movie",
-      "name": "地下幻燈劇画 少女椿",
-      "poster": "https://image.tmdb.org/t/p/w500/iv3TU7RAuWnMwhsYd7eaAIJ3NuO.jpg",
-      "description": "After losing her parents, young flower selling Midori is put up by a fairground group. She is abused and forced to slavery, until the arrival of an enigmatic magician of short stature, who gives her hope for a better future.",
-      "releaseInfo": "1992",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt14331144",
-      "type": "movie",
-      "name": "Chú Thuật Hồi Chiến 0",
-      "poster": "https://image.tmdb.org/t/p/w500/23oJaeBh0FDk2mQ2P240PU9Xxfh.jpg",
-      "description": "Học sinh trung học nhút nhát Yuta Okkotsu mang lời nguyền từ người bạn thơ ấu Rika, nay đã trở thành một chú linh bám theo cậu không rời; tình cảnh của Yuta thu hút sự chú ý của thầy Satoru Gojo tại Trường Chuyên Chú thuật, người thuyết phục cậu nhập học để học cách đối đầu với lời nguyền.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0104740",
-      "type": "movie",
-      "name": "NEMO/ニモ",
-      "poster": "https://image.tmdb.org/t/p/w500/uVyqRtRaIGrHJvfxImrHHFaQNxM.jpg",
-      "description": "A little boy whose dreams transcend reality is sucked into his own fantasy, which is everything he has dreamed of, until he unleashes an old secret that may not only destroy this perfect dream world but reality itself.",
-      "releaseInfo": "1989",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt0275277",
-      "type": "movie",
-      "name": "Cánh Cổng Thiên Đàng",
-      "poster": "https://image.tmdb.org/t/p/w500/34H5bsNc0EPILVr49TfOYXj50qV.jpg",
-      "description": "Đó là năm 2071. Sau một vụ đánh bom khủng bố, một loại virus chết người được phát tán trên sao Hỏa và chính phủ đã ban hành một khoản tiền thưởng lớn nhất trong lịch sử, để bắt giữ bất cứ kẻ nào đứng sau nó. Nhóm thợ săn tiền thưởng của tàu vũ trụ Bebop; Spike, Faye, Jet và Ed, tiếp nhận vụ việc với hy vọng kiếm được tiền thưởng. Tuy nhiên, bí ẩn xung quanh người đàn ông chịu trách nhiệm, Vincent, đi sâu hơn những gì họ tưởng tượng, và họ không phải là những người duy nhất săn lùng anh ta.",
-      "releaseInfo": "2001",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0113824",
-      "type": "movie",
-      "name": "Lời Thì Thầm Của Trái Tim",
-      "poster": "https://image.tmdb.org/t/p/w500/aW5oFWGcWA2cInbrkipCbuYu9Na.jpg",
-      "description": "Phát hiện mọi cuốn sách cô mượn từ thư viện đều được mượn bởi cùng một người trước đó, nữ sinh Shizuku tìm cách gặp cậu bạn ấy và theo đuổi giấc mơ của mình.",
-      "releaseInfo": "1995",
-      "imdbRating": "7.8"
     },
     {
       "id": "tt30476486",
@@ -334,147 +271,31 @@
       "imdbRating": "7.8"
     },
     {
-      "id": "tt0291350",
+      "id": "tt1568921",
       "type": "movie",
-      "name": "Vai Diễn Ngàn Năm",
-      "poster": "https://image.tmdb.org/t/p/w500/khBMQwX8IugUo3qPHgo8bnH4lfi.jpg",
-      "description": "Một đạo diễn phim tìm đến phỏng vấn một nữ diễn viên điện ảnh nổi tiếng nhưng đã rút khỏi màn ảnh từ lâu. Ông đến không chỉ để phỏng vấn bà mà còn để trao trả lại cho bà thứ kỉ vật mà bà đã đánh mất từ rất lâu. Vật đó đã gợi lại cho bà nhiều kỉ niệm. Xuyên suốt bộ phim là việc tường thuật lại cuộc đời từ lúc bắt đầu sự nghiệp điện ảnh của bà cho đến khi giã từ sự nghiệp và cũng là một rượt đuổi không ngừng hình bóng mơ hồ của người đàn ông mà bà từng gặp.",
-      "releaseInfo": "2002",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt7339826",
-      "type": "movie",
-      "name": "Chờ Ngày Lời Hứa Nở Hoa",
-      "poster": "https://image.tmdb.org/t/p/w500/hL3NqRE2ccR4Y2sYSJTrmalRjrz.jpg",
-      "description": "Có một chủng người nọ tên là Iorph, họ sống tách biệt với thế giới con người, dành cả đời mình dệt một loại vải gọi là Hibiol. Trải qua hàng trăm năm, họ vẫn giữ được nét trẻ trung xinh đẹp như tuổi đôi mươi, cũng chính vì vậy mà người ta gọi họ là gia tộc bất tử.  Maquia, một cô bé người Iorph mồ côi sống cùng bạn bè ở một ốc đảo nọ, thế nhưng cô bé vẫn cảm thấy rất cô đơn. Không lâu sau, cuộc sống yên bình của người Iorph bỗng chốc tan vỡ bởi quân xâm lượt Mezarte, chúng đến để tìm kiếm căn nguyên sự bất tử của người Iorph.  May mắn trốn thoát được nhưng lại mất tất cả, giờ chỉ còn hai bàn tay trắng, Maquia lang thang trong một cánh rừng nọ, cô bé bắt gặp một đứa trẻ mồ côi giống như mình. Cùng với những người bạn mới, Maquia đã nuôi dạy đứa trẻ, Ariel, câu chuyện cũng từ đây mà bắt đầu… một câu chuyện về 2 con người cô độc tìm được nhau giữa cơn loạn lạc khốn cùng…",
-      "releaseInfo": "2018",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt2458948",
-      "type": "movie",
-      "name": "Đặc Vụ Không Gian: Ngày Xửa Ngày Xưa x 3",
-      "poster": "https://image.tmdb.org/t/p/w500/9SEC0mVIbCPLsWmFqasZq0WNi33.jpg",
-      "description": "Sau nỗ lực thất bại của NERV trong việc lấy lại Ngọn giáo Longinus và thực hiện Dự án Công cụ Con người, sự hủy diệt do Tác động lần thứ tư gây ra phần lớn đã được ngăn chặn. Trong tình trạng hỗn loạn, Shinji Ikari, Asuka Langley Shikinami và Rei Ayanami đến Làng 3 một khu định cư của những người sống sót thoát khỏi sự tàn phá của Trái đất. Ở đó, Shinji dần đối mặt với quá khứ của mình, phát triển một cuộc sống hoàn toàn khác so với những ngày còn là phi công của Evangelion.  Trong khi đó, NERV chuẩn bị để tiếp tục Dự án Công cụ bằng một Tác động mới. Khi chiến hạm trên không chính của WILLE đến làng, Shinji quyết định lên tàu, tin rằng anh ấy có thể giúp đỡ bằng cách lái một Evangelion. Khi những bí mật mới được khám phá và trận chiến giữa WILLE và NERV đến gần, tương lai của Trái đất bị treo lơ lửng. Shinji có thể cứu nhân loại và phần còn lại của thế giới lần cuối không?",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt14523706",
-      "type": "movie",
-      "name": "Ma Pháp Thiếu Nữ Madoka Magica: Walpurgisnacht Trỗi Dậy",
-      "poster": "https://image.tmdb.org/t/p/w500/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
-      "description": "Sau các sự kiện của Rebellion, thế giới dường như đang ở trạng thái cân bằng — nhưng sự bình yên đó rất mong manh. Khi một mối đe dọa mới liên quan đến Walpurgisnacht xuất hiện, Homura Akemi buộc phải đối mặt với hậu quả của những lựa chọn của mình và tự hỏi bản thân sẵn sàng đi xa đến đâu để bảo vệ Madoka.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt0923811",
-      "type": "movie",
-      "name": "Đặc Vụ Không Gian: Không Đơn Độc",
-      "poster": "https://image.tmdb.org/t/p/w500/pETU4GurpeEjBOM8oytMH0yNBHx.jpg",
-      "description": "Bộ phim xoay quanh cuộc chiến chống lại sự xâm lược của sinh vật khổng lồ \"Angel\". Chuyện bắt đầu vào năm 2015, khi thế giới đã bị phá hủy bởi một sinh vật gọi là Adam, lúc này Ikari Shinji đến một thành phố và đã gặp một Angel đang phá hủy nó. Shinji đã được một cô gái trong tổ chức đưa xuống nơi đang chế tạo một robot có tên \"Eva\" để chiến đấu chống lại Angel...",
-      "releaseInfo": "2007",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0079833",
-      "type": "movie",
-      "name": "Lupin Đệ Tam: Lâu Đài Cagliostro",
-      "poster": "https://image.tmdb.org/t/p/w500/49FVfVhrRzGongeNcwoL5Xj1NLl.jpg",
-      "description": "Anime dài màn ảnh rộng đầu tiên thực sự có ấn tượng của đạo diễn Hayao Miyazaki. Phim kể về chuyến phiêu lưu đến vương quốc Cagliostro nhỏ bé của nhóm găng Lupin, Jigen và Goemon tìm kiếm nguồn gốc của Bạc Đầu Dê, loại tiền giả huyền thoại. ồng vào là 1 cuộc chạy trốn của công chúa Clarisse và những bí mật khủng khiếp bên trong toà lâu đài xinh đẹp thơ mộng. Phim được xem là hay nhất trong serie Lupin 3, với đầy đủ tình tiết vui nhộn và các màn rượt đuổi tiêu biểu của serie. Hài hước lành mạnh và mang cảm xúc tích cực cho người xem.",
-      "releaseInfo": "1979",
+      "name": "Thế Giới Bí Mật Của Arrietty",
+      "poster": "https://image.tmdb.org/t/p/w500/dLQKL4jQN8jA11RgLVebZAVHVWF.jpg",
+      "description": "Khi \"người vay mượn\" nhỏ bé tên Arrietty kết bạn với cậu nhóc to lớn hơn cô gấp nhiều lần, cô cũng phải bảo vệ gia đình mình trước những người khổng lồ cao chót vót.",
+      "releaseInfo": "2010",
       "imdbRating": "7.6"
     },
     {
-      "id": "tt2576852",
+      "id": "tt14331144",
       "type": "movie",
-      "name": "Chuyện Nàng Công Chúa Kaguya",
-      "poster": "https://image.tmdb.org/t/p/w500/5EM4TE9wlLfvA9yQaQZdKR5RwrR.jpg",
-      "description": "Câu chuyện bắt đầu khi một ông lão đốn tre (do Takeo Chii lồng tiếng) tìm thấy một cô bé tí hon lấp lánh bên trong một thân cây tre phát sáng. Tin rằng đây là một món quà từ trời, ông và vợ (do Nobuko Miyamoto lồng tiếng) quyết định nuôi dưỡng cô bé, đặt tên là Kaguya. Kaguya lớn lên nhanh chóng một cách phi thường, trở thành một thiếu nữ xinh đẹp tuyệt trần với vẻ duyên dáng tự nhiên.",
-      "releaseInfo": "2013",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt2013293",
-      "type": "movie",
-      "name": "Gió Vẫn Thổi",
-      "poster": "https://image.tmdb.org/t/p/w500/b6DNmz3sZCPv18s2uzvpmFFvMS8.jpg",
-      "description": "Nhà làm phim hoạt hình Miyazaki Hayao dệt lên câu chuyện kéo dài nhiều thập kỉ lấy cảm hứng từ cuộc đời Horikoshi Jirô – cha đẻ của máy bay chiến đấu Zero ở Thế chiến II.",
-      "releaseInfo": "2013",
+      "name": "Chú Thuật Hồi Chiến 0",
+      "poster": "https://image.tmdb.org/t/p/w500/23oJaeBh0FDk2mQ2P240PU9Xxfh.jpg",
+      "description": "Học sinh trung học nhút nhát Yuta Okkotsu mang lời nguyền từ người bạn thơ ấu Rika, nay đã trở thành một chú linh bám theo cậu không rời; tình cảnh của Yuta thu hút sự chú ý của thầy Satoru Gojo tại Trường Chuyên Chú thuật, người thuyết phục cậu nhập học để học cách đối đầu với lời nguyền.",
+      "releaseInfo": "2021",
       "imdbRating": "7.8"
     },
     {
-      "id": "tt35636950",
+      "id": "tt0275277",
       "type": "movie",
-      "name": "Kaiju No.8: Nhiệm Vụ Trinh Sát",
-      "poster": "https://image.tmdb.org/t/p/w500/qp0EuVdQZzb3lBf7acnr5wIOATx.jpg",
-      "description": "Kaiju No.8: Nhiệm Vụ Trinh Sát là một phần ngoại truyện của bộ manga Kaiju No.8 (Kaijuu 8-gou). Câu chuyện tập trung vào Kafka Hibino, người có khả năng biến hình thành quái vật (Kaiju) và phải giữ bí mật về năng lực này khi gia nhập Lực lượng Phòng vệ Nhật Bản, một tổ chức chuyên tiêu diệt quái vật. Nhiệm vụ của anh là vừa chiến đấu với quái vật, vừa che giấu thân phận thực sự của mình.",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8"
-    },
-    {
-      "id": "tt0347618",
-      "type": "movie",
-      "name": "Loài Mèo Trả Ơn",
-      "poster": "https://image.tmdb.org/t/p/w500/mFwLe3X6CvSxYFuWtijh6frTakM.jpg",
-      "description": "Haru, một nữ sinh buồn chán với thói quen bình thường của mình, đã cứu mạng một con mèo khác thường và đột nhiên thế giới của cô bị biến đổi ngoài những gì cô từng tưởng tượng. Vua Mèo thưởng cho hành động tốt của cô bằng một loạt quà, trong đó có một màn cầu hôn vô cùng sốc với con trai mình! Haru bắt đầu một cuộc hành trình bất ngờ đến Vương quốc Mèo, nơi đôi mắt của cô được mở ra với một thế giới hoàn toàn khác.",
-      "releaseInfo": "2002",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt0190641",
-      "type": "movie",
-      "name": "Pokémon: Mewtwo phục thù",
-      "poster": "https://image.tmdb.org/t/p/w500/6O3JGxQanmT6CgpaEUehQ9Aht5I.jpg",
-      "description": "Được tạo ra từ phòng thí nghiệm bởi DNA của Pokémon huyền ảo Mew, Mewtwo thức tỉnh với một nỗi căm phẫn tột cùng đối với loài người khi nhận ra mình chỉ là một sản phẩm thí nghiệm bị lợi dụng. Sau khi tiêu diệt toàn bộ hòn đảo nơi mình sinh ra, Mewtwo gửi thư mời đến những nhà huấn luyện xuất sắc nhất – trong đó có Satoshi – đến hòn đảo New Island để chứng kiến một cuộc phán xét.",
-      "releaseInfo": "1998",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt0110008",
-      "type": "movie",
-      "name": "Cuộc Chiến Gấu Trúc",
-      "poster": "https://image.tmdb.org/t/p/w500/gyoJmFf24MOUc4TTu97sd0cHIQF.jpg",
-      "description": "Bị đẩy khỏi khu rừng bởi sự phát triển của con người, gấu mèo hoang dã tại đồi Tama chống trả bằng năng lực thay đổi hình dạng — nếu biết sử dụng năng lực đó đúng cách.",
-      "releaseInfo": "1994",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt2140203",
-      "type": "movie",
-      "name": "Những Đứa Con Của Sói Ame và Yuki",
-      "poster": "https://image.tmdb.org/t/p/w500/vHMvBkr42Gh3OORcnmfCFfqJ1E.jpg",
-      "description": "Hai chị em Yuki và Ame có một bí mật. Hai cô cậu nhóc là ‘người sói’, chính xác hơn là ‘nửa người nửa sói’. Mẹ chúng – Hana đã gặp và yêu một anh chàng người sói. Cả gia đình họ có một cuộc sống bình dị lặng thầm nơi nơi đô thành, giữ kín những bí mật của mình. Bỗng một ngày, cha họ qua đời. Mẹ Hana quyết định mang Yuki và Ame về một làng quê, sống vui vầy cùng thiên nhiên.",
-      "releaseInfo": "2012",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt7236034",
-      "type": "movie",
-      "name": "Tớ Muốn Ăn Tụy Của Cậu",
-      "poster": "https://image.tmdb.org/t/p/w500/39pkEiGkK9LicLamZKUSeHuyKeW.jpg",
-      "description": "Cô ấy nói: \"Tớ muốn ăn tụy của cậu.\" Mùa xuân, vào tháng Tư khi hoa anh đào muộn vẫn còn nở. Một nam sinh cấp ba chỉ xưng \"tôi\", vốn không quan tâm đến ai và luôn đọc sách một mình, nhặt được một cuốn sách bỏ túi trong phòng chờ bệnh viện. Cuốn sách đề tựa viết tay \"Sống chung với bệnh tật\" ấy là nhật ký bí mật của Yamauchi Sakura, cô bạn cùng lớp vô tư và được mọi người yêu mến. Khi \"tôi\" đọc được nội dung bên trong, Sakura cho biết cô mắc bệnh về tuyến tụy và không còn sống được bao lâu nữa. Ngoài gia đình và bác sĩ, cô giấu kín chuyện này với tất cả mọi người, nên \"tôi\" trở thành người duy nhất cùng cô chia sẻ bí mật này. Trước khi ngày cuối cùng đến, Sakura vẫn cố giữ nếp sinh hoạt như trước, làm những điều mình muốn và tận hưởng cuộc sống hết mình. Bị cuốn theo những hành động tùy hứng của cô, lòng \"tôi\" dần thay đổi. Đó là ký ức mùa xuân của \"tôi\", cũng là ký ức cả đời của cô ấy.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt1260351",
-      "type": "movie",
-      "name": "Doraemon: Nobita và Chuyến Phiêu Lưu Vào Xứ Quỷ",
-      "poster": "https://image.tmdb.org/t/p/w500/u28DgFvkimcXPV1VQjX43pl92LR.jpg",
-      "description": "Câu chuyện được bắt đầu với giấc mơ về một thế giới phù thủy của Nôbita. Tuy được Đêkhi giải thích rõ ràng nhưng Nôbita vẫn không nguôi mơ mộng về một thế giới phép thuật. Cùng với đó là sự xuất hiện của hai pho tượng đá Nôbita và Đôrêmon một cách bí ẩn...",
-      "releaseInfo": "2007",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt39026173",
-      "type": "movie",
-      "name": "Chiikawa: Bí mật đảo người cá",
-      "poster": "https://image.tmdb.org/t/p/w500/e1wTUMAR39i3jhPH0UrE9SPOzF2.jpg",
-      "description": "Chiikawa và các bạn lên đường cho chuyến phiêu lưu mùa hè đầy kỳ thú đến hòn đảo bí ẩn được đồn là giấu bí mật nàng tiên cá đã thất lạc từ lâu. Khởi đầu là chuyến đi chơi vui vẻ, chuyến đi nhanh chóng trở thành hành trình ấm lòng đầy bất ngờ, hồi hộp nhẹ nhàng và những hỗn loạn đáng yêu. Với biển lấp lánh, truyền thuyết kỳ lạ và những cuộc gặp khó quên, bộ ba học được về lòng dũng cảm, tình bạn và phép màu ẩn trong những khoảnh khắc nhỏ.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4"
+      "name": "Cánh Cổng Thiên Đàng",
+      "poster": "https://image.tmdb.org/t/p/w500/34H5bsNc0EPILVr49TfOYXj50qV.jpg",
+      "description": "Đó là năm 2071. Sau một vụ đánh bom khủng bố, một loại virus chết người được phát tán trên sao Hỏa và chính phủ đã ban hành một khoản tiền thưởng lớn nhất trong lịch sử, để bắt giữ bất cứ kẻ nào đứng sau nó. Nhóm thợ săn tiền thưởng của tàu vũ trụ Bebop; Spike, Faye, Jet và Ed, tiếp nhận vụ việc với hy vọng kiếm được tiền thưởng. Tuy nhiên, bí ẩn xung quanh người đàn ông chịu trách nhiệm, Vincent, đi sâu hơn những gì họ tưởng tượng, và họ không phải là những người duy nhất săn lùng anh ta.",
+      "releaseInfo": "2001",
+      "imdbRating": "7.8"
     },
     {
       "id": "tt9116358",
@@ -486,48 +307,155 @@
       "imdbRating": "7.0"
     },
     {
-      "id": "tt32600395",
+      "id": "tt0930902",
       "type": "movie",
-      "name": "100 mét",
-      "poster": "https://image.tmdb.org/t/p/w500/m0oONCMybASSS1ugOqJa9W9V6zm.jpg",
-      "description": "Một tài năng chạy nước rút chỉ dẫn cậu bạn học đầy quyết tâm nhưng thiếu kỹ năng, không hay biết rằng anh đang tạo ra một đối thủ sẽ thách thức mình trên đường chạy nhiều năm tới.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6"
+      "name": "地下幻燈劇画 少女椿",
+      "poster": "https://image.tmdb.org/t/p/w500/iv3TU7RAuWnMwhsYd7eaAIJ3NuO.jpg",
+      "description": "After losing her parents, young flower selling Midori is put up by a fairground group. She is abused and forced to slavery, until the arrival of an enigmatic magician of short stature, who gives her hope for a better future.",
+      "releaseInfo": "1992",
+      "imdbRating": "6.4"
     },
     {
-      "id": "tt0860906",
+      "id": "tt39110207",
       "type": "movie",
-      "name": "Đặc Vụ Không Gian: Không Lùi Bước",
-      "poster": "https://image.tmdb.org/t/p/w500/7VLYN2CfJpB6PrcuzDKKqdGSUi6.jpg",
-      "description": "Sau các đợt tấn công không dứt của Angel, NERV quyết định tiếp nhận thêm hai phi công mới đến hỗ trợ cho chiến dịch là Asuka Langley Shikinami, một cô bé mạnh mẽ đầy cá tính, và Makinami Mari Illustrous, một nữ phi công bí ẩn từng lập chiến công tiêu diệt hài cốt tái sinh của Angel thứ ba, Shamshel. Cùng với sự hỗ trợ của Asuka, công cuộc chống chọi các Angel trở nên nhẹ nhàng hơn và Ikari Shinji cũng đã bắt đầu quen dần với cuộc sống và mở lòng với mọi người. Để rồi một biến cố kinh hoàng xảy đến...",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9"
+      "name": "Dược Sư Tự Sự: Kho Báu Của Hoàng Hậu Đã Khuất",
+      "poster": "https://image.tmdb.org/t/p/w500/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg",
+      "description": "Bức màn mở ra một bí ẩn mới xoay quanh kho báu bí mật được giấu trong một thành phố trên mặt nước. Hoàng đế giao cho Jinshi một mệnh lệnh: thực hiện di nguyện cuối cùng của một phi tần đã qua đời năm năm trước — đưa nàng trở về quê hương. Để đưa nàng về với gia đình, Jinshi kiểm tra hài cốt và phát hiện chúng còn nguyên vẹn đến lạ thường, nàng vẫn xinh đẹp như thể còn đang sống. Để giải mã bí ẩn về hài cốt, Jinshi kéo Maomao cùng lên đường đến Binan-shu, tỉnh phía nam do gia tộc Bi cai quản. Họ đến một thành phố sầm uất trên mặt nước. Maomao háo hức trước những dược liệu chưa từng thấy, nhưng không khí nơi đây căng thẳng tột độ khi bọn cướp biển đang ráo riết truy lùng kho báu mà thủ lĩnh quá cố của chúng đã giấu đi. Vào ngày tang lễ của phi tần, một biến cố lớn xảy ra, kéo theo chuỗi sự kiện không ai lường trước được.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6"
     },
     {
-      "id": "tt1798188",
+      "id": "tt2458948",
       "type": "movie",
-      "name": "Ngọn Đồi Hoa Hồng Anh",
-      "poster": "https://image.tmdb.org/t/p/w500/4tw1Q0Hpvvac55jwz213DCI4LUQ.jpg",
-      "description": "Bộ phim lấy bối cảnh Nhật Bản những năm 1960, nói về một cô gái tên Matsuzaki Umi sống cùng với gia đình trên đỉnh một ngọn đồi ở sát biển, cây Ngu Mỹ Nhân mọc rất nhiều trên ngọn đồi này và hằng ngày cô thường kéo cờ hiệu trong sân nhà vốn là đỉnh của ngọn đồi đó, cha của cô đã mất tích trong chiến tranh và những lá cờ hiệu cô kéo lên hằng ngày là dấu hiệu để nếu cha cô trở về từ biển có thể nhận ra nhà của mình. Cô đã gặp một nam sinh cùng học trong ngôi trường trung học với mình người muốn giữ và sửa chữa lại ngôi trường cũ thay vì phá bỏ và xây ngôi trường mới. Cô cũng có tình cảm với anh ta nhưng sau đó họ đã phát hiện ra 2 người có chung huyết thống..",
-      "releaseInfo": "2011",
+      "name": "Đặc Vụ Không Gian: Ngày Xửa Ngày Xưa x 3",
+      "poster": "https://image.tmdb.org/t/p/w500/9SEC0mVIbCPLsWmFqasZq0WNi33.jpg",
+      "description": "Sau nỗ lực thất bại của NERV trong việc lấy lại Ngọn giáo Longinus và thực hiện Dự án Công cụ Con người, sự hủy diệt do Tác động lần thứ tư gây ra phần lớn đã được ngăn chặn. Trong tình trạng hỗn loạn, Shinji Ikari, Asuka Langley Shikinami và Rei Ayanami đến Làng 3 một khu định cư của những người sống sót thoát khỏi sự tàn phá của Trái đất. Ở đó, Shinji dần đối mặt với quá khứ của mình, phát triển một cuộc sống hoàn toàn khác so với những ngày còn là phi công của Evangelion.  Trong khi đó, NERV chuẩn bị để tiếp tục Dự án Công cụ bằng một Tác động mới. Khi chiến hạm trên không chính của WILLE đến làng, Shinji quyết định lên tàu, tin rằng anh ấy có thể giúp đỡ bằng cách lái một Evangelion. Khi những bí mật mới được khám phá và trận chiến giữa WILLE và NERV đến gần, tương lai của Trái đất bị treo lơ lửng. Shinji có thể cứu nhân loại và phần còn lại của thế giới lần cuối không?",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0104740",
+      "type": "movie",
+      "name": "NEMO/ニモ",
+      "poster": "https://image.tmdb.org/t/p/w500/uVyqRtRaIGrHJvfxImrHHFaQNxM.jpg",
+      "description": "A little boy whose dreams transcend reality is sucked into his own fantasy, which is everything he has dreamed of, until he unleashes an old secret that may not only destroy this perfect dream world but reality itself.",
+      "releaseInfo": "1989",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt2576852",
+      "type": "movie",
+      "name": "Chuyện Nàng Công Chúa Kaguya",
+      "poster": "https://image.tmdb.org/t/p/w500/5EM4TE9wlLfvA9yQaQZdKR5RwrR.jpg",
+      "description": "Câu chuyện bắt đầu khi một ông lão đốn tre (do Takeo Chii lồng tiếng) tìm thấy một cô bé tí hon lấp lánh bên trong một thân cây tre phát sáng. Tin rằng đây là một món quà từ trời, ông và vợ (do Nobuko Miyamoto lồng tiếng) quyết định nuôi dưỡng cô bé, đặt tên là Kaguya. Kaguya lớn lên nhanh chóng một cách phi thường, trở thành một thiếu nữ xinh đẹp tuyệt trần với vẻ duyên dáng tự nhiên.",
+      "releaseInfo": "2013",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0113824",
+      "type": "movie",
+      "name": "Lời Thì Thầm Của Trái Tim",
+      "poster": "https://image.tmdb.org/t/p/w500/aW5oFWGcWA2cInbrkipCbuYu9Na.jpg",
+      "description": "Phát hiện mọi cuốn sách cô mượn từ thư viện đều được mượn bởi cùng một người trước đó, nữ sinh Shizuku tìm cách gặp cậu bạn ấy và theo đuổi giấc mơ của mình.",
+      "releaseInfo": "1995",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt14523706",
+      "type": "movie",
+      "name": "Ma Pháp Thiếu Nữ Madoka Magica: Walpurgisnacht Trỗi Dậy",
+      "poster": "https://image.tmdb.org/t/p/w500/g4kCd4rMuN7G3VQQDUT6mLbrBqQ.jpg",
+      "description": "Sau các sự kiện của Rebellion, thế giới dường như đang ở trạng thái cân bằng — nhưng sự bình yên đó rất mong manh. Khi một mối đe dọa mới liên quan đến Walpurgisnacht xuất hiện, Homura Akemi buộc phải đối mặt với hậu quả của những lựa chọn của mình và tự hỏi bản thân sẵn sàng đi xa đến đâu để bảo vệ Madoka.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt0291350",
+      "type": "movie",
+      "name": "Vai Diễn Ngàn Năm",
+      "poster": "https://image.tmdb.org/t/p/w500/khBMQwX8IugUo3qPHgo8bnH4lfi.jpg",
+      "description": "Một đạo diễn phim tìm đến phỏng vấn một nữ diễn viên điện ảnh nổi tiếng nhưng đã rút khỏi màn ảnh từ lâu. Ông đến không chỉ để phỏng vấn bà mà còn để trao trả lại cho bà thứ kỉ vật mà bà đã đánh mất từ rất lâu. Vật đó đã gợi lại cho bà nhiều kỉ niệm. Xuyên suốt bộ phim là việc tường thuật lại cuộc đời từ lúc bắt đầu sự nghiệp điện ảnh của bà cho đến khi giã từ sự nghiệp và cũng là một rượt đuổi không ngừng hình bóng mơ hồ của người đàn ông mà bà từng gặp.",
+      "releaseInfo": "2002",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0347618",
+      "type": "movie",
+      "name": "Loài Mèo Trả Ơn",
+      "poster": "https://image.tmdb.org/t/p/w500/mFwLe3X6CvSxYFuWtijh6frTakM.jpg",
+      "description": "Haru, một nữ sinh buồn chán với thói quen bình thường của mình, đã cứu mạng một con mèo khác thường và đột nhiên thế giới của cô bị biến đổi ngoài những gì cô từng tưởng tượng. Vua Mèo thưởng cho hành động tốt của cô bằng một loạt quà, trong đó có một màn cầu hôn vô cùng sốc với con trai mình! Haru bắt đầu một cuộc hành trình bất ngờ đến Vương quốc Mèo, nơi đôi mắt của cô được mở ra với một thế giới hoàn toàn khác.",
+      "releaseInfo": "2002",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt7339826",
+      "type": "movie",
+      "name": "Chờ Ngày Lời Hứa Nở Hoa",
+      "poster": "https://image.tmdb.org/t/p/w500/hL3NqRE2ccR4Y2sYSJTrmalRjrz.jpg",
+      "description": "Có một chủng người nọ tên là Iorph, họ sống tách biệt với thế giới con người, dành cả đời mình dệt một loại vải gọi là Hibiol. Trải qua hàng trăm năm, họ vẫn giữ được nét trẻ trung xinh đẹp như tuổi đôi mươi, cũng chính vì vậy mà người ta gọi họ là gia tộc bất tử.  Maquia, một cô bé người Iorph mồ côi sống cùng bạn bè ở một ốc đảo nọ, thế nhưng cô bé vẫn cảm thấy rất cô đơn. Không lâu sau, cuộc sống yên bình của người Iorph bỗng chốc tan vỡ bởi quân xâm lượt Mezarte, chúng đến để tìm kiếm căn nguyên sự bất tử của người Iorph.  May mắn trốn thoát được nhưng lại mất tất cả, giờ chỉ còn hai bàn tay trắng, Maquia lang thang trong một cánh rừng nọ, cô bé bắt gặp một đứa trẻ mồ côi giống như mình. Cùng với những người bạn mới, Maquia đã nuôi dạy đứa trẻ, Ariel, câu chuyện cũng từ đây mà bắt đầu… một câu chuyện về 2 con người cô độc tìm được nhau giữa cơn loạn lạc khốn cùng…",
+      "releaseInfo": "2018",
       "imdbRating": "7.4"
     },
     {
-      "id": "tt1690470",
+      "id": "tt2013293",
       "type": "movie",
-      "name": "Pokémon: Zoroark - Bậc Thầy Ảo Ảnh",
-      "poster": "https://image.tmdb.org/t/p/w500/tDyYOKElEeYJZLWVuWYTowG4Q9F.jpg",
-      "description": "Ash, Dawn và Brock đến thành phố Crown để xem giải bóng đá Pokémon. Trên đường đi, họ gặp Zorua, một Pokémon nhỏ đang tìm mẹ – Zoroark, bị Grings Kodai, một doanh nhân độc ác, bắt cóc để phục vụ cho âm mưu đen tối.  Kodai muốn khai thác sức mạnh \"Dòng thời gian\" – một hiện tượng kỳ bí giúp hắn nhìn thấy tương lai. Để đánh lừa dân chúng và che giấu kế hoạch, Kodai ép Zoroark dùng khả năng tạo ảo ảnh để giả dạng ba Pokémon huyền thoại: Entei, Raikou và Suicune, khiến cả thành phố hoảng loạn.  Trong khi đó, Pokémon huyền thoại Celebi – người bảo vệ dòng thời gian – quay trở lại sau nhiều năm vắng bóng và trở thành mục tiêu tiếp theo của Kodai. Ash và các bạn phải hợp sức bảo vệ Celebi, giải cứu Zoroark, và vạch trần âm mưu của Kodai trước khi hắn kiểm soát được thời gian một lần nữa.  Cuối cùng, nhờ lòng dũng cảm và tình cảm gắn bó giữa Zoroark và Zorua, âm mưu của Kodai bị đập tan, thành phố được cứu, và Celebi tiếp tục canh giữ hòa bình của thời gian.",
-      "releaseInfo": "2010",
-      "imdbRating": "6.1"
+      "name": "Gió Vẫn Thổi",
+      "poster": "https://image.tmdb.org/t/p/w500/b6DNmz3sZCPv18s2uzvpmFFvMS8.jpg",
+      "description": "Nhà làm phim hoạt hình Miyazaki Hayao dệt lên câu chuyện kéo dài nhiều thập kỉ lấy cảm hứng từ cuộc đời Horikoshi Jirô – cha đẻ của máy bay chiến đấu Zero ở Thế chiến II.",
+      "releaseInfo": "2013",
+      "imdbRating": "7.8"
     },
     {
-      "id": "tt0347246",
+      "id": "tt7236034",
       "type": "movie",
-      "name": "Ghost in the Shell 2: Innocence",
-      "poster": "https://image.tmdb.org/t/p/w500/1ZJRbLDVr90KLtKdmTT4WZhT26E.jpg",
-      "description": "Thám tử người máy Batou được giao nhiệm vụ điều tra một loạt vụ giết người do gynoids thực hiện - những người máy giống búp bê, tất cả đều gặp trục trặc, bị giết và sau đó tự hủy. Bộ não của các gynoid khởi tạo để bảo vệ phần mềm của nhà sản xuất chúng, nhưng trong một gynoid mà chính Batou đã vô hiệu hóa, vẫn còn một tập tin: một giọng nói nói cụm từ \"Giúp tôi\".",
-      "releaseInfo": "2004",
+      "name": "Tớ muốn ăn tụy của cậu",
+      "poster": "https://image.tmdb.org/t/p/w500/39pkEiGkK9LicLamZKUSeHuyKeW.jpg",
+      "description": "Cô ấy đã nói: \"Tớ muốn ăn tụy của cậu.\" Vào tháng Tư, khi hoa anh đào muộn vẫn đang nở, một nam sinh cấp ba không quan tâm đến ai và luôn đọc sách một mình tình cờ nhặt được một cuốn sách bỏ túi ở phòng chờ bệnh viện. Cuốn sách mang tựa đề viết tay \"Đồng hành cùng bệnh\" ấy hóa ra là nhật ký bí mật của Yamauchi Sakura, cô bạn cùng lớp hồn nhiên và được bạn bè yêu quý. Thấy cậu đã đọc những dòng bên trong, Sakura cho biết mình mắc bệnh tuyến tụy và không còn sống được bao lâu nữa. Từ đó, cậu trở thành người duy nhất ngoài gia đình và bác sĩ biết được bí mật cô luôn giấu kín. Trước khi ngày cuối cùng đến, Sakura vẫn cố giữ nếp sống bình thường như trước, làm những điều cô muốn và tận hưởng cuộc đời hết mình. Bị cuốn theo những hành động tự do, tùy hứng của cô, lòng cậu cũng dần thay đổi. Đó là ký ức mùa xuân của cậu, cũng là ký ức cả đời của cô.",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0110008",
+      "type": "movie",
+      "name": "Cuộc Chiến Gấu Trúc",
+      "poster": "https://image.tmdb.org/t/p/w500/gyoJmFf24MOUc4TTu97sd0cHIQF.jpg",
+      "description": "Bị đẩy khỏi khu rừng bởi sự phát triển của con người, gấu mèo hoang dã tại đồi Tama chống trả bằng năng lực thay đổi hình dạng — nếu biết sử dụng năng lực đó đúng cách.",
+      "releaseInfo": "1994",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0190641",
+      "type": "movie",
+      "name": "Pokémon: Mewtwo phục thù",
+      "poster": "https://image.tmdb.org/t/p/w500/6O3JGxQanmT6CgpaEUehQ9Aht5I.jpg",
+      "description": "Được tạo ra từ phòng thí nghiệm bởi DNA của Pokémon huyền ảo Mew, Mewtwo thức tỉnh với một nỗi căm phẫn tột cùng đối với loài người khi nhận ra mình chỉ là một sản phẩm thí nghiệm bị lợi dụng. Sau khi tiêu diệt toàn bộ hòn đảo nơi mình sinh ra, Mewtwo gửi thư mời đến những nhà huấn luyện xuất sắc nhất – trong đó có Satoshi – đến hòn đảo New Island để chứng kiến một cuộc phán xét.",
+      "releaseInfo": "1998",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt0923811",
+      "type": "movie",
+      "name": "Đặc Vụ Không Gian: Không Đơn Độc",
+      "poster": "https://image.tmdb.org/t/p/w500/pETU4GurpeEjBOM8oytMH0yNBHx.jpg",
+      "description": "Bộ phim xoay quanh cuộc chiến chống lại sự xâm lược của sinh vật khổng lồ \"Angel\". Chuyện bắt đầu vào năm 2015, khi thế giới đã bị phá hủy bởi một sinh vật gọi là Adam, lúc này Ikari Shinji đến một thành phố và đã gặp một Angel đang phá hủy nó. Shinji đã được một cô gái trong tổ chức đưa xuống nơi đang chế tạo một robot có tên \"Eva\" để chiến đấu chống lại Angel...",
+      "releaseInfo": "2007",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt2140203",
+      "type": "movie",
+      "name": "Những Đứa Con Của Sói Ame và Yuki",
+      "poster": "https://image.tmdb.org/t/p/w500/vHMvBkr42Gh3OORcnmfCFfqJ1E.jpg",
+      "description": "Hai chị em Yuki và Ame có một bí mật. Hai cô cậu nhóc là ‘người sói’, chính xác hơn là ‘nửa người nửa sói’. Mẹ chúng – Hana đã gặp và yêu một anh chàng người sói. Cả gia đình họ có một cuộc sống bình dị lặng thầm nơi nơi đô thành, giữ kín những bí mật của mình. Bỗng một ngày, cha họ qua đời. Mẹ Hana quyết định mang Yuki và Ame về một làng quê, sống vui vầy cùng thiên nhiên.",
+      "releaseInfo": "2012",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt39026173",
+      "type": "movie",
+      "name": "Chiikawa: Bí mật đảo người cá",
+      "poster": "https://image.tmdb.org/t/p/w500/e1wTUMAR39i3jhPH0UrE9SPOzF2.jpg",
+      "description": "Chiikawa và các bạn lên đường cho chuyến phiêu lưu mùa hè đầy kỳ thú đến hòn đảo bí ẩn được đồn là giấu bí mật nàng tiên cá đã thất lạc từ lâu. Khởi đầu là chuyến đi chơi vui vẻ, chuyến đi nhanh chóng trở thành hành trình ấm lòng đầy bất ngờ, hồi hộp nhẹ nhàng và những hỗn loạn đáng yêu. Với biển lấp lánh, truyền thuyết kỳ lạ và những cuộc gặp khó quên, bộ ba học được về lòng dũng cảm, tình bạn và phép màu ẩn trong những khoảnh khắc nhỏ.",
+      "releaseInfo": "2026",
       "imdbRating": "7.4"
     },
     {
@@ -540,57 +468,13 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt38786608",
+      "id": "tt32600395",
       "type": "movie",
-      "name": "Be Forever Yamato Rebel 3199 - Part 5: White Heat Galactic War",
-      "poster": "https://image.tmdb.org/t/p/w500/i4ikMXAxa6yG7rDPnlrcX2KYVKJ.jpg",
-      "description": "Phần 5 của loạt phim điện ảnh Be Forever Yamato: Rebel 3199 (phát hành 20/02/2026 tại Nhật). Cuộc xung đột bùng nổ thành chiến tranh thiên hà toàn diện. Các hạm đội khổng lồ giao tranh, vũ khí mới được tung ra, và Yamato trở thành niềm hy vọng cuối cùng trước kẻ thù tưởng chừng không thể cản phá. Những hy sinh đã diễn ra khi phi hành đoàn chiến đấu để bảo vệ mọi thứ họ trân quý.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt8652818",
-      "type": "movie",
-      "name": "Búp Bê Ký Ức: Hồi Ức Không Quên",
-      "poster": "https://image.tmdb.org/t/p/w500/hkUPWnVVara3shgn7mCZLgMlg1c.jpg",
-      "description": "Nhiều năm sau chiến tranh, \"Búp bê ký ức\" Violet Evergarden vẫn mãi nhớ về Thiếu tá Gilbert. Một ngày nọ, cô gặp Dietfried - anh trai của Gilbert, người khuyên cô hãy cố quên Gilbert và bắt đầu cuộc sống mới.",
-      "releaseInfo": "2020",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt0808506",
-      "type": "movie",
-      "name": "Cô gái vượt thời gian",
-      "poster": "https://image.tmdb.org/t/p/w500/1pItbzMnPgT5SLbiMJ9gw7vkAnk.jpg",
-      "description": "Khi cô gái Makoto Konno 17 tuổi nhận ra mình có khả năng nhảy vượt thời gian, cô đã dành điều kì diệu này để sửa lại thành tích học tập cũng như những tai nạn ngớ ngẩn cô hay gặp phải. Tuy nhiên cô dần nhận ra việc thay đổi quá khứ không hề đơn giản như vậy, và tương lai của cô và bạn bè mình phụ thuộc vào chính khả năng nguy hiểm này.",
-      "releaseInfo": "2006",
+      "name": "100 mét",
+      "poster": "https://image.tmdb.org/t/p/w500/m0oONCMybASSS1ugOqJa9W9V6zm.jpg",
+      "description": "Một tài năng chạy nước rút chỉ dẫn cậu bạn học đầy quyết tâm nhưng thiếu kỹ năng, không hay biết rằng anh đang tạo ra một đối thủ sẽ thách thức mình trên đường chạy nhiều năm tới.",
+      "releaseInfo": "2025",
       "imdbRating": "7.6"
-    },
-    {
-      "id": "tt5526028",
-      "type": "movie",
-      "name": "Doukyuusei",
-      "poster": "https://image.tmdb.org/t/p/w500/cIfRCA5wEvj9tApca4UDUagQEiM.jpg",
-      "description": "Sajou Rihito, học sinh ưu tú đạt điểm tuyệt đối kỳ thi đầu vào, và Kusakabe Hikaru, chàng trai chơi band được các cô gái mến mộ — hai người tưởng chẳng bao giờ giao nhau, cho đến khi trò chuyện trong buổi tập hợp xướng chuẩn bị lễ hội trường. Sau giờ học, Hikaru thường giúp Rihito luyện thanh; khi lắng nghe giọng nhau hòa quyện, trái tim họ bắt đầu cùng nhịp đập.",
-      "releaseInfo": "2016",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt0990372",
-      "type": "movie",
-      "name": "Thám Tử Lừng Danh Conan: Bóng Ma Đường Baker",
-      "poster": "https://image.tmdb.org/t/p/w500/bMLqoFuFYfBxNl9dcy8unEkuSgC.jpg",
-      "description": "Thám Tử Lừng Danh Conan 6: Bóng Ma Đường Baker – Với sự phát triển của công nghệ, một trò chơi mới ra đời và chỉ được giành cho các con cháu của quan chức Nhật Bản. Conan và Đội Thám Tử Nhí lớp 1B cũng có cơ hội được mời đến tham gia trò chơi máy tính ảo mới này. Tuy nhiên, người lập trình trò chơi đã phát biểu rằng nếu mọi người không thể trả lời câu đố trong trò chơi, tất cả họ đều phải chết. Conan nhanh chóng nhận ra đây là một cạm bẫy nguy hiểm đến tính mạng, cậu buộc phải chiến thắng để cứu mọi người. Liệu trò chơi ma quái này có buông tha những đứa trẻ hay không?",
-      "releaseInfo": "2002",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0983213",
-      "type": "movie",
-      "name": "5 Centimet Trên Giây",
-      "poster": "https://image.tmdb.org/t/p/w500/7NhKe7yaadEmS0w6LVQdBdTgeux.jpg",
-      "description": "Ba khoảnh khắc trong cuộc sống của Takaki: mối quan hệ của anh với Akari và sự tách biệt cưỡng bức của họ; Tình bạn của anh với Kanae, người thầm yêu anh; Những yêu cầu và sự thất vọng của trưởng thành, một cuộc sống bất hạnh ở một thành phố lạnh lẽo.",
-      "releaseInfo": "2007",
-      "imdbRating": "7.4"
     },
     {
       "id": "tt22868844",
@@ -602,22 +486,76 @@
       "imdbRating": "7.4"
     },
     {
-      "id": "tt0102587",
+      "id": "tt0079833",
       "type": "movie",
-      "name": "Chỉ Còn Ngày Hôm Qua",
-      "poster": "https://image.tmdb.org/t/p/w500/8L1QJ4iBORbyrb5fOQerhRdQyC8.jpg",
-      "description": "Từ trái dứa đến tình đầu: đó chính là câu chuyện ngày ấy bây giờ của cô gái 27 tuổi tại Tokyo. Khi cô rời thành phố cũng là lúc cô bước vào miền ký ức xa xôi.",
-      "releaseInfo": "1991",
+      "name": "Lupin Đệ Tam: Lâu Đài Cagliostro",
+      "poster": "https://image.tmdb.org/t/p/w500/49FVfVhrRzGongeNcwoL5Xj1NLl.jpg",
+      "description": "Anime dài màn ảnh rộng đầu tiên thực sự có ấn tượng của đạo diễn Hayao Miyazaki. Phim kể về chuyến phiêu lưu đến vương quốc Cagliostro nhỏ bé của nhóm găng Lupin, Jigen và Goemon tìm kiếm nguồn gốc của Bạc Đầu Dê, loại tiền giả huyền thoại. ồng vào là 1 cuộc chạy trốn của công chúa Clarisse và những bí mật khủng khiếp bên trong toà lâu đài xinh đẹp thơ mộng. Phim được xem là hay nhất trong serie Lupin 3, với đầy đủ tình tiết vui nhộn và các màn rượt đuổi tiêu biểu của serie. Hài hước lành mạnh và mang cảm xúc tích cực cho người xem.",
+      "releaseInfo": "1979",
       "imdbRating": "7.6"
     },
     {
-      "id": "tt0098692",
+      "id": "tt0983213",
       "type": "movie",
-      "name": "妖獣都市",
-      "poster": "https://image.tmdb.org/t/p/w500/aFtLwGv6pcqO72M1v5iQYZOCkZ5.jpg",
-      "description": "A peace treaty between the Earth and the Black World, a parallel universe of demons, is coming to an end. Two cops, Taki, a human male, and Maki, a female demon, are assigned to protect a diplomat who will help secure another treaty. A radical group of demons from the Black World are out to assassinate the diplomat and prevent the treaty; only the bond that forms between the two cops can save the Earth from destruction.",
-      "releaseInfo": "1987",
-      "imdbRating": "6.7"
+      "name": "5 Centimet Trên Giây",
+      "poster": "https://image.tmdb.org/t/p/w500/7NhKe7yaadEmS0w6LVQdBdTgeux.jpg",
+      "description": "Ba khoảnh khắc trong cuộc sống của Takaki: mối quan hệ của anh với Akari và sự tách biệt cưỡng bức của họ; Tình bạn của anh với Kanae, người thầm yêu anh; Những yêu cầu và sự thất vọng của trưởng thành, một cuộc sống bất hạnh ở một thành phố lạnh lẽo.",
+      "releaseInfo": "2007",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0808506",
+      "type": "movie",
+      "name": "Cô gái vượt thời gian",
+      "poster": "https://image.tmdb.org/t/p/w500/1pItbzMnPgT5SLbiMJ9gw7vkAnk.jpg",
+      "description": "Khi cô gái Makoto Konno 17 tuổi nhận ra mình có khả năng nhảy vượt thời gian, cô đã dành điều kì diệu này để sửa lại thành tích học tập cũng như những tai nạn ngớ ngẩn cô hay gặp phải. Tuy nhiên cô dần nhận ra việc thay đổi quá khứ không hề đơn giản như vậy, và tương lai của cô và bạn bè mình phụ thuộc vào chính khả năng nguy hiểm này.",
+      "releaseInfo": "2006",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt35636950",
+      "type": "movie",
+      "name": "Kaiju No.8: Nhiệm Vụ Trinh Sát",
+      "poster": "https://image.tmdb.org/t/p/w500/qp0EuVdQZzb3lBf7acnr5wIOATx.jpg",
+      "description": "Kaiju No.8: Nhiệm Vụ Trinh Sát là một phần ngoại truyện của bộ manga Kaiju No.8 (Kaijuu 8-gou). Câu chuyện tập trung vào Kafka Hibino, người có khả năng biến hình thành quái vật (Kaiju) và phải giữ bí mật về năng lực này khi gia nhập Lực lượng Phòng vệ Nhật Bản, một tổ chức chuyên tiêu diệt quái vật. Nhiệm vụ của anh là vừa chiến đấu với quái vật, vừa che giấu thân phận thực sự của mình.",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt1690470",
+      "type": "movie",
+      "name": "Pokémon: Zoroark - Bậc Thầy Ảo Ảnh",
+      "poster": "https://image.tmdb.org/t/p/w500/tDyYOKElEeYJZLWVuWYTowG4Q9F.jpg",
+      "description": "Ash, Dawn và Brock đến thành phố Crown để xem giải bóng đá Pokémon. Trên đường đi, họ gặp Zorua, một Pokémon nhỏ đang tìm mẹ – Zoroark, bị Grings Kodai, một doanh nhân độc ác, bắt cóc để phục vụ cho âm mưu đen tối.  Kodai muốn khai thác sức mạnh \"Dòng thời gian\" – một hiện tượng kỳ bí giúp hắn nhìn thấy tương lai. Để đánh lừa dân chúng và che giấu kế hoạch, Kodai ép Zoroark dùng khả năng tạo ảo ảnh để giả dạng ba Pokémon huyền thoại: Entei, Raikou và Suicune, khiến cả thành phố hoảng loạn.  Trong khi đó, Pokémon huyền thoại Celebi – người bảo vệ dòng thời gian – quay trở lại sau nhiều năm vắng bóng và trở thành mục tiêu tiếp theo của Kodai. Ash và các bạn phải hợp sức bảo vệ Celebi, giải cứu Zoroark, và vạch trần âm mưu của Kodai trước khi hắn kiểm soát được thời gian một lần nữa.  Cuối cùng, nhờ lòng dũng cảm và tình cảm gắn bó giữa Zoroark và Zorua, âm mưu của Kodai bị đập tan, thành phố được cứu, và Celebi tiếp tục canh giữ hòa bình của thời gian.",
+      "releaseInfo": "2010",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt26684398",
+      "type": "movie",
+      "name": "Gia Đình x Điệp Viên Mã: Trắng",
+      "poster": "https://image.tmdb.org/t/p/w500/xvcRvmpTIB37z4ga3AjFPrajE8o.jpg",
+      "description": "Trong thời buổi các nước âm thầm đấu trí tình báo, điệp viên tài ba Loid Forger (mật danh Twilight của cơ quan WISE thuộc Westalis) đột ngột nhận lệnh bàn giao Chiến dịch Strix cho một kẻ bất tài. Lúc ấy, Học viện Eden tổ chức buổi thực hành nấu ăn với tin đồn người thắng sẽ được thưởng sao Stella. Muốn chứng minh chiến dịch vẫn tiến triển để thuyết phục WISE cho tiếp tục nhiệm vụ, Loid gợi ý Anya làm Meremere, món bánh ngọt truyền thống vùng Frigis mà hiệu trưởng kiêm trưởng ban giám khảo rất thích. Cả nhà Forger liền tới Frigis du lịch để nếm thử hương vị gốc, còn Yor lại bất an về cuộc hôn nhân giả vì trông thấy Loid gặp gỡ một phụ nữ bí ẩn trước lúc khởi hành. Trên tàu, Anya phát hiện chiếc vali khả nghi, rồi giật mình khi chủ nhân quay lại nên lỡ nuốt viên sô-cô-la bên trong. Nào ngờ viên sô-cô-la đó lại giấu một bí mật đe dọa hòa bình thế giới. Trước hàng loạt sự cố ập đến giữa kỳ nghỉ, vận mệnh thế giới một lần nữa đặt lên vai gia đình tạm thời này.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0860906",
+      "type": "movie",
+      "name": "Đặc Vụ Không Gian: Không Lùi Bước",
+      "poster": "https://image.tmdb.org/t/p/w500/7VLYN2CfJpB6PrcuzDKKqdGSUi6.jpg",
+      "description": "Sau các đợt tấn công không dứt của Angel, NERV quyết định tiếp nhận thêm hai phi công mới đến hỗ trợ cho chiến dịch là Asuka Langley Shikinami, một cô bé mạnh mẽ đầy cá tính, và Makinami Mari Illustrous, một nữ phi công bí ẩn từng lập chiến công tiêu diệt hài cốt tái sinh của Angel thứ ba, Shamshel. Cùng với sự hỗ trợ của Asuka, công cuộc chống chọi các Angel trở nên nhẹ nhàng hơn và Ikari Shinji cũng đã bắt đầu quen dần với cuộc sống và mở lòng với mọi người. Để rồi một biến cố kinh hoàng xảy đến...",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt33175825",
+      "type": "movie",
+      "name": "Đại Chiến Người Khổng Lồ: Lần Tấn Công Cuối Cùng",
+      "poster": "https://image.tmdb.org/t/p/w500/h46FSEvcmZt2K0pwbfL9P7fpYRu.jpg",
+      "description": "Trong cuộc chiến cuối cùng định đoạt số phận thế giới, Eren Yeager đã giải phóng sức mạnh tối thượng của các Titan. Dẫn đầu đội quân Titan Đại hình khổng lồ, Eren quyết tâm hủy diệt mọi kẻ thù đe dọa đến quê hương Eldia. Thế nhưng, cuộc chiến này không chỉ là về sự sống còn, mà còn là cuộc đối đầu giữa lòng thù hận và hy vọng. Kết thúc khúc hùng ca đầy bi tráng, di sản của chiến tranh và những ám ảnh về tự do vẫn tiếp tục đeo bám nhân loại, để lại câu hỏi về giá trị của sự hy sinh và tự do thật sự.",
+      "releaseInfo": "2024",
+      "imdbRating": "8.9"
     },
     {
       "id": "tt35444710",
@@ -629,13 +567,49 @@
       "imdbRating": "6.6"
     },
     {
-      "id": "tt0210234",
+      "id": "tt3398268",
       "type": "movie",
-      "name": "Pokémon: Sự bùng nổ của Lugia huyền thoại",
-      "poster": "https://image.tmdb.org/t/p/w500/4SEABCXXNFpbqnWknQo1iUEIov6.jpg",
-      "description": "Lawrence III, một kẻ sưu tầm Pokémon ngạo mạn, đã phá vỡ sự cân bằng tự nhiên khi săn lùng bộ ba vị thần chim cai quản thời tiết tại quần đảo Orange: Moltres (Thần Lửa), Zapdos (Thần Lôi) và Articuno (Thần Băng) để phục vụ cho tham vọng ích kỷ của mình. Sự mất cân bằng nghiêm trọng này khiến thời tiết toàn cầu hoàn toàn đảo điên, đẩy Trái Đất vào bờ vực diệt vong bởi những thiên tai tàn khốc và những cơn bão hủy diệt. Cơn thịnh nộ của các vị thần chỉ có thể được xoa dịu bởi một \"Người Được Chọn\" theo lời tiên tri cổ xưa của bộ tộc đảo Shamouti.",
-      "releaseInfo": "1999",
-      "imdbRating": "6.1"
+      "name": "Marnie Yêu Dấu",
+      "poster": "https://image.tmdb.org/t/p/w500/vM6ZHg10Y180JsQc8wpgCkrDxtQ.jpg",
+      "description": "Phải nghỉ hè tại thị trấn ven biển buồn tẻ, cô bé ốm yếu Anna kết bạn với bé gái tò mò sống trong căn biệt thự hiu quạnh. Nhưng tình bạn ấy có phải là thật?",
+      "releaseInfo": "2014",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt0102587",
+      "type": "movie",
+      "name": "Chỉ Còn Ngày Hôm Qua",
+      "poster": "https://image.tmdb.org/t/p/w500/8L1QJ4iBORbyrb5fOQerhRdQyC8.jpg",
+      "description": "Từ trái dứa đến tình đầu: đó chính là câu chuyện ngày ấy bây giờ của cô gái 27 tuổi tại Tokyo. Khi cô rời thành phố cũng là lúc cô bước vào miền ký ức xa xôi.",
+      "releaseInfo": "1991",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt8652818",
+      "type": "movie",
+      "name": "Búp Bê Ký Ức: Hồi Ức Không Quên",
+      "poster": "https://image.tmdb.org/t/p/w500/hkUPWnVVara3shgn7mCZLgMlg1c.jpg",
+      "description": "Nhiều năm sau chiến tranh, \"Búp bê ký ức\" Violet Evergarden vẫn mãi nhớ về Thiếu tá Gilbert. Một ngày nọ, cô gặp Dietfried - anh trai của Gilbert, người khuyên cô hãy cố quên Gilbert và bắt đầu cuộc sống mới.",
+      "releaseInfo": "2020",
+      "imdbRating": "8.3"
+    },
+    {
+      "id": "tt1260351",
+      "type": "movie",
+      "name": "Doraemon: Nobita và Chuyến Phiêu Lưu Vào Xứ Quỷ",
+      "poster": "https://image.tmdb.org/t/p/w500/u28DgFvkimcXPV1VQjX43pl92LR.jpg",
+      "description": "Câu chuyện được bắt đầu với giấc mơ về một thế giới phù thủy của Nôbita. Tuy được Đêkhi giải thích rõ ràng nhưng Nôbita vẫn không nguôi mơ mộng về một thế giới phép thuật. Cùng với đó là sự xuất hiện của hai pho tượng đá Nôbita và Đôrêmon một cách bí ẩn...",
+      "releaseInfo": "2007",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt1798188",
+      "type": "movie",
+      "name": "Ngọn Đồi Hoa Hồng Anh",
+      "poster": "https://image.tmdb.org/t/p/w500/4tw1Q0Hpvvac55jwz213DCI4LUQ.jpg",
+      "description": "Bộ phim lấy bối cảnh Nhật Bản những năm 1960, nói về một cô gái tên Matsuzaki Umi sống cùng với gia đình trên đỉnh một ngọn đồi ở sát biển, cây Ngu Mỹ Nhân mọc rất nhiều trên ngọn đồi này và hằng ngày cô thường kéo cờ hiệu trong sân nhà vốn là đỉnh của ngọn đồi đó, cha của cô đã mất tích trong chiến tranh và những lá cờ hiệu cô kéo lên hằng ngày là dấu hiệu để nếu cha cô trở về từ biển có thể nhận ra nhà của mình. Cô đã gặp một nam sinh cùng học trong ngôi trường trung học với mình người muốn giữ và sửa chữa lại ngôi trường cũ thay vì phá bỏ và xây ngôi trường mới. Cô cũng có tình cảm với anh ta nhưng sau đó họ đã phát hiện ra 2 người có chung huyết thống..",
+      "releaseInfo": "2011",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt38121182",
@@ -644,6 +618,23 @@
       "poster": "https://image.tmdb.org/t/p/w500/sBffPvE9Kau726nnU14cTOEj3Pq.jpg",
       "description": "A veil abruptly descends over the busy Shibuya area amid the bustling Halloween crowds, trapping countless civilians inside. In the aftermath, ten colonies across Japan are transformed into dens of curses.",
       "releaseInfo": "2025",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt38786608",
+      "type": "movie",
+      "name": "Be Forever Yamato Rebel 3199 - Part 5: White Heat Galactic War",
+      "poster": "https://image.tmdb.org/t/p/w500/i4ikMXAxa6yG7rDPnlrcX2KYVKJ.jpg",
+      "description": "Phần 5 của loạt phim điện ảnh Be Forever Yamato: Rebel 3199 (phát hành 20/02/2026 tại Nhật). Cuộc xung đột bùng nổ thành chiến tranh thiên hà toàn diện. Các hạm đội khổng lồ giao tranh, vũ khí mới được tung ra, và Yamato trở thành niềm hy vọng cuối cùng trước kẻ thù tưởng chừng không thể cản phá. Những hy sinh đã diễn ra khi phi hành đoàn chiến đấu để bảo vệ mọi thứ họ trân quý.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt31474158",
+      "type": "movie",
+      "name": "Thám Tử Lừng Danh Conan: Ngôi Sao 5 Cánh 1 Triệu Đô",
+      "poster": "https://image.tmdb.org/t/p/w500/AlSEw3akrBZRK9w68gcFQpHHpy3.jpg",
+      "description": "Thám Tử Lừng Danh Conan 27: Ngôi Sao 5 Cánh 1 Triệu Đô – Thông báo từ Kaito Kid đã được gửi tới phòng chứa đồ của Axie Zaibatsu ở Hakodate, Hokkaidō. Mục tiêu của Kid lần này là một thanh kiếm Nhật gắn liền với Toshizō Hijikata, phó chỉ huy của Shinsengumi sống vào cuối thời Edo. Tại sao Kid, người đang theo đuổi Big Jewel, lại nhắm đến thanh kiếm...?",
+      "releaseInfo": "2024",
       "imdbRating": "6.6"
     },
     {
@@ -656,13 +647,13 @@
       "imdbRating": "7.1"
     },
     {
-      "id": "tt1155696",
+      "id": "tt0347246",
       "type": "movie",
-      "name": "Thám Tử Lừng Danh Conan: Tận Cùng Của Sự Sợ Hãi",
-      "poster": "https://image.tmdb.org/t/p/w500/j1onzvmvf72O7vli97GHAfArAaf.jpg",
-      "description": "Thám Tử Lừng Danh Conan 12: Tận Cùng Của Sự Sợ Hãi – Conan và mọi người được mời đến tham gia buổi biểu diễn đầu tiên của nhà hát Doumoto. Sự hấp dẫn lớn nhất của buổi hòa tấu là cây đàn nổi tiếng thế giới Violon Xtract và khả năng đặc biệt của người ca sĩ có khả năng nghe hoàn hảo. Nhưng ngay sau đó, một vụ giết người hàng loạt xảy ra với nhiều cách thức. Tất cả nạn nhân đều là sinh viên của Học viên âm nhạc Doumoto và do 1 nhạc công piano nổi tiếng dạy. Conan sẽ làm thế nào để tìm ra hung thủ thực sự?",
-      "releaseInfo": "2008",
-      "imdbRating": "6.7"
+      "name": "Ghost in the Shell 2: Innocence",
+      "poster": "https://image.tmdb.org/t/p/w500/1ZJRbLDVr90KLtKdmTT4WZhT26E.jpg",
+      "description": "Thám tử người máy Batou được giao nhiệm vụ điều tra một loạt vụ giết người do gynoids thực hiện - những người máy giống búp bê, tất cả đều gặp trục trặc, bị giết và sau đó tự hủy. Bộ não của các gynoid khởi tạo để bảo vệ phần mềm của nhà sản xuất chúng, nhưng trong một gynoid mà chính Batou đã vô hiệu hóa, vẫn còn một tập tin: một giọng nói nói cụm từ \"Giúp tôi\".",
+      "releaseInfo": "2004",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt15721650",
@@ -674,67 +665,13 @@
       "imdbRating": "7.5"
     },
     {
-      "id": "tt0107692",
+      "id": "tt13651628",
       "type": "movie",
-      "name": "Lãng Khách Ninja",
-      "poster": "https://image.tmdb.org/t/p/w500/8T5iSWwuxDBOoG0uiBhA3z7ot9e.jpg",
-      "description": "Ninja Scroll gây ấn tượng vì tốc độ và máu me trong phim. Rất nhiều máu… cho vỏn vẹn 90 phút phim, những cảnh chiến đấu với vũ khí và phép thuật mới lạ mang lại cho bạo lực một vẻ đẹp hoàn mỹ.  Phim kể về Jubei Kibagami, một ninja đánh thuê, nay đây mai đó, người có tài dùng kiếm chém được gió. Sau lần giải cứu một nữ ninja của mạc phủ từ tay một con quái vật thuộc nhóm ninja yêu quái đang âm mưu lật đổ mạc phủ, số phận đẩy anh vào một cuộc phiêu lưu nguy hiểm, đầy ác mộng trong thế giới yêu ma mà cái chết có thể đến bất kỳ lúc nào…  Cùng với Akira và Ghost in the Shell, Ninja được xem là một trong những bộ anime (cho người lớn) xuất sắc nhất tới hiện nay. Còn vào những năm 1990, đây chính là anime nổi tiếng nhất Nhật Bản. Ninja Scroll từng giành giải thưởng Citizen Award tại Liên hoan phim Yubari Fantastic quốc tế năm 1993.\"",
-      "releaseInfo": "1993",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt1174954",
-      "type": "movie",
-      "name": "Vùng Đất Quỷ Dữ: Phát Tác",
-      "poster": "https://image.tmdb.org/t/p/w500/1x5OaFOo38JAwR5yXxeuvQg3VWH.jpg",
-      "description": "Câu chuyện mở đầu vào mùa thu năm 2005 tại một phi trường tấp nập ở Hoa Kỳ. Tức là 7 năm sau vụ thả bom hạt nhân tại thành phố Raccoon. Một tổ chức khủng bố đã lén lút phát tán T-virus ra toàn bộ khu vực sân bay.  Ngay lập tức, những thây ma bắt đầu hoành hành và cơn ác mộng tưởng chừng đã trôi vào dĩ vãng nay lại bùng nổ. Nguy cơ về một đại nạn toàn cầu là khó tránh khỏi.  Leon S. Kennedy và Claire Redfield hợp tác cùng một đội đặc nhiệm để giải quyết tình hình trước khi T-virus bay ra ngoài không trung. Thời gian để thi hành nhiệm vụ khó khăn này chỉ vỏn vẹn gói gọn trong 4 giờ đồng hồ. Nếu thất bại, họ sẽ bị chính phủ cuốn văng cùng một đợt bom thiêu hủy khẩn cấp.",
-      "releaseInfo": "2008",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt0142242",
-      "type": "movie",
-      "name": "Bảy Viên Ngọc Rồng Z: Broly - Siêu Saiyan Huyền Thoại",
-      "poster": "https://image.tmdb.org/t/p/w500/6iO8TJCyLI4BiPYOvdwzPV2bhoV.jpg",
-      "description": "Movie ngoại truyện thứ 8 của Dragon Ball Z. Khi Goku đi tìm hiểu nguyên nhân vài hành tinh ở ngân hà phía Nam, Vegeta được mời để trở thành vua của hành tinh Vegeta mới, và đến để đánh bại Broly - siêu saiyan huyền thoại.",
-      "releaseInfo": "1993",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt2358913",
-      "type": "movie",
-      "name": "ベルセルク 黄金時代篇III 降臨",
-      "poster": "https://image.tmdb.org/t/p/w500/r1jPigbOaR2rkxgFlyk71761odh.jpg",
-      "description": "One year has passed since Guts left the Band of the Hawk and Griffith was imprisoned by the Kingdom of Midland for treason. In the dead of night, at a camping site where they hide, the Band of the Hawk is attacked by Bakiraka assassins led by Silat. When all seems lost, Guts returns from his journey. \"You destroyed everything.\" Crying that Griffith is nothing without Guts, Casca and Guts are joined together body and soul. Griffith is imprisoned in the oldest building in Wyndham Catle, the Tower of Rebirth.",
-      "releaseInfo": "2013",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt3398268",
-      "type": "movie",
-      "name": "Marnie Yêu Dấu",
-      "poster": "https://image.tmdb.org/t/p/w500/vM6ZHg10Y180JsQc8wpgCkrDxtQ.jpg",
-      "description": "Phải nghỉ hè tại thị trấn ven biển buồn tẻ, cô bé ốm yếu Anna kết bạn với bé gái tò mò sống trong căn biệt thự hiu quạnh. Nhưng tình bạn ấy có phải là thật?",
-      "releaseInfo": "2014",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt0277811",
-      "type": "movie",
-      "name": "Maetel Legend",
-      "poster": "https://image.tmdb.org/t/p/w500/kyV5DX0EnCE5Bf4RonEGSZuAi3p.jpg",
-      "description": "The princess of a dying world, young Maetel faces starvation and death. Only machines can survive in the new environment, and one by one, an evil scientist transforms her loved ones into soulless mechanoids. Once he captures Maetel and her fiery twin sister, Emeraldas, he will rule the world. Maetel must choose whether to become a machine to save her life, or to abandon her world to fight for freedom.",
-      "releaseInfo": "2000",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt0485323",
-      "type": "movie",
-      "name": "Fullmetal Alchemist The Movie: Kẻ Chinh Phục Shamballa",
-      "poster": "https://image.tmdb.org/t/p/w500/kdovrjrKighUFEh9ZRQul0Evx6L.jpg",
-      "description": "Munich, Đức, năm 1923. Hai năm đã trôi qua kể từ khi Edward Elric bị kéo khỏi thế giới của mình đến thế giới của chúng ta, bỏ lại quê hương, bạn bè và em trai Alphonse. Mất đi năng lực giả kim, suốt thời gian qua cậu nghiên cứu hỏa tiễn cùng Alphonse Heiderich, một chàng trai trẻ giống hệt em trai mình, hy vọng một ngày tìm được đường về nhà. Nỗ lực của cậu cho đến nay đều vô vọng, nhưng sau khi giúp đỡ một cô gái du mục gặp khó khăn, Edward bị cuốn vào chuỗi sự kiện có thể tàn phá cả hai thế giới. Trong khi đó, ở thế giới của mình, Alphonse Elric dấn sâu vào những bí ẩn của giả kim thuật để tìm cách đoàn tụ với anh trai.",
-      "releaseInfo": "2005",
-      "imdbRating": "7.3"
+      "name": "Belle: Rồng và Công Chúa Tàn Nhang",
+      "poster": "https://image.tmdb.org/t/p/w500/vsMDl9aFNmt4tWl17Lj2EDw9GYA.jpg",
+      "description": "Suzu là một học sinh trung học bình thường, nhút nhát sống ở một ngôi làng nông thôn. Trong nhiều năm, cô ấy chỉ là cái bóng của chính mình. Nhưng khi bước vào \"U\", một thế giới ảo rộng lớn, cô ấy thoát vào nhân vật trực tuyến của mình là Belle, một ca sĩ tuyệt đẹp và được yêu mến trên toàn cầu. Một ngày nọ, buổi biểu diễn của cô bị gián đoạn bởi một sinh vật quái dị bị truy đuổi bởi những người cảnh giác. Khi cuộc săn lùng của họ leo thang, Suzu bắt tay vào một nhiệm vụ đầy cảm xúc và sử thi để khám phá danh tính của \"quái thú\" bí ẩn này và khám phá con người thật của cô ấy trong một thế giới mà bạn có thể là bất cứ ai.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt12879624",
@@ -746,48 +683,21 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt0287635",
+      "id": "tt27521477",
       "type": "movie",
-      "name": "Pokemon : Celebi Và Cuộc Gặp Gỡ Vượt Thời Gian",
-      "poster": "https://image.tmdb.org/t/p/w500/8EQxdNWNCY6yapGdzfAq5spx1wS.jpg",
-      "description": "Bốn mươi năm trước, một cậu bé tên là Yukinari đã hy sinh thân mình bảo vệ Celebi – Pokémon huyền ảo mang danh xưng \"Thần Rừng\" – khỏi một kẻ săn trộm. Để trốn thoát, Celebi đã sử dụng quyền năng tối thượng của mình để dịch chuyển cả hai vượt thời gian đến thế giới hiện tại. Tại đây, Yukinari gặp gỡ Satoshi và cả nhóm cùng nhau chữa trị cho Celebi. Tuy nhiên, hiểm nguy lại ập đến khi Thợ Săn Bóng Đêm – một thành viên cấp cao của Đội Hỏa Tiễn – xuất hiện cùng loại bóng chứa quái dị \"Dark Ball\", có khả năng hắc hóa và đẩy sức mạnh của Pokémon lên mức tối đa.",
-      "releaseInfo": "2001",
-      "imdbRating": "5.8"
+      "name": "Thám Tử Lừng Danh Conan: Tàu Ngầm Sắt Màu Đen",
+      "poster": "https://image.tmdb.org/t/p/w500/x0Dhf9Ar9mlXDJZLjpBKM7joiXM.jpg",
+      "description": "Thám Tử Lừng Danh Conan 26: Tàu Ngầm Sắt Màu Đen – Địa điểm lần này được đặt ở vùng biển gần đảo Hachijo-jima, Tokyo. Các kỹ sư từ khắp nơi trên thế giới đã tập hợp để vận hành toàn diện \"Phao Thái Bình Dương\", một cơ sở ngoài khơi để kết nối các camera an ninh thuộc sở hữu của lực lượng cảnh sát trên toàn thế giới. Một thử nghiệm về một \"công nghệ mới\" nhất định dựa trên hệ thống nhận dạng khuôn mặt đang được tiến hành ở đó. Trong khi đó, Conan và Đội thám tử nhí đến thăm Hachijo-jima theo lời mời của Sonoko và nhận được một cuộc điện thoại từ Subaru Okiya thông báo rằng một nhân viên Europol đã bị sát hại ở Đức bởi Jin của Tổ chức Áo đen. Conan lo lắng, lẻn vào cơ sở và phát hiện ra rằng một nữ kỹ sư đã bị Tổ chức Áo đen bắt cóc...! Hơn nữa, một ổ USB chứa một số thông tin nhất định mà cô ấy sở hữu lại lọt vào tay tổ chức... Một bóng đen cũng len lỏi vào Ai Haibara..",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2"
     },
     {
-      "id": "tt1474276",
+      "id": "tt2358913",
       "type": "movie",
-      "name": "Cuộc Chiến Mùa Hè",
-      "poster": "https://image.tmdb.org/t/p/w500/eoZOvo86HXD4oaa4iset7lpJ1gN.jpg",
-      "description": "Một thiên tài toán học trẻ tuổi giải một phương trình phức tạp và vô tình đặt trí tuệ nhân tạo của thế giới ảo vào tình thế hủy diệt Trái đất.",
-      "releaseInfo": "2009",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt3819668",
-      "type": "movie",
-      "name": "Dragon Ball Z: Frieza Hồi Sinh",
-      "poster": "https://image.tmdb.org/t/p/w500/soq3AxjALdBfdPAm8H7yuMmNL5Y.jpg",
-      "description": "Sự xuất hiện của Frieza là một nỗi lo lớn cho toàn bộ hành tinh. Khi chính hành tinh của người Saiyan đã bị chính hắn làm cho nổ tung và biến mất, nhưng may mắn người Saiyan đã đưa được đứa trẻ xuống hành tinh khác có tên gọi là Son Goku, sau khi lớn lên một lần nữa Goku phải đối mặt với kẻ đã hũy diệt hành tinh của mình, bằng sức mạnh, ý chí cùng tấm lòng trong sáng của mình Goku đã đánh bại tên Frieza tàn ác.  Vào một ngày đẹp trời nọ, hai tên tàn dư của quân đội Freeza là Sorbet và Tagoma đã tìm kiếm những viên ngọc rồng với mục đích hồi sinh Freeza. Họ đã thành công. Freeza sau khi hồi sinh đã tìm cách trả thù những người Saiyans. Frieza trở lại cùng với một đạo quân hùng hậu ( 1000 tên ). Không những thế, nhân vật phản diện được xem là ác nhất DBZ này còn có thêm sức mạnh mới với một hình hài sáng chói lấp lánh ánh vàng báo hiệu một cuộc chiến không hề dễ dàng cho những Goku, Vegeta, Gohan….lần này.",
-      "releaseInfo": "2015",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt0094995",
-      "type": "movie",
-      "name": "魔界都市＜新宿＞",
-      "poster": "https://image.tmdb.org/t/p/w500/pOibQSiAbnC7Q81r57larD5KX87.jpg",
-      "description": "Ten Years ago, Genichiro Izayoi died trying to stop the sorcerer Rebi Ra, and as a result Shinjuku became a playground for demons. And now, the day approaches when Rebi Ra will complete his decade-long ritual to plunge the rest of the world into chaos! As Genichiro's son, it falls to Kyoya to venture into the heart of Shinjuku and put an end to the sorcerer his father couldn't beat. Can Kyoya exceed his father's legacy, or will the demons of Shinjuku create Hell on Earth?",
-      "releaseInfo": "1988",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt0831848",
-      "type": "movie",
-      "name": "Shin – Cậu Bé Bút Chì: Đế Chế Người Lớn Phản Công",
-      "poster": "https://image.tmdb.org/t/p/w500/heJkgOCx4pHqdooYA1h7B65ghvf.jpg",
-      "description": "Shin-chan phải giải cứu những người lớn ở Kasukabe khi họ từ bỏ trách nhiệm của mình một cách bí ẩn để sống lại tuổi trẻ tại triển lãm thế kỷ 20 mới.",
-      "releaseInfo": "2001",
+      "name": "ベルセルク 黄金時代篇III 降臨",
+      "poster": "https://image.tmdb.org/t/p/w500/r1jPigbOaR2rkxgFlyk71761odh.jpg",
+      "description": "One year has passed since Guts left the Band of the Hawk and Griffith was imprisoned by the Kingdom of Midland for treason. In the dead of night, at a camping site where they hide, the Band of the Hawk is attacked by Bakiraka assassins led by Silat. When all seems lost, Guts returns from his journey. \"You destroyed everything.\" Crying that Griffith is nothing without Guts, Casca and Guts are joined together body and soul. Griffith is imprisoned in the oldest building in Wyndham Catle, the Tower of Rebirth.",
+      "releaseInfo": "2013",
       "imdbRating": "7.8"
     },
     {
@@ -800,31 +710,85 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt0131479",
+      "id": "tt3819668",
       "type": "movie",
-      "name": "Thám Tử Lừng Danh Conan: Quả Bom Chọc Trời",
-      "poster": "https://image.tmdb.org/t/p/w500/DFAhTAEhJe4xY9z09wybhjMGCd.jpg",
-      "description": "Thám Tử Lừng Danh Conan 1: Quả Bom Chọc Trời – Trong tập phim này, Shinichi nhận lời mời dự tiệc từ kiến trúc sư Teiji Moriya, người không hề biết cậu đã bị thu nhỏ thành Conan. Cùng lúc đó, một kẻ lạ mặt gọi điện thách thức cậu tìm ra những quả bom đang được đặt xung quanh Tokyo. Hai sự kiện này liệu có liên quan đến nhau? Mọi việc càng trở nên nghiêm trọng khi Ran bị mắc kẹt tại một trong những tòa nhà đã bị đặt bom. Liệu Conan có tìm ra hung thủ và cứu cô bạn mình khỏi khoảnh khắc sinh tử?",
-      "releaseInfo": "1997",
-      "imdbRating": "7.4"
+      "name": "Dragon Ball Z: Frieza Hồi Sinh",
+      "poster": "https://image.tmdb.org/t/p/w500/soq3AxjALdBfdPAm8H7yuMmNL5Y.jpg",
+      "description": "Sự xuất hiện của Frieza là một nỗi lo lớn cho toàn bộ hành tinh. Khi chính hành tinh của người Saiyan đã bị chính hắn làm cho nổ tung và biến mất, nhưng may mắn người Saiyan đã đưa được đứa trẻ xuống hành tinh khác có tên gọi là Son Goku, sau khi lớn lên một lần nữa Goku phải đối mặt với kẻ đã hũy diệt hành tinh của mình, bằng sức mạnh, ý chí cùng tấm lòng trong sáng của mình Goku đã đánh bại tên Frieza tàn ác.  Vào một ngày đẹp trời nọ, hai tên tàn dư của quân đội Freeza là Sorbet và Tagoma đã tìm kiếm những viên ngọc rồng với mục đích hồi sinh Freeza. Họ đã thành công. Freeza sau khi hồi sinh đã tìm cách trả thù những người Saiyans. Frieza trở lại cùng với một đạo quân hùng hậu ( 1000 tên ). Không những thế, nhân vật phản diện được xem là ác nhất DBZ này còn có thêm sức mạnh mới với một hình hài sáng chói lấp lánh ánh vàng báo hiệu một cuộc chiến không hề dễ dàng cho những Goku, Vegeta, Gohan….lần này.",
+      "releaseInfo": "2015",
+      "imdbRating": "7.1"
     },
     {
-      "id": "tt4131138",
+      "id": "tt0990372",
       "type": "movie",
-      "name": "Yonna Trong Pháo Đài Cô Độc",
-      "poster": "https://image.tmdb.org/t/p/w500/qlPVKF6KmZPRSDauO2bEeWc6RlB.jpg",
-      "description": "Ngay từ khi còn nhỏ, Yonna và Stan đã bị xã hội ruồng bỏ do khả năng phép thuật của Yonna. Do đó, họ ở trong một lâu đài cách xa những người đang tìm cách bức hại họ. Chính phủ Đế quốc theo thời gian nhận ra tiềm năng sức mạnh của Yonna để mang lại lợi ích cho xã hội, nhưng Stan từ chối cách tiếp cận của họ. Nhiều năm sau, Garuda, một đặc vụ trẻ tuổi của Hoàng gia được cử đến để lấy Yonna khỏi lâu đài. Để làm phức tạp mọi chuyện, Piggott, một tay sai khác của Hoàng gia, đã nói dối vào lâu đài để hoàn thành mục tiêu của riêng mình. [Từ AnimeNewsNetwork]",
-      "releaseInfo": "2006",
-      "imdbRating": "4.7"
+      "name": "Thám Tử Lừng Danh Conan: Bóng Ma Đường Baker",
+      "poster": "https://image.tmdb.org/t/p/w500/bMLqoFuFYfBxNl9dcy8unEkuSgC.jpg",
+      "description": "Thám Tử Lừng Danh Conan 6: Bóng Ma Đường Baker – Với sự phát triển của công nghệ, một trò chơi mới ra đời và chỉ được giành cho các con cháu của quan chức Nhật Bản. Conan và Đội Thám Tử Nhí lớp 1B cũng có cơ hội được mời đến tham gia trò chơi máy tính ảo mới này. Tuy nhiên, người lập trình trò chơi đã phát biểu rằng nếu mọi người không thể trả lời câu đố trong trò chơi, tất cả họ đều phải chết. Conan nhanh chóng nhận ra đây là một cạm bẫy nguy hiểm đến tính mạng, cậu buộc phải chiến thắng để cứu mọi người. Liệu trò chơi ma quái này có buông tha những đứa trẻ hay không?",
+      "releaseInfo": "2002",
+      "imdbRating": "7.8"
     },
     {
-      "id": "tt33175825",
+      "id": "tt39927807",
       "type": "movie",
-      "name": "Đại Chiến Người Khổng Lồ: Lần Tấn Công Cuối Cùng",
-      "poster": "https://image.tmdb.org/t/p/w500/h46FSEvcmZt2K0pwbfL9P7fpYRu.jpg",
-      "description": "Trong cuộc chiến cuối cùng định đoạt số phận thế giới, Eren Yeager đã giải phóng sức mạnh tối thượng của các Titan. Dẫn đầu đội quân Titan Đại hình khổng lồ, Eren quyết tâm hủy diệt mọi kẻ thù đe dọa đến quê hương Eldia. Thế nhưng, cuộc chiến này không chỉ là về sự sống còn, mà còn là cuộc đối đầu giữa lòng thù hận và hy vọng. Kết thúc khúc hùng ca đầy bi tráng, di sản của chiến tranh và những ám ảnh về tự do vẫn tiếp tục đeo bám nhân loại, để lại câu hỏi về giá trị của sự hy sinh và tự do thật sự.",
-      "releaseInfo": "2024",
-      "imdbRating": "8.9"
+      "name": "Rascal Không Mơ Về Người Bạn Thân",
+      "poster": "https://image.tmdb.org/t/p/w500/r9dM8DnN4odN4eV1D92Tc5SS4Ic.jpg",
+      "description": "Đối mặt với sự thật về Miori và Touko Kirishima, Sakuta phải đưa ra một lựa chọn. Đây sẽ là ca hội chứng tuổi dậy thì cuối cùng của cậu!",
+      "releaseInfo": "2026",
+      "imdbRating": "9.3"
+    },
+    {
+      "id": "tt1174954",
+      "type": "movie",
+      "name": "Vùng Đất Quỷ Dữ: Phát Tác",
+      "poster": "https://image.tmdb.org/t/p/w500/1x5OaFOo38JAwR5yXxeuvQg3VWH.jpg",
+      "description": "Câu chuyện mở đầu vào mùa thu năm 2005 tại một phi trường tấp nập ở Hoa Kỳ. Tức là 7 năm sau vụ thả bom hạt nhân tại thành phố Raccoon. Một tổ chức khủng bố đã lén lút phát tán T-virus ra toàn bộ khu vực sân bay.  Ngay lập tức, những thây ma bắt đầu hoành hành và cơn ác mộng tưởng chừng đã trôi vào dĩ vãng nay lại bùng nổ. Nguy cơ về một đại nạn toàn cầu là khó tránh khỏi.  Leon S. Kennedy và Claire Redfield hợp tác cùng một đội đặc nhiệm để giải quyết tình hình trước khi T-virus bay ra ngoài không trung. Thời gian để thi hành nhiệm vụ khó khăn này chỉ vỏn vẹn gói gọn trong 4 giờ đồng hồ. Nếu thất bại, họ sẽ bị chính phủ cuốn văng cùng một đợt bom thiêu hủy khẩn cấp.",
+      "releaseInfo": "2008",
+      "imdbRating": "6.4"
+    },
+    {
+      "id": "tt5526028",
+      "type": "movie",
+      "name": "Doukyuusei",
+      "poster": "https://image.tmdb.org/t/p/w500/cIfRCA5wEvj9tApca4UDUagQEiM.jpg",
+      "description": "Sajou Rihito, học sinh ưu tú đạt điểm tuyệt đối kỳ thi đầu vào, và Kusakabe Hikaru, chàng trai chơi band được các cô gái mến mộ — hai người tưởng chẳng bao giờ giao nhau, cho đến khi trò chuyện trong buổi tập hợp xướng chuẩn bị lễ hội trường. Sau giờ học, Hikaru thường giúp Rihito luyện thanh; khi lắng nghe giọng nhau hòa quyện, trái tim họ bắt đầu cùng nhịp đập.",
+      "releaseInfo": "2016",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt0142242",
+      "type": "movie",
+      "name": "Bảy Viên Ngọc Rồng Z: Broly - Siêu Saiyan Huyền Thoại",
+      "poster": "https://image.tmdb.org/t/p/w500/6iO8TJCyLI4BiPYOvdwzPV2bhoV.jpg",
+      "description": "Movie ngoại truyện thứ 8 của Dragon Ball Z. Khi Goku đi tìm hiểu nguyên nhân vài hành tinh ở ngân hà phía Nam, Vegeta được mời để trở thành vua của hành tinh Vegeta mới, và đến để đánh bại Broly - siêu saiyan huyền thoại.",
+      "releaseInfo": "1993",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0210234",
+      "type": "movie",
+      "name": "Pokémon: Sự bùng nổ của Lugia huyền thoại",
+      "poster": "https://image.tmdb.org/t/p/w500/4SEABCXXNFpbqnWknQo1iUEIov6.jpg",
+      "description": "Lawrence III, một kẻ sưu tầm Pokémon ngạo mạn, đã phá vỡ sự cân bằng tự nhiên khi săn lùng bộ ba vị thần chim cai quản thời tiết tại quần đảo Orange: Moltres (Thần Lửa), Zapdos (Thần Lôi) và Articuno (Thần Băng) để phục vụ cho tham vọng ích kỷ của mình. Sự mất cân bằng nghiêm trọng này khiến thời tiết toàn cầu hoàn toàn đảo điên, đẩy Trái Đất vào bờ vực diệt vong bởi những thiên tai tàn khốc và những cơn bão hủy diệt. Cơn thịnh nộ của các vị thần chỉ có thể được xoa dịu bởi một \"Người Được Chọn\" theo lời tiên tri cổ xưa của bộ tộc đảo Shamouti.",
+      "releaseInfo": "1999",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt0107692",
+      "type": "movie",
+      "name": "Lãng Khách Ninja",
+      "poster": "https://image.tmdb.org/t/p/w500/8T5iSWwuxDBOoG0uiBhA3z7ot9e.jpg",
+      "description": "Ninja Scroll gây ấn tượng vì tốc độ và máu me trong phim. Rất nhiều máu… cho vỏn vẹn 90 phút phim, những cảnh chiến đấu với vũ khí và phép thuật mới lạ mang lại cho bạo lực một vẻ đẹp hoàn mỹ.  Phim kể về Jubei Kibagami, một ninja đánh thuê, nay đây mai đó, người có tài dùng kiếm chém được gió. Sau lần giải cứu một nữ ninja của mạc phủ từ tay một con quái vật thuộc nhóm ninja yêu quái đang âm mưu lật đổ mạc phủ, số phận đẩy anh vào một cuộc phiêu lưu nguy hiểm, đầy ác mộng trong thế giới yêu ma mà cái chết có thể đến bất kỳ lúc nào…  Cùng với Akira và Ghost in the Shell, Ninja được xem là một trong những bộ anime (cho người lớn) xuất sắc nhất tới hiện nay. Còn vào những năm 1990, đây chính là anime nổi tiếng nhất Nhật Bản. Ninja Scroll từng giành giải thưởng Citizen Award tại Liên hoan phim Yubari Fantastic quốc tế năm 1993.\"",
+      "releaseInfo": "1993",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt1155696",
+      "type": "movie",
+      "name": "Thám Tử Lừng Danh Conan: Tận Cùng Của Sự Sợ Hãi",
+      "poster": "https://image.tmdb.org/t/p/w500/j1onzvmvf72O7vli97GHAfArAaf.jpg",
+      "description": "Thám Tử Lừng Danh Conan 12: Tận Cùng Của Sự Sợ Hãi – Conan và mọi người được mời đến tham gia buổi biểu diễn đầu tiên của nhà hát Doumoto. Sự hấp dẫn lớn nhất của buổi hòa tấu là cây đàn nổi tiếng thế giới Violon Xtract và khả năng đặc biệt của người ca sĩ có khả năng nghe hoàn hảo. Nhưng ngay sau đó, một vụ giết người hàng loạt xảy ra với nhiều cách thức. Tất cả nạn nhân đều là sinh viên của Học viên âm nhạc Doumoto và do 1 nhạc công piano nổi tiếng dạy. Conan sẽ làm thế nào để tìm ra hung thủ thực sự?",
+      "releaseInfo": "2008",
+      "imdbRating": "6.7"
     },
     {
       "id": "tt0347791",
@@ -836,22 +800,13 @@
       "imdbRating": "6.1"
     },
     {
-      "id": "tt0431991",
+      "id": "tt5776208",
       "type": "movie",
-      "name": "おどるポケモンひみつ基地",
-      "poster": "https://image.tmdb.org/t/p/w500/d49I7aNKDqWiqnNtL359Bzw3O7o.jpg",
-      "description": "Meowth is in charge of the Team Rocket secret base, a mysterious place full of odd gadgets and gizmos. Desperate to impress the boss, Meowth wants to use the Dancing PokéBaton—a device that lets users control Pokémon as they please—to create a show that’s sure to wow. Meanwhile, Pikachu and its friends finish up playing in the forest and stumble on the base. The gang hears Whismur, the Whisper Pokémon, crying for help—but when they try to make their rescue, the Dancing PokéBaton goes off and sends the whole group into a dancing frenzy! When a noise-loving Loudred and Ludicolo get caught up in the dancing, the madness gets even wilder! What’s going to happen to Meowth’s precious secret base?",
-      "releaseInfo": "2003",
+      "name": "Vùng Đất Quỷ Dữ: Nợ Máu",
+      "poster": "https://image.tmdb.org/t/p/w500/f78dwa2rNhl7sDzFSRwX7A5Nmpz.jpg",
+      "description": "Resident Evil: Vendetta xoay quanh bộ ba Chris Redfield, Leon Scoot Kennedy và Rebecca Chambers có mặt ở thành phố New York để ngăn cản cuộc tấn công khủng bố sinh học đang bùng phát với zombie cũng như nhiều sinh vật đột biến quái dị hơn. Âm mưu phá hoại thành phố được thực hiện bởi nhân vật phản diện mang tên Glenn Arias.",
+      "releaseInfo": "2017",
       "imdbRating": "6.2"
-    },
-    {
-      "id": "tt1073223",
-      "type": "movie",
-      "name": "Thám Tử Lừng Danh Conan: Những Giây Cuối Cùng Tới Thiên Đường",
-      "poster": "https://image.tmdb.org/t/p/w500/kmHQdJmjqhvH2FlDJmFrGd5WZTV.jpg",
-      "description": "Thám Tử Lừng Danh Conan 5: Những Giây Cuối Cùng Tới Thiên Đường – Haibara đã bị Tổ chức Áo đen nghe lén những cuộc điện thoại và một trong những địa điểm mà Haibara sẽ có mặt là buổi khai trương được tổ chức tại tòa tháp đôi Tokyo cao nhất Nhật Bản. Chúng quyết định đặt bom tại đây để thủ tiêu Haibara đồng thời xóa sạch dữ liệu của tập đoàn xây dựng tòa tháp. Trong khi Conan chưa tìm ra được manh mối thì tòa tháp đôi đã bị đánh bom, hàng loạt vụ nổ xảy ra, tất cả chìm trong biển lửa mù mịt. Conan, Haibara và các bạn đã bị kẹt, không còn lối thoát và có nguy cơ bị lộ thân phận. Trong giờ phút sinh tử ấy, Conan đã nghĩ ra 1 kế hoạch điên rồ để cứu sống mọi người. Sự sống của cả nhóm đặt hết hy vọng vào kế hoạch ấy…",
-      "releaseInfo": "2001",
-      "imdbRating": "7.6"
     },
     {
       "id": "tt27811239",
@@ -863,31 +818,58 @@
       "imdbRating": "5.1"
     },
     {
-      "id": "tt0293416",
+      "id": "tt0235679",
       "type": "movie",
-      "name": "Thành Phố Kiểu Mẫu",
-      "poster": "https://image.tmdb.org/t/p/w500/41WtqvaObaYE3RuqgBfQFPV3aV1.jpg",
-      "description": "Metropolis là câu chuyện muôn thuở của về cú nhảy thần kỳ của nhân loại trong khoa học kỹ thuật. Con người tạo dựng nên Metropolis - một thành phố kiểu mẫu, nơi xe, tàu tối tân lượn bay vun vút, đan xen trong những dãy nhà cao chọc đến đỉnh trời. Thành phố phát triển trải dài đến tận chân trời song hành cùng sự tiến bộ như vô cùng vô tận. Nhưng ẩn trong lớp vỏ hào nhoáng bao bọc ấy là xã hội bị chia rẽ sâu sắc giữa các giai tầng khác nhau. Máy móc được gắn chặt vào đời sống thường nhật nhằm phục vụ nhu cầu muôn mặt của con người. Sự đào thải và nạn thất nghiệp của một bộ phận dân cư là kết cục tất yếu khi phát triển phủ vây và đẩy họ nhiều thêm vào những thành phần dưới đáy bùn của sự tiến bộ. Và người máy bị kết án như nguyên nhân xua họ vào đường cùng của thất nghiệp và đói nghèo. Từ đó ra đời một đảng chính trị với cái tên Mardurk, nổi lên với phương châm dẹp bỏ người máy ở Metropolis, được tầng lớp thua thiệt dồn hy vọng mong manh có thể thay đổi được số phận đầy nghiệt ngã.",
-      "releaseInfo": "2001",
-      "imdbRating": "7.2"
+      "name": "Pokémon: Đế Vương Của Tháp Tinh Thể Entei",
+      "poster": "https://image.tmdb.org/t/p/w500/vF1zMgzmf7RT8B0jDKxeGGSDAdx.jpg",
+      "description": "Thị trấn Greenfield vốn xinh đẹp bỗng chốc bị biến thành một mê cung tinh thể băng giá, cô lập hoàn toàn với thế giới bên ngoài. Nguồn cơn của thảm họa bắt nguồn từ cô bé Molly cô độc, người vừa mất đi cả cha lẫn mẹ sau những cuộc nghiên cứu khảo cổ kỳ bí. Trong nỗi đau buồn tột cùng, Molly vô tình kích hoạt quyền năng thay đổi thực tại của những ký tự cổ đại Unown. Những sinh vật huyền bí này đã biến tâm nguyện của cô bé thành sự thật: tạo ra một pháo đài tinh thể khổng lồ và hiện thực hóa Pokémon huyền thoại Entei từ tranh vẽ để làm người cha che chở cho cô.",
+      "releaseInfo": "2000",
+      "imdbRating": "5.9"
     },
     {
-      "id": "tt1092385",
+      "id": "tt19770970",
       "type": "movie",
-      "name": "ミヨリの森",
-      "poster": "https://image.tmdb.org/t/p/w500/8s19MXQUNyLnWvZ55wcAF0GS2VM.jpg",
-      "description": "After being deserted by her parents, 11-year old Miyori shuts her heart from the rest of the world and denies any form of human relationships. She was entrusted in the care of her grandmother who lives near a forest. Miyori will take a walk in the forest where she felt a strong sense of loneliness in the forest which seems to have nothing. However, she soon encounters unbelievable things...",
-      "releaseInfo": "2009",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt1636815",
-      "type": "movie",
-      "name": "Thám Tử Lừng Danh Conan: Con Tàu Biến Mất Giữa Trời Xanh",
-      "poster": "https://image.tmdb.org/t/p/w500/ykhBVgp8wkXdoW5ipxmttgFIqwE.jpg",
-      "description": "Thám Tử Lừng Danh Conan 14: Con Tàu Biến Mất Giữa Trời Xanh – Sở cảnh sát nhận được thông tin về một vụ nổ ở Viện vi sinh học Tokyo thuộc thành phố Tokyo Nishitama do một nhóm khủng bố mang tên Red Shamu-Neko (Mèo Xiêm Đỏ),và có thể chúng đã lấy đi một loại virus vô cùng nguy hiểm. Trong khi đó, để truy bắt Kid, bác của Sonoko, Suzuki Jirokichi, đã sắp đặt một khí cầu lớn mang tên Bell 3, trên đó có chứa viên đá quý \"Thiếu nữ bầu trời\". Nhóm Mori Kogoro và Đội Thám tử nhí cũng được mời tham gia chuyến bay đến Osaka này. Không may,toàn bộ con tàu đã bị bọn khủng bố nói trên áp chế, và đe dọa sẽ cho nổ cả con tàu nếu có ai manh động. Đồng thời, trên tàu đã có người bị trúng độc. Ran cũng có triệu chứng...!? Shinichi xuất hiện...!?Conan cũng được tin Heiji: Cả Osaka đã biết về vụ việc, và ...",
-      "releaseInfo": "2010",
+      "name": "Thám Tử Lừng Danh Conan: Nàng Dâu Halloween",
+      "poster": "https://image.tmdb.org/t/p/w500/nc1LhmjzgErzcmacJ1HhaRX2Tk8.jpg",
+      "description": "Thám Tử Lừng Danh Conan 25: Nàng Dâu Halloween – Thám tử lừng danh Conan: Nàng dâu Halloween là phim điện ảnh anime trinh thám năm 2022 của Nhật Bản dựa trên nguyên tác là bộ manga Thám tử lừng danh Conan của hoạ sĩ Aoyama Gōshō. Phim do Mitsunaka Susumu đạo diễn, dựa trên phần kịch bản do Okura Takahiro chấp bút.",
+      "releaseInfo": "2022",
       "imdbRating": "6.9"
+    },
+    {
+      "id": "tt0098692",
+      "type": "movie",
+      "name": "妖獣都市",
+      "poster": "https://image.tmdb.org/t/p/w500/aFtLwGv6pcqO72M1v5iQYZOCkZ5.jpg",
+      "description": "A peace treaty between the Earth and the Black World, a parallel universe of demons, is coming to an end. Two cops, Taki, a human male, and Maki, a female demon, are assigned to protect a diplomat who will help secure another treaty. A radical group of demons from the Black World are out to assassinate the diplomat and prevent the treaty; only the bond that forms between the two cops can save the Earth from destruction.",
+      "releaseInfo": "1987",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt21996220",
+      "type": "movie",
+      "name": "Hoa hồng Versailles",
+      "poster": "https://image.tmdb.org/t/p/w500/gPmmHX9Ipcl0pgwAuKmScZQFAGK.jpg",
+      "description": "Oscar François de Jarjayes, một cô gái được cha mình nuôi dạy như một người con trai để trở thành đội trưởng Cận vệ Hoàng gia, bảo vệ Hoàng hậu Marie Antoinette. Oscar sống trong một thế giới của sự xa hoa, âm mưu cung đình và những định kiến xã hội. Cô bị giằng xé giữa lòng trung thành với hoàng gia và tình cảm ngày càng lớn đối với người dân bị áp bức.",
+      "releaseInfo": "2025",
+      "imdbRating": "5.7"
+    },
+    {
+      "id": "tt0814243",
+      "type": "movie",
+      "name": "One Piece: Đảo Châu Báu",
+      "poster": "https://image.tmdb.org/t/p/w500/6QOrTYafoqzXPWLnR2K8129jTHH.jpg",
+      "description": "Đảo Hải Tặc 1: Đảo Châu Báu – Tương truyền rằng, 1/3 số vàng trên thế giới được nắm giữa trong tay một hải tặc ngoại hiệu là Woonan Vĩ Đại. Nhiều năm sau đó, bí mật nơi tên hải tặc vĩ đại này cất giấu số của cải trở thành mục tiêu săn tìm của bọn cướp biển và cả những tên săn trộm máu mặt khắp đại dương.",
+      "releaseInfo": "2000",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt2358911",
+      "type": "movie",
+      "name": "Berserk: The Golden Age Arc II - The Battle for Doldrey",
+      "poster": "https://image.tmdb.org/t/p/w500/v7hlvcxxnhwIE2IG08IUwTse1IG.jpg",
+      "description": "Nhóm Diều Hâu và thủ lĩnh bí ẩn Griffith tiếp tục chiến thắng hết trận này đến trận khác khi uy tín của họ trên khắp vương quốc Midland ngày càng lớn mạnh. Nhưng nhiệm vụ mới nhất của họ là nhiệm vụ đã chứng kiến ​​sự thất bại của tất cả những ai đã thử thực hiện: chinh phục pháo đài bất khả xâm phạm Doldrey.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7"
     },
     {
       "id": "tt0495596",
@@ -897,6 +879,24 @@
       "description": "Thế giới dần suy tàn, Đại pháp sư đưa vị hoàng tử mang trong lòng nhiều trăn trở và cả ác tâm lên đường tìm kiếm ngọn nguồn cái ác, cứu lấy những người con gái họ yêu.",
       "releaseInfo": "2006",
       "imdbRating": "6.3"
+    },
+    {
+      "id": "tt2263944",
+      "type": "movie",
+      "name": "Dragon Ball Z: Trận Chiến Của Các Vị Thần",
+      "poster": "https://image.tmdb.org/t/p/w500/nxZEdYcHMuD8SSuwusDnK9CD2H1.jpg",
+      "description": "Trong phần Dragon Ball Z Battle Of God, Goku và nhóm bạn của mình phải đối mặt với một đối thủ ở cấp độ khác hoàn toàn là thần phá hoại. Sau mấy chục năm ngủ, thần phá hoại tỉnh giấc vì cảm nhận được sẽ gặp được đối thủ xứng tầm với mình nên lên đường đi tìm đối thủ này. Nhưng lại không may mắn nguồn năng lượng của đối thủ này lại nằm ở Trái Đất, nơi nhóm bạn của Goku. Goku bỏ qua lời khuyên của Thần Vũ Trụ (King Kai) và thách thức Bills trong 1 trận chiến. Tuy nhiên Goku không đủ mạnh trước sức mạnh áp đảo của Bills và đã bị đánh bại. Bills bỏ đi sau khi thốt lên “Có kẻ nào đó trên Trái Đất xứng đáng để tiêu diệt?”. Trách nhiệm bảo vệ Trái Đất lại một lần nữa phụ thuộc vào họ, nhóm bạn của Goku phải làm như thế nào để có thể làm hài lòng thần phá hoại để Trái Đất không bị hủy diệt?",
+      "releaseInfo": "2013",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt0206013",
+      "type": "movie",
+      "name": "Gia Đình Nhà Yamada",
+      "poster": "https://image.tmdb.org/t/p/w500/dIHFY413e3x2xC9pnrF3PlTuFFa.jpg",
+      "description": "Tại nước Nhật đương thời, cô bé năm tuổi Nonoko và các thành viên khác của gia đình Yamada kỳ quặc cùng nhau trải qua những cuộc phiêu lưu kỳ lạ và rắc rối thường nhật.",
+      "releaseInfo": "1999",
+      "imdbRating": "7.1"
     }
   ]
 }
