@@ -10,15 +10,6 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt0199257",
-      "type": "series",
-      "name": "Panorama",
-      "poster": "https://image.tmdb.org/t/p/w500/2559yxjK49kF9sL8mdIEp757VpK.jpg",
-      "description": "Current affairs programme, featuring interviews and investigative reports on a wide variety of subjects.",
-      "releaseInfo": "1953",
-      "imdbRating": "7.0"
-    },
-    {
       "id": "tt0159876",
       "type": "series",
       "name": "Great Performances",
@@ -26,6 +17,15 @@
       "description": "The best in the performing arts from across America and around the world including a diverse programming portfolio of classical music, opera, popular song, musical theater, dance, drama, and performance documentaries.",
       "releaseInfo": "1971",
       "imdbRating": "7.9"
+    },
+    {
+      "id": "tt0199257",
+      "type": "series",
+      "name": "Panorama",
+      "poster": "https://image.tmdb.org/t/p/w500/2559yxjK49kF9sL8mdIEp757VpK.jpg",
+      "description": "Current affairs programme, featuring interviews and investigative reports on a wide variety of subjects.",
+      "releaseInfo": "1953",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt0318224",
@@ -37,15 +37,6 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt0133302",
-      "type": "series",
-      "name": "Frontline",
-      "poster": "https://image.tmdb.org/t/p/w500/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
-      "description": "Since it began in 1983, Frontline has been airing public-affairs documentaries that explore a wide scope of the complex human experience. Frontline's goal is to extend the impact of the documentary beyond its initial broadcast by serving as a catalyst for change.",
-      "releaseInfo": "1983",
-      "imdbRating": "8.6"
-    },
-    {
       "id": "tt0083452",
       "type": "series",
       "name": "Nature",
@@ -53,6 +44,15 @@
       "description": "Consistently stunning documentaries transport viewers to far-flung locations ranging from the torrid African plains to the chilly splendours of icy Antarctica. The show's primary focus is on animals and ecosystems around the world. A comic book based on the show, meant to be used an as educational tool for kids, was briefly distributed to museums and schools at no cost in the mid-2000s.",
       "releaseInfo": "1982",
       "imdbRating": "8.9"
+    },
+    {
+      "id": "tt0133302",
+      "type": "series",
+      "name": "Frontline",
+      "poster": "https://image.tmdb.org/t/p/w500/9hlfC6LHVRJ2ekIWYG8FTttIYmQ.jpg",
+      "description": "Since it began in 1983, Frontline has been airing public-affairs documentaries that explore a wide scope of the complex human experience. Frontline's goal is to extend the impact of the documentary beyond its initial broadcast by serving as a catalyst for change.",
+      "releaseInfo": "1983",
+      "imdbRating": "8.6"
     },
     {
       "id": "tt0383126",
@@ -73,6 +73,23 @@
       "imdbRating": "8.1"
     },
     {
+      "id": "tt1643266",
+      "type": "series",
+      "name": "Ancient Aliens",
+      "poster": "https://image.tmdb.org/t/p/w500/6X2hftdC8y78SKMSgfzeUItqaVq.jpg",
+      "description": "Did intelligent beings from outer space visit Earth thousands of years ago? From the age of the dinosaurs to ancient Egypt, from early cave drawings to continued mass sightings in the US, each episode gives historic depth to the questions, speculations, provocative controversies, first-hand accounts and grounded theories surrounding this age old debate.",
+      "releaseInfo": "2010",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt47021035",
+      "type": "series",
+      "name": "Cunk nói về điện ảnh",
+      "poster": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
+      "description": "Philomena Cunk bước vào hành trình khám phá lịch sử điện ảnh đầy hoành tráng trong loạt phim giả tài liệu tinh quái này, khiến các chuyên gia điện ảnh nhiều phen bối rối.",
+      "releaseInfo": "2026"
+    },
+    {
       "id": "tt0429434",
       "type": "series",
       "name": "Snapped",
@@ -91,15 +108,6 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt0271894",
-      "type": "series",
-      "name": "48 Hours",
-      "poster": "https://image.tmdb.org/t/p/w500/kniPe4BLIcj2WnErZcFeHo50q6B.jpg",
-      "description": "This newsmagazine series investigates intriguing crime and justice cases that touch on all aspects of the human experience. Over its long run, the show has helped exonerate wrongly convicted people, driven the reopening — and resolution — of cold cases, and changed numerous lives. CBS News correspondents offer an in-depth look into each story, with the emphasis on solving the mystery at its heart.",
-      "releaseInfo": "1988",
-      "imdbRating": "7.6"
-    },
-    {
       "id": "tt0200358",
       "type": "series",
       "name": "Omnibus",
@@ -109,31 +117,13 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt0400998",
+      "id": "tt0271894",
       "type": "series",
-      "name": "Democracy Now!",
-      "poster": "https://image.tmdb.org/t/p/w500/pwMvc40mOHyZ9IsFPTcW0Jdm57l.jpg",
-      "description": "A United States daily progressive, nonprofit, independently syndicated program of news, analysis, and opinion.",
-      "releaseInfo": "2001",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0181269",
-      "type": "series",
-      "name": "World in Action",
-      "poster": "https://image.tmdb.org/t/p/w500/ioyz1WHZrv3LQ5j6LSAcQh5fhLA.jpg",
-      "description": "World in Action was Granada Television’s flagship ITV current affairs series, running from 7 Jan 1963 to 7 Dec 1998, and built a reputation for film-led investigative reporting and a forceful editorial stance. Its journalism produced major public and political repercussions—including investigations associated with miscarriages of justice such as the Birmingham Six—and it also served as a platform for landmark documentary projects, including the first broadcast of “Seven Up!” as part of the strand in 1964.",
-      "releaseInfo": "1963",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt0077082",
-      "type": "series",
-      "name": "The South Bank Show",
-      "poster": "https://image.tmdb.org/t/p/w500/QBT2EAFORGpvrCY2sVLbrSj8tS.jpg",
-      "description": "The South Bank Show is a television arts magazine show produced by ITV between 1978 and 2010. A new series began on Sky Arts from 27 May 2012. Presented by Melvyn Bragg, the show aims to bring both high art and popular culture to a mass audience.",
-      "releaseInfo": "1978",
-      "imdbRating": "6.9"
+      "name": "48 Hours",
+      "poster": "https://image.tmdb.org/t/p/w500/kniPe4BLIcj2WnErZcFeHo50q6B.jpg",
+      "description": "This newsmagazine series investigates intriguing crime and justice cases that touch on all aspects of the human experience. Over its long run, the show has helped exonerate wrongly convicted people, driven the reopening — and resolution — of cold cases, and changed numerous lives. CBS News correspondents offer an in-depth look into each story, with the emphasis on solving the mystery at its heart.",
+      "releaseInfo": "1988",
+      "imdbRating": "7.6"
     },
     {
       "id": "tt0094416",
@@ -145,39 +135,13 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt0103396",
+      "id": "tt0181269",
       "type": "series",
-      "name": "Dateline",
-      "poster": "https://image.tmdb.org/t/p/w500/xj9zonhdomfBpEhZQmAON5u3CiB.jpg",
-      "description": "Dateline NBC, or simply Dateline, is a weekly American television newsmagazine series. It was previously the network's flagship newsmagazine, but now focuses mainly on true crime stories with only occasional editions that focus on other topics.",
-      "releaseInfo": "1992",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt1643266",
-      "type": "series",
-      "name": "Ancient Aliens",
-      "poster": "https://image.tmdb.org/t/p/w500/6X2hftdC8y78SKMSgfzeUItqaVq.jpg",
-      "description": "Did intelligent beings from outer space visit Earth thousands of years ago? From the age of the dinosaurs to ancient Egypt, from early cave drawings to continued mass sightings in the US, each episode gives historic depth to the questions, speculations, provocative controversies, first-hand accounts and grounded theories surrounding this age old debate.",
-      "releaseInfo": "2010",
+      "name": "World in Action",
+      "poster": "https://image.tmdb.org/t/p/w500/ioyz1WHZrv3LQ5j6LSAcQh5fhLA.jpg",
+      "description": "World in Action was Granada Television’s flagship ITV current affairs series, running from 7 Jan 1963 to 7 Dec 1998, and built a reputation for film-led investigative reporting and a forceful editorial stance. Its journalism produced major public and political repercussions—including investigations associated with miscarriages of justice such as the Birmingham Six—and it also served as a platform for landmark documentary projects, including the first broadcast of “Seven Up!” as part of the strand in 1964.",
+      "releaseInfo": "1963",
       "imdbRating": "7.0"
-    },
-    {
-      "id": "tt0896232",
-      "type": "series",
-      "name": "Intimate Portrait",
-      "poster": "https://image.tmdb.org/t/p/w500/3S3G8DTeWrXcQn1QQSfAZ9sWXk2.jpg",
-      "description": "Intimate Portrait is a biographical television series on the Lifetime Television cable network focusing on different celebrities, which includes interviews with each subject.\n\nAmong the people profiled were Grace Kelly, Natalie Wood, Carly Simon, Jackie Kennedy, Katharine Hepburn, Carol Burnett, Tanya Tucker, and Marla Maples.",
-      "releaseInfo": "1993",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt47021035",
-      "type": "series",
-      "name": "Cunk nói về điện ảnh",
-      "poster": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
-      "description": "Philomena Cunk bước vào hành trình khám phá lịch sử điện ảnh đầy hoành tráng trong loạt phim giả tài liệu tinh quái này, khiến các chuyên gia điện ảnh nhiều phen bối rối.",
-      "releaseInfo": "2026"
     },
     {
       "id": "tt0262990",
@@ -189,22 +153,22 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt0163503",
+      "id": "tt0077082",
       "type": "series",
-      "name": "Top Gear",
-      "poster": "https://image.tmdb.org/t/p/w500/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
-      "description": "Motoring programme featuring reviews of and reports about cars of all types.",
+      "name": "The South Bank Show",
+      "poster": "https://image.tmdb.org/t/p/w500/QBT2EAFORGpvrCY2sVLbrSj8tS.jpg",
+      "description": "The South Bank Show is a television arts magazine show produced by ITV between 1978 and 2010. A new series began on Sky Arts from 27 May 2012. Presented by Melvyn Bragg, the show aims to bring both high art and popular culture to a mass audience.",
       "releaseInfo": "1978",
-      "imdbRating": "8.4"
+      "imdbRating": "6.9"
     },
     {
-      "id": "tt0423652",
+      "id": "tt0400998",
       "type": "series",
-      "name": "The First 48",
-      "poster": "https://image.tmdb.org/t/p/w500/i6bSut4XPepaJ5VC6oG303iGKQU.jpg",
-      "description": "The First 48 follows detectives from around the country during these first critical hours as they race against time to find the suspect. Gritty and fast-paced, it takes viewers behind the scenes of real-life investigations with unprecedented access to crime scenes, autopsies, forensic processing, and interrogations.",
-      "releaseInfo": "2004",
-      "imdbRating": "8.2"
+      "name": "Democracy Now!",
+      "poster": "https://image.tmdb.org/t/p/w500/pwMvc40mOHyZ9IsFPTcW0Jdm57l.jpg",
+      "description": "A United States daily progressive, nonprofit, independently syndicated program of news, analysis, and opinion.",
+      "releaseInfo": "2001",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt0199248",
@@ -216,13 +180,30 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt0124932",
+      "id": "tt0896232",
       "type": "series",
-      "name": "20/20",
-      "poster": "https://image.tmdb.org/t/p/w500/7PeIlDjm9KviwuXMmvc7w5RGGNm.jpg",
-      "description": "20/20 is an American television newsmagazine that has been broadcast on ABC since June 6, 1978. Created by ABC News executive Roone Arledge, the show was designed similarly to CBS's 60 Minutes but focuses more on human interest stories than international and political subjects. The program's name derives from the \"20/20\" measurement of visual acuity.\n\nThe hour-long program has been a staple on Friday evenings for much of the time since it moved to that timeslot from Thursdays in September 1987, though special editions of the program occasionally air on other nights.",
-      "releaseInfo": "1978",
-      "imdbRating": "6.8"
+      "name": "Intimate Portrait",
+      "poster": "https://image.tmdb.org/t/p/w500/3S3G8DTeWrXcQn1QQSfAZ9sWXk2.jpg",
+      "description": "Intimate Portrait is a biographical television series on the Lifetime Television cable network focusing on different celebrities, which includes interviews with each subject.\n\nAmong the people profiled were Grace Kelly, Natalie Wood, Carly Simon, Jackie Kennedy, Katharine Hepburn, Carol Burnett, Tanya Tucker, and Marla Maples.",
+      "releaseInfo": "1993",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0103396",
+      "type": "series",
+      "name": "Dateline",
+      "poster": "https://image.tmdb.org/t/p/w500/xj9zonhdomfBpEhZQmAON5u3CiB.jpg",
+      "description": "Dateline NBC, or simply Dateline, is a weekly American television newsmagazine series. It was previously the network's flagship newsmagazine, but now focuses mainly on true crime stories with only occasional editions that focus on other topics.",
+      "releaseInfo": "1992",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt4888842",
+      "type": "series",
+      "name": "BBC Proms",
+      "poster": "https://image.tmdb.org/t/p/w500/605DvsE6xjYaJ3fYDRhnj0fmb2D.jpg",
+      "description": "The World's Greatest Classical Music Festival.  The BBC Proms is a classical music festival held every summer at the Royal Albert Hall in London, and in recent years has explored an innovative series of Proms around the UK with concerts in all four nations. Its aim: to bring the best in classical music to the widest possible audience, which remains true to founder-conductor Henry Wood’s original vision in 1895.  Whether you are a classical connoisseur or think classical music isn’t for you, there is something for everyone in the eight-week stretch of concerts.",
+      "releaseInfo": "1947"
     },
     {
       "id": "tt0318912",
@@ -234,21 +215,22 @@
       "imdbRating": "8.6"
     },
     {
-      "id": "tt0138956",
+      "id": "tt0163503",
       "type": "series",
-      "name": "Beyond Belief: Fact or Fiction",
-      "poster": "https://image.tmdb.org/t/p/w500/x6t4LPGYdCLqsdijZqSOxzic3Tj.jpg",
-      "description": "Can you tell the difference between fact and fiction? Several stories of strange, mysterious and incredible occurrences are chronicled during each episode. It is up to the viewer to decide which stories actually happened and which were completely fabricated by the show’s writers. The answer is revealed by Jonathan Frakes at the conclusion of each episode.",
-      "releaseInfo": "1997",
-      "imdbRating": "7.9"
+      "name": "Top Gear",
+      "poster": "https://image.tmdb.org/t/p/w500/7P7vi7RIn5qthQAZrOBIu8zA3pg.jpg",
+      "description": "Motoring programme featuring reviews of and reports about cars of all types.",
+      "releaseInfo": "1978",
+      "imdbRating": "8.4"
     },
     {
-      "id": "tt4888842",
+      "id": "tt0124932",
       "type": "series",
-      "name": "BBC Proms",
-      "poster": "https://image.tmdb.org/t/p/w500/605DvsE6xjYaJ3fYDRhnj0fmb2D.jpg",
-      "description": "The World's Greatest Classical Music Festival.  The BBC Proms is a classical music festival held every summer at the Royal Albert Hall in London, and in recent years has explored an innovative series of Proms around the UK with concerts in all four nations. Its aim: to bring the best in classical music to the widest possible audience, which remains true to founder-conductor Henry Wood’s original vision in 1895.  Whether you are a classical connoisseur or think classical music isn’t for you, there is something for everyone in the eight-week stretch of concerts.",
-      "releaseInfo": "1947"
+      "name": "20/20",
+      "poster": "https://image.tmdb.org/t/p/w500/7PeIlDjm9KviwuXMmvc7w5RGGNm.jpg",
+      "description": "20/20 is an American television newsmagazine that has been broadcast on ABC since June 6, 1978. Created by ABC News executive Roone Arledge, the show was designed similarly to CBS's 60 Minutes but focuses more on human interest stories than international and political subjects. The program's name derives from the \"20/20\" measurement of visual acuity.\n\nThe hour-long program has been a staple on Friday evenings for much of the time since it moved to that timeslot from Thursdays in September 1987, though special editions of the program occasionally air on other nights.",
+      "releaseInfo": "1978",
+      "imdbRating": "6.8"
     },
     {
       "id": "tt1020913",
@@ -260,22 +242,40 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt2039535",
+      "id": "tt0423652",
       "type": "series",
-      "name": "Click",
-      "poster": "https://image.tmdb.org/t/p/w500/osUNbnb0iVTRpyhNnO153ddfXBh.jpg",
-      "description": "Your user-friendly guide to the latest technology news, issues, gadgets and apps.",
-      "releaseInfo": "2000",
-      "imdbRating": "7.4"
+      "name": "The First 48",
+      "poster": "https://image.tmdb.org/t/p/w500/i6bSut4XPepaJ5VC6oG303iGKQU.jpg",
+      "description": "The First 48 follows detectives from around the country during these first critical hours as they race against time to find the suspect. Gritty and fast-paced, it takes viewers behind the scenes of real-life investigations with unprecedented access to crime scenes, autopsies, forensic processing, and interrogations.",
+      "releaseInfo": "2004",
+      "imdbRating": "8.2"
     },
     {
-      "id": "tt0486531",
+      "id": "tt0138956",
       "type": "series",
-      "name": "Independent Lens",
-      "poster": "https://image.tmdb.org/t/p/w500/3yIu0tVO1ybCUU1ySwbW8DVyxLL.jpg",
-      "description": "This acclaimed Emmy Award-winning anthology series features documentaries and a limited number of fiction films united by the creative freedom, artistic achievement and unflinching visions of their independent producers and featuring unforgettable stories about a unique individual, community or moment in history.",
-      "releaseInfo": "1999",
+      "name": "Beyond Belief: Fact or Fiction",
+      "poster": "https://image.tmdb.org/t/p/w500/x6t4LPGYdCLqsdijZqSOxzic3Tj.jpg",
+      "description": "Can you tell the difference between fact and fiction? Several stories of strange, mysterious and incredible occurrences are chronicled during each episode. It is up to the viewer to decide which stories actually happened and which were completely fabricated by the show’s writers. The answer is revealed by Jonathan Frakes at the conclusion of each episode.",
+      "releaseInfo": "1997",
       "imdbRating": "7.9"
+    },
+    {
+      "id": "tt3455408",
+      "type": "series",
+      "name": "The Curse of Oak Island",
+      "poster": "https://image.tmdb.org/t/p/w500/gtkxUUmHDF31iDUOlxQqUXmiU71.jpg",
+      "description": "Follow brothers Marty and Rick Lagina through their effort to find the speculated - and as of yet undiscovered - buried treasure believed to have been concealed through extraordinary means on Oak Island.",
+      "releaseInfo": "2014",
+      "imdbRating": "6.8"
+    },
+    {
+      "id": "tt2395695",
+      "type": "series",
+      "name": "Vũ Trụ",
+      "poster": "https://image.tmdb.org/t/p/w500/raiciGHqAfKLeLHpQ9oQ0tiaYvr.jpg",
+      "description": "Vũ Trụ (Cosmos) tiếp nối series phim tài liệu khám phá vũ trụ nổi tiếng Cosmos: A Pesonal Voyage. Series này sẽ giới thiệu các câu chuyện chưa từng được kể về cuộc hành trình tìm kiếm tri thức, đưa khán giả đến với các thế giới mới khắp thiên hà để tìm hiểu về vũ trụ cả trên một quy mô rộng lớn nhất lẫn nhỏ nhất. Phim gồm 3 phần. Phần 1: Đặc Biệt gồm 4 tập. Phần 2: Chuyến Du Hành Không Thời Gian gồm 13 tập. Phần 3: Những thế giới có thể sống được gồm 13 tập.",
+      "releaseInfo": "2014",
+      "imdbRating": "9.2"
     },
     {
       "id": "tt1043090",
@@ -305,22 +305,22 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt2395695",
+      "id": "tt0795174",
       "type": "series",
-      "name": "Vũ Trụ",
-      "poster": "https://image.tmdb.org/t/p/w500/raiciGHqAfKLeLHpQ9oQ0tiaYvr.jpg",
-      "description": "Vũ Trụ (Cosmos) tiếp nối series phim tài liệu khám phá vũ trụ nổi tiếng Cosmos: A Pesonal Voyage. Series này sẽ giới thiệu các câu chuyện chưa từng được kể về cuộc hành trình tìm kiếm tri thức, đưa khán giả đến với các thế giới mới khắp thiên hà để tìm hiểu về vũ trụ cả trên một quy mô rộng lớn nhất lẫn nhỏ nhất. Phim gồm 3 phần. Phần 1: Đặc Biệt gồm 4 tập. Phần 2: Chuyến Du Hành Không Thời Gian gồm 13 tập. Phần 3: Những thế giới có thể sống được gồm 13 tập.",
-      "releaseInfo": "2014",
-      "imdbRating": "9.2"
+      "name": "POV",
+      "poster": "https://image.tmdb.org/t/p/w500/2yEQ75DyAGIu6p6GTfI9cpWFxti.jpg",
+      "description": "The home for the world's boldest contemporary filmmakers, celebrating intriguing personal stories that spark conversation and inspire action.",
+      "releaseInfo": "1988",
+      "imdbRating": "8.1"
     },
     {
-      "id": "tt3455408",
+      "id": "tt2039535",
       "type": "series",
-      "name": "The Curse of Oak Island",
-      "poster": "https://image.tmdb.org/t/p/w500/gtkxUUmHDF31iDUOlxQqUXmiU71.jpg",
-      "description": "Follow brothers Marty and Rick Lagina through their effort to find the speculated - and as of yet undiscovered - buried treasure believed to have been concealed through extraordinary means on Oak Island.",
-      "releaseInfo": "2014",
-      "imdbRating": "6.8"
+      "name": "Click",
+      "poster": "https://image.tmdb.org/t/p/w500/osUNbnb0iVTRpyhNnO153ddfXBh.jpg",
+      "description": "Your user-friendly guide to the latest technology news, issues, gadgets and apps.",
+      "releaseInfo": "2000",
+      "imdbRating": "7.4"
     },
     {
       "id": "tt0229118",
@@ -332,30 +332,22 @@
       "imdbRating": "6.2"
     },
     {
-      "id": "tt10519126",
+      "id": "tt0486531",
       "type": "series",
-      "name": "World War Two",
-      "poster": "https://image.tmdb.org/t/p/w500/lAnsvN2f1vCGRQsky2MjbkN1P2I.jpg",
-      "description": "Follow the deadliest conflict in human history in real time, week by week, blow by blow.",
-      "releaseInfo": "2018",
-      "imdbRating": "9.1"
+      "name": "Independent Lens",
+      "poster": "https://image.tmdb.org/t/p/w500/3yIu0tVO1ybCUU1ySwbW8DVyxLL.jpg",
+      "description": "This acclaimed Emmy Award-winning anthology series features documentaries and a limited number of fiction films united by the creative freedom, artistic achievement and unflinching visions of their independent producers and featuring unforgettable stories about a unique individual, community or moment in history.",
+      "releaseInfo": "1999",
+      "imdbRating": "7.9"
     },
     {
-      "id": "tt31495561",
+      "id": "tt0795176",
       "type": "series",
-      "name": "Oddity Archive",
-      "poster": "https://image.tmdb.org/t/p/w500/xR3vmpzfzyhiEwaTO2BwUfeHY4a.jpg",
-      "description": "The Oddity Archive is a web series that revolves around the \"cultural dustbin\", especially as it pertains to media. The Archive also functions as an actual archive of sorts, with a modest collection of off-air Betamax and VHS recordings (about 400 total as of June, 2014). There's also a decent collection of ephemeral video, \"ripoff\" and \"drugstore\" LP's/cassettes/8-tracks, as well as (working) obsolete technology.",
-      "releaseInfo": "2012"
-    },
-    {
-      "id": "tt0795174",
-      "type": "series",
-      "name": "POV",
-      "poster": "https://image.tmdb.org/t/p/w500/2yEQ75DyAGIu6p6GTfI9cpWFxti.jpg",
-      "description": "The home for the world's boldest contemporary filmmakers, celebrating intriguing personal stories that spark conversation and inspire action.",
-      "releaseInfo": "1988",
-      "imdbRating": "8.1"
+      "name": "Hành Tinh Trái Đất",
+      "poster": "https://image.tmdb.org/t/p/w500/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
+      "description": "Hành Tinh Trái Đất của chúng ta thật đẹp và kì diệu - đẹp nhất, kì diệu nhất trong 10 hành tinh của hệ mặt trời. Planet Earth là một bộ phim tài liệu được dàn dựng công phu trong suốt 5 năm trời để tôn vinh vẻ đẹp ấy. Qua 11 phần của bộ phim này, bạn sẽ được chu du từ cực Nam tới cực Bắc, qua các Sa Mạc, rừng mưa, lên những dãy núi cao, lặn xuống dưới biển sâu, khám phá những hang động huyền bí v.v... rất thú vị và kích thích.",
+      "releaseInfo": "2006",
+      "imdbRating": "9.4"
     },
     {
       "id": "tt2326517",
@@ -367,13 +359,13 @@
       "imdbRating": "8.7"
     },
     {
-      "id": "tt0092322",
+      "id": "tt0247882",
       "type": "series",
-      "name": "Biography",
-      "poster": "https://image.tmdb.org/t/p/w500/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
-      "description": "Biography is a documentary television series. It was originally a half-hour filmed series produced for CBS by David Wolper from 1961 to 1964 and hosted by Mike Wallace. The A&E Network later re-ran it and has produced new episodes since 1987. The older version featured historical figures such as Helen Keller and Mark Twain, or long-dead entertainment figures such as Will Rogers or John Barrymore. The A&E series has placed the emphasis on such people as Marilyn Monroe, Elvis Presley, Plácido Domingo, Freddie Mercury, Jacqueline Kennedy Onassis, Eric Clapton, Pope John Paul II, Gene Tierney, Selena, Diego Rivera, Mao Zedong and Queen Elizabeth II, and fictional characters like The Phantom, Superman, Hamlet, Betty Boop, and Santa Claus. The program ended up profiling enough figures that in 1999, A&E spun it off into an entire network, The Biography Channel.",
-      "releaseInfo": "1987",
-      "imdbRating": "7.7"
+      "name": "Forensic Files",
+      "poster": "https://image.tmdb.org/t/p/w500/k7zrsnodHEe3UUdwHG207rjdbrB.jpg",
+      "description": "Real crimes, disease outbreaks and accidents around the world are solved by experts using scientific laboratory analysis which helps them find previously undetectable evidence. Brilliant scientific work helps convict the guilty and free the innocent.",
+      "releaseInfo": "1996",
+      "imdbRating": "8.8"
     },
     {
       "id": "tt13650480",
@@ -385,13 +377,13 @@
       "imdbRating": "6.5"
     },
     {
-      "id": "tt16124372",
+      "id": "tt10519126",
       "type": "series",
-      "name": "Behind the Bastards",
-      "poster": "https://image.tmdb.org/t/p/w500/k9bbO4oIl1xMFatWAbIDIcCGh6J.jpg",
-      "description": "There’s a reason the History Channel has produced hundreds of documentaries about Hitler but only a few about Dwight D. Eisenhower. Bad guys (and gals) are eternally fascinating. Behind the Bastards dives in past the Cliffs Notes of the worst humans in history and exposes the bizarre realities of their lives. Listeners will learn about the young adult novels that helped Hitler form his monstrous ideology, the founder of Blackwater’s insane quest to build his own Air Force, the bizarre lives of the sons and daughters of dictators and Saddam Hussein’s side career as a trashy romance novelist.",
+      "name": "World War Two",
+      "poster": "https://image.tmdb.org/t/p/w500/lAnsvN2f1vCGRQsky2MjbkN1P2I.jpg",
+      "description": "Follow the deadliest conflict in human history in real time, week by week, blow by blow.",
       "releaseInfo": "2018",
-      "imdbRating": "9.3"
+      "imdbRating": "9.1"
     },
     {
       "id": "tt0480780",
@@ -412,13 +404,39 @@
       "imdbRating": "7.9"
     },
     {
-      "id": "tt0247882",
+      "id": "tt0092322",
       "type": "series",
-      "name": "Forensic Files",
-      "poster": "https://image.tmdb.org/t/p/w500/k7zrsnodHEe3UUdwHG207rjdbrB.jpg",
-      "description": "Real crimes, disease outbreaks and accidents around the world are solved by experts using scientific laboratory analysis which helps them find previously undetectable evidence. Brilliant scientific work helps convict the guilty and free the innocent.",
-      "releaseInfo": "1996",
-      "imdbRating": "8.8"
+      "name": "Biography",
+      "poster": "https://image.tmdb.org/t/p/w500/8R9gswhn3Cpul7dmjMpLv4aPYrK.jpg",
+      "description": "Biography is a documentary television series. It was originally a half-hour filmed series produced for CBS by David Wolper from 1961 to 1964 and hosted by Mike Wallace. The A&E Network later re-ran it and has produced new episodes since 1987. The older version featured historical figures such as Helen Keller and Mark Twain, or long-dead entertainment figures such as Will Rogers or John Barrymore. The A&E series has placed the emphasis on such people as Marilyn Monroe, Elvis Presley, Plácido Domingo, Freddie Mercury, Jacqueline Kennedy Onassis, Eric Clapton, Pope John Paul II, Gene Tierney, Selena, Diego Rivera, Mao Zedong and Queen Elizabeth II, and fictional characters like The Phantom, Superman, Hamlet, Betty Boop, and Santa Claus. The program ended up profiling enough figures that in 1999, A&E spun it off into an entire network, The Biography Channel.",
+      "releaseInfo": "1987",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt31495561",
+      "type": "series",
+      "name": "Oddity Archive",
+      "poster": "https://image.tmdb.org/t/p/w500/xR3vmpzfzyhiEwaTO2BwUfeHY4a.jpg",
+      "description": "The Oddity Archive is a web series that revolves around the \"cultural dustbin\", especially as it pertains to media. The Archive also functions as an actual archive of sorts, with a modest collection of off-air Betamax and VHS recordings (about 400 total as of June, 2014). There's also a decent collection of ephemeral video, \"ripoff\" and \"drugstore\" LP's/cassettes/8-tracks, as well as (working) obsolete technology.",
+      "releaseInfo": "2012"
+    },
+    {
+      "id": "tt0108961",
+      "type": "series",
+      "name": "Time Team",
+      "poster": "https://image.tmdb.org/t/p/w500/1LXvcjdQMsb9094a4cNGdk0S6QC.jpg",
+      "description": "Time Team is a British television series which has been aired on British Channel 4 from 1994. Created by television producer Tim Taylor and presented by actor Tony Robinson, each episode featured a team of specialists carrying out an archaeological dig over a period of three days, with Robinson explaining the process in layman's terms. This team of specialists changed throughout the series' run, although has consistently included professional archaeologists such as Mick Aston, Carenza Lewis, Francis Pryor and Phil Harding. The sites excavated over the show's run have ranged in date from the Palaeolithic right through to the Second World War.",
+      "releaseInfo": "1994",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0364784",
+      "type": "series",
+      "name": "Austin City Limits",
+      "poster": "https://image.tmdb.org/t/p/w500/q5jxpBFJvwMeqMI7Rg5cqZPdE7V.jpg",
+      "description": "Now the longest-running music series in American television history, ACL showcases popular music legends and innovators from every genre.",
+      "releaseInfo": "1975",
+      "imdbRating": "8.4"
     },
     {
       "id": "tt35933375",
@@ -430,13 +448,13 @@
       "imdbRating": "7.3"
     },
     {
-      "id": "tt0200325",
+      "id": "tt4305162",
       "type": "series",
-      "name": "Antiques Roadshow",
-      "poster": "https://image.tmdb.org/t/p/w500/dvMcQd0JKyHCORvDaQRmxIbyqZq.jpg",
-      "description": "Antiques Roadshow is a British television show in which antiques appraisers travel to various regions of the United Kingdom to appraise antiques brought in by local people. It has been running since 1979. There are also international versions of the programme.",
-      "releaseInfo": "1979",
-      "imdbRating": "7.1"
+      "name": "Expedition Unknown",
+      "poster": "https://image.tmdb.org/t/p/w500/4OiM6apNckkqo04I7TO5VmQl65R.jpg",
+      "description": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
+      "releaseInfo": "2015",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt0324679",
@@ -457,6 +475,15 @@
       "imdbRating": "7.7"
     },
     {
+      "id": "tt0835010",
+      "type": "series",
+      "name": "How It's Made",
+      "poster": "https://image.tmdb.org/t/p/w500/jO3DKZyiEWQsEE6ji7IXwobDnl8.jpg",
+      "description": "Have you ever wondered how the products you use every day are made? How It's Made leads you through the process of how everyday products, such as apple juice, skateboards, engines, contact lenses, and many more objects are manufactured.",
+      "releaseInfo": "2001",
+      "imdbRating": "7.8"
+    },
+    {
       "id": "tt2076566",
       "type": "series",
       "name": "Mysteries at the Museum",
@@ -466,102 +493,22 @@
       "imdbRating": "8.1"
     },
     {
-      "id": "tt0364784",
+      "id": "tt8289930",
       "type": "series",
-      "name": "Austin City Limits",
-      "poster": "https://image.tmdb.org/t/p/w500/q5jxpBFJvwMeqMI7Rg5cqZPdE7V.jpg",
-      "description": "Now the longest-running music series in American television history, ACL showcases popular music legends and innovators from every genre.",
-      "releaseInfo": "1975",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt1408430",
-      "type": "series",
-      "name": "30 for 30",
-      "poster": "https://image.tmdb.org/t/p/w500/g1CdZEUcnVYypLOp8cfb7W9mSp2.jpg",
-      "description": "30 for 30 is the title for a series of documentary films airing on ESPN, its sister networks, and online highlighting interesting people and events in sports history. This currently includes four \"volumes\" of 30 episodes each, a 13-episode series under the ESPN Films Presents title in 2011–2012, and a series of 30 for 30 Shorts shown through the ESPN.com website. The series has also expanded to include Soccer Stories, which aired in advance of the 2014 FIFA World Cup, and audio podcasts.  This entry refers to the main Volumes of the series presented by ESPN",
-      "releaseInfo": "2009",
-      "imdbRating": "8.8"
-    },
-    {
-      "id": "tt52101992",
-      "type": "series",
-      "name": "TIMBERLAKE",
-      "poster": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
-      "description": "Sau 30 năm thành công vang dội nhưng cũng liên tục bị săm soi, Justin Timberlake nhìn vào cuộc sống hiện tại và suy ngẫm về những thị phi, những ồn ào trên truyền thông và cái giá của việc không bao giờ chậm lại.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt13514470",
-      "type": "series",
-      "name": "Sidemen",
-      "poster": "https://image.tmdb.org/t/p/w500/asetB1Lzs7d1fcXpeGGZCSI2HRw.jpg",
-      "description": "Welcome to the official Sidemen channel. The home of #SidemenSundays - We post new Sidemen videos every single Sunday!",
-      "releaseInfo": "2016",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt0144048",
-      "type": "series",
-      "name": "Gladiators",
-      "poster": "https://image.tmdb.org/t/p/w500/hkFimwvAkx76Y6eEdIgWSOuSyJP.jpg",
-      "description": "Gladiators is a British television entertainment series, produced by LWT for ITV, and broadcast between 10 October 1992 and 1 January 2000. It is an adaptation of the American format American Gladiators. The success of the British series spawned further adaptations in Australia and Sweden. The series was revived in 2008, before again being cancelled in 2009. The series was originally presented by John Fashanu and Ulrika Jonsson, however, Fashanu was replaced by Jeremy Guscott in 1997. Guscott left the series in 1998, and subsequently, Fashanu returned for the final series in 1999.",
-      "releaseInfo": "1992",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt0795176",
-      "type": "series",
-      "name": "Hành Tinh Trái Đất",
-      "poster": "https://image.tmdb.org/t/p/w500/bNcNxUtZ520d5de5s78onoiSiwQ.jpg",
-      "description": "Hành Tinh Trái Đất của chúng ta thật đẹp và kì diệu - đẹp nhất, kì diệu nhất trong 10 hành tinh của hệ mặt trời. Planet Earth là một bộ phim tài liệu được dàn dựng công phu trong suốt 5 năm trời để tôn vinh vẻ đẹp ấy. Qua 11 phần của bộ phim này, bạn sẽ được chu du từ cực Nam tới cực Bắc, qua các Sa Mạc, rừng mưa, lên những dãy núi cao, lặn xuống dưới biển sâu, khám phá những hang động huyền bí v.v... rất thú vị và kích thích.",
-      "releaseInfo": "2006",
-      "imdbRating": "9.4"
-    },
-    {
-      "id": "tt0450920",
-      "type": "series",
-      "name": "Intervention",
-      "poster": "https://image.tmdb.org/t/p/w500/voryX0sQ7NjWmkuYy13IZBqwT2d.jpg",
-      "description": "People whose uncontrollable addiction to drugs, alcohol or compulsive behavior has brought them to the brink of destruction and has devastated their family and friends are presented with a life-changing opportunity of intervention and rehab. Each addict must confront their darkest demons in order to begin their journey to recovery in the hopes that they can turn their lives around before it’s too late.",
-      "releaseInfo": "2005",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt0108961",
-      "type": "series",
-      "name": "Time Team",
-      "poster": "https://image.tmdb.org/t/p/w500/1LXvcjdQMsb9094a4cNGdk0S6QC.jpg",
-      "description": "Time Team is a British television series which has been aired on British Channel 4 from 1994. Created by television producer Tim Taylor and presented by actor Tony Robinson, each episode featured a team of specialists carrying out an archaeological dig over a period of three days, with Robinson explaining the process in layman's terms. This team of specialists changed throughout the series' run, although has consistently included professional archaeologists such as Mick Aston, Carenza Lewis, Francis Pryor and Phil Harding. The sites excavated over the show's run have ranged in date from the Palaeolithic right through to the Second World War.",
-      "releaseInfo": "1994",
+      "name": "Formula 1: Cuộc đua sống còn",
+      "poster": "https://image.tmdb.org/t/p/w500/xGOGjJFYYeRSoOpnhN9IHZTXIxj.jpg",
+      "description": "Mỗi mùa Công thức 1 khốc liệt, các tay đua, nhà quản lý và chủ đội đua đều dốc sức cho cuộc so tài tốc độ – dù ở trường đua hay cuộc sống thường nhật.",
+      "releaseInfo": "2019",
       "imdbRating": "8.5"
     },
     {
-      "id": "tt2202488",
+      "id": "tt0200325",
       "type": "series",
-      "name": "Mountain Men",
-      "poster": "https://image.tmdb.org/t/p/w500/6OnwNi6qU3fbiyUChoKndiw69rS.jpg",
-      "description": "Profiles of some of the men who choose to live off the grid in the unspoiled wilderness, where dangers like mudslides, falling trees and bears are all part of everyday life.",
-      "releaseInfo": "2012",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt0213372",
-      "type": "series",
-      "name": "That's Life!",
-      "poster": "https://image.tmdb.org/t/p/w500/w92eGLtdxJ037OQm80uZnkQ9G6W.jpg",
-      "description": "A magazine-style television series on BBC1 which was broadcast from May 1973 to June 1994, presented by Esther Rantzen, with various changes of co-presenters. The show presented hard-hitting investigations alongside satire and occasional light entertainment.",
-      "releaseInfo": "1973",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt0453422",
-      "type": "series",
-      "name": "Doctor Who Confidential",
-      "poster": "https://image.tmdb.org/t/p/w500/3TAO5VgSyICVTL5Hvv6L4V12nig.jpg",
-      "description": "Doctor Who Confidential is a documentary to complement the revival of the long-running British science fiction television series Doctor Who. Each episode was broadcast on BBC Three on Saturdays, immediately after the broadcast of the weekly television episode on BBC One. The running time of the first two series was 30 minutes, being extended to 45 minutes in the third. BBC Three also broadcast a cut-down edition of the programme, lasting 15 minutes, shown after the repeats on Sundays and Fridays and after the weekday evening repeats of earlier seasons.",
-      "releaseInfo": "2005",
-      "imdbRating": "8.0"
+      "name": "Antiques Roadshow",
+      "poster": "https://image.tmdb.org/t/p/w500/dvMcQd0JKyHCORvDaQRmxIbyqZq.jpg",
+      "description": "Antiques Roadshow is a British television show in which antiques appraisers travel to various regions of the United Kingdom to appraise antiques brought in by local people. It has been running since 1979. There are also international versions of the programme.",
+      "releaseInfo": "1979",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt36998986",
@@ -573,12 +520,74 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt22060992",
+      "id": "tt52101992",
       "type": "series",
-      "name": "On Patrol: First Shift",
-      "poster": "https://image.tmdb.org/t/p/w500/9WYmejW5eaiDpeC4vzSDZKZYAS.jpg",
-      "description": "Dan Abrams, Sean \"Sticks\" Larkin and Curtis Wilson discuss what's in store for the upcoming episode of On Patrol: Live and provide a sneak peak of the departments and officers that the cameras will be following. The hosts will also look back at the most memorable moments from past episodes including everything from police pursuits to encounters with unforgettable suspects, as well as inspiring acts of heroism and courage under fire.",
-      "releaseInfo": "2022",
+      "name": "TIMBERLAKE",
+      "poster": "https://image.tmdb.org/t/p/w500/AiiQODMn4rRUOCrIYEABnKyqbnD.jpg",
+      "description": "Sau 30 năm thành công vang dội nhưng cũng liên tục bị săm soi, Justin Timberlake nhìn vào cuộc sống hiện tại và suy ngẫm về những thị phi, những ồn ào trên truyền thông và cái giá của việc không bao giờ chậm lại.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt0450920",
+      "type": "series",
+      "name": "Intervention",
+      "poster": "https://image.tmdb.org/t/p/w500/voryX0sQ7NjWmkuYy13IZBqwT2d.jpg",
+      "description": "People whose uncontrollable addiction to drugs, alcohol or compulsive behavior has brought them to the brink of destruction and has devastated their family and friends are presented with a life-changing opportunity of intervention and rehab. Each addict must confront their darkest demons in order to begin their journey to recovery in the hopes that they can turn their lives around before it’s too late.",
+      "releaseInfo": "2005",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt1408430",
+      "type": "series",
+      "name": "30 for 30",
+      "poster": "https://image.tmdb.org/t/p/w500/g1CdZEUcnVYypLOp8cfb7W9mSp2.jpg",
+      "description": "30 for 30 is the title for a series of documentary films airing on ESPN, its sister networks, and online highlighting interesting people and events in sports history. This currently includes four \"volumes\" of 30 episodes each, a 13-episode series under the ESPN Films Presents title in 2011–2012, and a series of 30 for 30 Shorts shown through the ESPN.com website. The series has also expanded to include Soccer Stories, which aired in advance of the 2014 FIFA World Cup, and audio podcasts.  This entry refers to the main Volumes of the series presented by ESPN",
+      "releaseInfo": "2009",
+      "imdbRating": "8.8"
+    },
+    {
+      "id": "tt0144048",
+      "type": "series",
+      "name": "Gladiators",
+      "poster": "https://image.tmdb.org/t/p/w500/hkFimwvAkx76Y6eEdIgWSOuSyJP.jpg",
+      "description": "Gladiators is a British television entertainment series, produced by LWT for ITV, and broadcast between 10 October 1992 and 1 January 2000. It is an adaptation of the American format American Gladiators. The success of the British series spawned further adaptations in Australia and Sweden. The series was revived in 2008, before again being cancelled in 2009. The series was originally presented by John Fashanu and Ulrika Jonsson, however, Fashanu was replaced by Jeremy Guscott in 1997. Guscott left the series in 1998, and subsequently, Fashanu returned for the final series in 1999.",
+      "releaseInfo": "1992",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt5955168",
+      "type": "series",
+      "name": "Classic Albums",
+      "poster": "https://image.tmdb.org/t/p/w500/x5xTLD7VLIUY6h9O944QTkhkdsq.jpg",
+      "description": "A documentary series about pop and rock albums that are considered the best or most distinctive of a well-known band or musician or that exemplify a stage in the history of music.",
+      "releaseInfo": "1997",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt2202488",
+      "type": "series",
+      "name": "Mountain Men",
+      "poster": "https://image.tmdb.org/t/p/w500/6OnwNi6qU3fbiyUChoKndiw69rS.jpg",
+      "description": "Profiles of some of the men who choose to live off the grid in the unspoiled wilderness, where dangers like mudslides, falling trees and bears are all part of everyday life.",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt6413094",
+      "type": "series",
+      "name": "Urban Myths",
+      "poster": "https://image.tmdb.org/t/p/w500/aiL7kSSL0XNh4j4TIE4pO97cLZY.jpg",
+      "description": "Our Urban Myths are stories that have been passed down over time and have now become part of urban folklore. But are they true? We take a slightly tongue in cheek, mischievous – and deliberately ambiguous – look at what might have happened...",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0437700",
+      "type": "series",
+      "name": "America's Test Kitchen From Cook's Illustrated",
+      "poster": "https://image.tmdb.org/t/p/w500/g7SsdjJ2RJUu9WpRcg7iNedCqVh.jpg",
+      "description": "Equipment reviews, taste tests, and recipes from the test kitchen to the home cook. A team of test cooks that viewers have come to love and trust deconstruct recipes and reveal the test kitchen’s secrets to foolproof cooking at home.",
+      "releaseInfo": "2001",
       "imdbRating": "8.5"
     },
     {
@@ -591,51 +600,6 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt4305162",
-      "type": "series",
-      "name": "Expedition Unknown",
-      "poster": "https://image.tmdb.org/t/p/w500/4OiM6apNckkqo04I7TO5VmQl65R.jpg",
-      "description": "The adventures of Josh Gates as he investigates unsolved iconic stories across the globe.",
-      "releaseInfo": "2015",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt0212662",
-      "type": "series",
-      "name": "Get Real",
-      "poster": "https://image.tmdb.org/t/p/w500/kS1tXqVxXUtnmCVP8fp115EHGDg.jpg",
-      "description": "Get Real was a short-lived comedy-drama on the FOX Network centering on the fictional Green family of Los Angeles. It ran from September 1999 to April 2000. It starred Eric Christian Olsen and Anne Hathaway in very early roles, as the older siblings to central character of the series, youngest child, Kenny.",
-      "releaseInfo": "1999",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt0475900",
-      "type": "series",
-      "name": "Anthony Bourdain: No Reservations",
-      "poster": "https://image.tmdb.org/t/p/w500/97ZIHh3HfiiS0KNrScRRhxOVzPg.jpg",
-      "description": "Anthony Bourdain uncovers the best cuisine across the world. At each location, Tony dives headfirst into life's colorful and rich pageant, bringing his intellectual curiosity, empathy, wit and boundless appetite.",
-      "releaseInfo": "2005",
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt6413094",
-      "type": "series",
-      "name": "Urban Myths",
-      "poster": "https://image.tmdb.org/t/p/w500/aiL7kSSL0XNh4j4TIE4pO97cLZY.jpg",
-      "description": "Our Urban Myths are stories that have been passed down over time and have now become part of urban folklore. But are they true? We take a slightly tongue in cheek, mischievous – and deliberately ambiguous – look at what might have happened...",
-      "releaseInfo": "2017",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt5955168",
-      "type": "series",
-      "name": "Classic Albums",
-      "poster": "https://image.tmdb.org/t/p/w500/x5xTLD7VLIUY6h9O944QTkhkdsq.jpg",
-      "description": "A documentary series about pop and rock albums that are considered the best or most distinctive of a well-known band or musician or that exemplify a stage in the history of music.",
-      "releaseInfo": "1997",
-      "imdbRating": "8.4"
-    },
-    {
       "id": "tt14674086",
       "type": "series",
       "name": "Welcome to Wrexham",
@@ -645,40 +609,13 @@
       "imdbRating": "8.3"
     },
     {
-      "id": "tt0224884",
+      "id": "tt13514470",
       "type": "series",
-      "name": "Heritage Minutes",
-      "poster": "https://image.tmdb.org/t/p/w500/AbCdDJTjzSGP0jfMe1SySSlAJuy.jpg",
-      "description": "Heritage Minutes, also known officially as Historica Minutes: History by the Minute, are a series of sixty-second short films, each illustrating an important moment in Canadian history. They appear frequently on Canadian television and in cinemas before movies and are now also sold on DVD. The Minutes were first introduced on March 31, 1991 as part of a one-off heavily-promoted history quiz show hosted by Rex Murphy.\n\nThe thirteen original short films were broken up and run between shows on CBC Television and CTV Network. The continued broadcast of the Minutes and the production of new ones was pioneered by Charles Bronfman's CRB Foundation, Canada Post Power Broadcasting, and the National Film Board. They were devised, developed and largely narrated by noted Canadian broadcaster Patrick Watson, while the producer of the series was Robert Guy Scully. In 2009 Historica merged with The Dominion Institute to become The Historica-Dominion Institute.\n\nWhile the foundations have not paid networks to air Minutes, they have made them freely available, and in the early years paid to have them run in cinemas across the country. The Canadian Radio-television and Telecommunications Commission has ruled that Heritage Minutes are an \"on-going dramatic series\" thus each minute counts as ninety-seconds of a station's Canadian content requirements.",
-      "releaseInfo": "1991",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0207933",
-      "type": "series",
-      "name": "Twice in a Lifetime",
-      "poster": "https://image.tmdb.org/t/p/w500/Idn583Aa0knxM5P4SWqellWNUb.jpg",
-      "description": "Prematurely deceased people are given the opportunity to correct something that went wrong in their lives and thus change them for the better.",
-      "releaseInfo": "1999",
-      "imdbRating": "7.2"
-    },
-    {
-      "id": "tt0044296",
-      "type": "series",
-      "name": "This Is Your Life",
-      "poster": "https://image.tmdb.org/t/p/w500/ot1iWBTekpduO2q6TFto7zj2hf.jpg",
-      "description": "This Is Your Life is an American television documentary series broadcast on NBC, originally hosted by its producer, Ralph Edwards from 1952 to 1961. In the show, the host surprises a guest, and proceeds to take them through their life in front of an audience, including special guest appearances by colleagues, friends and family.\n\nEdwards revived the show in 1971-72, while Joseph Campanella hosted a version in 1983. Edwards returned for some specials in the late 1980s, before his death in 2005. The show originated as a radio show on NBC Radio airing from 1948 to 1952.",
-      "releaseInfo": "1952",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt0159156",
-      "type": "series",
-      "name": "Behind the Music",
-      "poster": "https://image.tmdb.org/t/p/w500/pMnNFb6eFKF5edRh62Km2IqfdAG.jpg",
-      "description": "An intimate look into the personal lives of pop music's greatest and most influential artists.",
-      "releaseInfo": "1997",
-      "imdbRating": "7.4"
+      "name": "Sidemen",
+      "poster": "https://image.tmdb.org/t/p/w500/asetB1Lzs7d1fcXpeGGZCSI2HRw.jpg",
+      "description": "Welcome to the official Sidemen channel. The home of #SidemenSundays - We post new Sidemen videos every single Sunday!",
+      "releaseInfo": "2016",
+      "imdbRating": "8.2"
     },
     {
       "id": "tt10324164",
@@ -690,184 +627,40 @@
       "imdbRating": "8.4"
     },
     {
-      "id": "tt0398474",
+      "id": "tt0453422",
       "type": "series",
-      "name": "Get Out",
-      "poster": "https://image.tmdb.org/t/p/w500/4enKx01RBR2Z3eZKXI9RrS0lRdN.jpg",
-      "description": "Join gorgeous hosts of today's best travel series, as they take viewers to exciting locations to experience all of the local color, fun, and nightlife from famous cities around the world. From South Beach to the Bahamas, Get Out! traverses the globe looking for the hip, trendy, and cool!",
-      "releaseInfo": "2003",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt0299368",
-      "type": "series",
-      "name": "Project Greenlight",
-      "poster": "https://image.tmdb.org/t/p/w500/btfaO49QyHr2v73A0c7WpTfGxpD.jpg",
-      "description": "Project Greenlight is a television series focusing on first-time filmmakers being given the chance to direct a feature film. It was created by Alex Keledjian, developed by Eli Holzman and produced by Ben Affleck, Matt Damon, Sean Bailey, and Chris Moore through their production company LivePlanet, along with Miramax Films. Project Greenlight first aired on HBO for two seasons before moving to Bravo for season three.",
-      "releaseInfo": "2001",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt0244912",
-      "type": "series",
-      "name": "MotorWeek",
-      "poster": "https://image.tmdb.org/t/p/w500/7fcKYElBFrNe3INyI3DiHIqo0e6.jpg",
-      "description": "This award-winning weekly automotive magazine provides unbiased, consumer-oriented car news with feature stories on related topics.",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0429466",
-      "type": "series",
-      "name": "Who Do You Think You Are?",
-      "poster": "https://image.tmdb.org/t/p/w500/v7vzsmEDVDzUgEuiMAMRdyh0abW.jpg",
-      "description": "A British genealogy documentary series in which celebrities trace their ancestry, discovering secrets and surprises from their past.",
-      "releaseInfo": "2004",
+      "name": "Doctor Who Confidential",
+      "poster": "https://image.tmdb.org/t/p/w500/3TAO5VgSyICVTL5Hvv6L4V12nig.jpg",
+      "description": "Doctor Who Confidential is a documentary to complement the revival of the long-running British science fiction television series Doctor Who. Each episode was broadcast on BBC Three on Saturdays, immediately after the broadcast of the weekly television episode on BBC One. The running time of the first two series was 30 minutes, being extended to 45 minutes in the third. BBC Three also broadcast a cut-down edition of the programme, lasting 15 minutes, shown after the repeats on Sundays and Fridays and after the weekday evening repeats of earlier seasons.",
+      "releaseInfo": "2005",
       "imdbRating": "8.0"
     },
     {
-      "id": "tt8289930",
+      "id": "tt0212662",
       "type": "series",
-      "name": "Formula 1: Cuộc đua sống còn",
-      "poster": "https://image.tmdb.org/t/p/w500/xGOGjJFYYeRSoOpnhN9IHZTXIxj.jpg",
-      "description": "Mỗi mùa Công thức 1 khốc liệt, các tay đua, nhà quản lý và chủ đội đua đều dốc sức cho cuộc so tài tốc độ – dù ở trường đua hay cuộc sống thường nhật.",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt2908778",
-      "type": "series",
-      "name": "Core Kyoto",
-      "poster": "https://image.tmdb.org/t/p/w500/A0Ql5qMOpBzKKgw0yNm68ckfPZt.jpg",
-      "description": "The timeless heart of Japan's ancient capital. Against its rich backdrop of culture and tradition, today's Kyoto continues to innovate and inspire.",
-      "releaseInfo": "2013",
-      "imdbRating": "8.2"
-    },
-    {
-      "id": "tt0437700",
-      "type": "series",
-      "name": "America's Test Kitchen From Cook's Illustrated",
-      "poster": "https://image.tmdb.org/t/p/w500/g7SsdjJ2RJUu9WpRcg7iNedCqVh.jpg",
-      "description": "Equipment reviews, taste tests, and recipes from the test kitchen to the home cook. A team of test cooks that viewers have come to love and trust deconstruct recipes and reveal the test kitchen’s secrets to foolproof cooking at home.",
-      "releaseInfo": "2001",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt4038774",
-      "type": "series",
-      "name": "The Heartland Series",
-      "poster": "https://image.tmdb.org/t/p/w500/tPe4fnuEOMHbSzomOulMnjQif6k.jpg",
-      "description": "The Heartland Series is a series of television programs about the culture of Appalachia, produced by WBIR-TV of Knoxville, Tennessee, over the 25-year period 1984 through 2009. The series has been produced on a limited basis since 2010.",
-      "releaseInfo": "1984",
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt0362355",
-      "type": "series",
-      "name": "Most Haunted",
-      "poster": "https://image.tmdb.org/t/p/w500/x5GYZMx8QM5y5ca6EdUIsCpyRJm.jpg",
-      "description": "Most Haunted is a British paranormal mystery documentary reality television series. The series was first shown on 25 May, 2002 and ended on 21 July, 2010. Led by Yvette Fielding, the programme investigated purported paranormal activity in many locations in the United Kingdom, Republic of Ireland and other countries. It was produced by Antix Productions and broadcast on the satellite and cable channels Living TV, Livingit, and Channel One. In the United States it was broadcast on the Travel Channel.\n\nIt is now on Pluto TV with new episodes.",
-      "releaseInfo": "2002",
-      "imdbRating": "5.0"
-    },
-    {
-      "id": "tt0446622",
-      "type": "series",
-      "name": "Hard Knocks",
-      "poster": "https://image.tmdb.org/t/p/w500/3u3XqybD6Fu9dyOMJn2nBN9qzs8.jpg",
-      "description": "An inside look at NFL training camps. From the top coaches to the rookies trying to make the team, Hard Knocks showcases what it takes to be in the NFL.",
-      "releaseInfo": "2001",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt0484243",
-      "type": "series",
-      "name": "A Haunting",
-      "poster": "https://image.tmdb.org/t/p/w500/c7GMWnH8Bl9UCZYQ5UzExiYqkD8.jpg",
-      "description": "These are the true stories of the innocent and the unimaginable. Based on true events, A Haunting dramatises some of the scariest stories, revealing a world in which tragedy, suicide and murder have left psychic impressions so powerful that innocent people become forced to deal with them decades later. Through mesmerizing first-person accounts, the mystery and origin of each haunting is powerfully revealed and leaves a lingering sense that life—and death—are much stronger then anyone could have possibly imagined.",
-      "releaseInfo": "2005",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt9016022",
-      "type": "series",
-      "name": "Basketball: A Love Story",
-      "poster": "https://image.tmdb.org/t/p/w500/7At8dfNNXs9hnx2ZgTRyGMlwcA1.jpg",
-      "description": "'Basketball: A Love Story' is a series of 62 interconnected short stories that creates a vibrant mosaic of the game, featuring 165 exclusive interviews. The cast encompasses basketball's most prominent figures and explores the complex nature of love as it relates to the game.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt0835010",
-      "type": "series",
-      "name": "How It's Made",
-      "poster": "https://image.tmdb.org/t/p/w500/jO3DKZyiEWQsEE6ji7IXwobDnl8.jpg",
-      "description": "Have you ever wondered how the products you use every day are made? How It's Made leads you through the process of how everyday products, such as apple juice, skateboards, engines, contact lenses, and many more objects are manufactured.",
-      "releaseInfo": "2001",
-      "imdbRating": "7.8"
-    },
-    {
-      "id": "tt0108700",
-      "type": "series",
-      "name": "Baseball",
-      "poster": "https://image.tmdb.org/t/p/w500/A7ipomak3AXCgQuhJR8fUMLFfdV.jpg",
-      "description": "The history of the sport of baseball in America, told through archival photos, film footage, and the words of those who contributed to the game in each era. Writers, historians, players, baseball personnel, and fans review key events and the significance of the game in America's history.",
-      "releaseInfo": "1994",
-      "imdbRating": "9.2"
-    },
-    {
-      "id": "tt6079604",
-      "type": "series",
-      "name": "Ambulance",
-      "poster": "https://image.tmdb.org/t/p/w500/lDCMZPoPaMeNnHfqBjLyI05i9ug.jpg",
-      "description": "Insight into the London, West Midlands and North West of England ambulance services, from the highly-pressurised control room to the crews on the streets. Ambulance provides an honest 360-degree snapshot of the daily dilemmas and pressures.",
-      "releaseInfo": "2016",
-      "imdbRating": "8.5"
-    },
-    {
-      "id": "tt5491994",
-      "type": "series",
-      "name": "Hành Tinh Trái Đất 2",
-      "poster": "https://image.tmdb.org/t/p/w500/5maYKYzWpE68ycxGh1luu4P2LOS.jpg",
-      "description": "Trải nghiệm thế giới từ góc nhìn của chính động vật. Từ những cảnh tượng kỳ diệu của động vật hoang dã đến những cuộc chạm trán bất ngờ, Hành Tinh Trái Đất 2 mang đến cho bạn trải nghiệm gần gũi hơn bao giờ hết.",
-      "releaseInfo": "2016",
-      "imdbRating": "9.4"
-    },
-    {
-      "id": "tt6423200",
-      "type": "series",
-      "name": "Bargain-Loving Brits in the Sun",
-      "poster": "https://image.tmdb.org/t/p/w500/u4JyiNIOMmcKUC99ZSjIZ4uK77Z.jpg",
-      "description": "Series following the Brits who have moved to Benidorm for a low-cost life full of sun and fun.",
-      "releaseInfo": "2016",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt0790397",
-      "type": "series",
-      "name": "Where Are They Now?",
-      "poster": "https://images.metahub.space/poster/small/tt0790397/img",
-      "description": "Where Are They Now? was a television series on VH1 that featured past celebrities and updated on their current professional and personal status. Each episode was dedicated to another genre.\n\nThough not always in sequence, some episodes were a continuation of the motif of episodes from the past. Those episodes sometimes had Roman numerals in their title to signify their sequel status.",
+      "name": "Get Real",
+      "poster": "https://image.tmdb.org/t/p/w500/kS1tXqVxXUtnmCVP8fp115EHGDg.jpg",
+      "description": "Get Real was a short-lived comedy-drama on the FOX Network centering on the fictional Green family of Los Angeles. It ran from September 1999 to April 2000. It starred Eric Christian Olsen and Anne Hathaway in very early roles, as the older siblings to central character of the series, youngest child, Kenny.",
       "releaseInfo": "1999",
-      "imdbRating": "7.6"
+      "imdbRating": "7.4"
     },
     {
-      "id": "tt2223298",
+      "id": "tt21104632",
       "type": "series",
-      "name": "Salvage Hunters",
-      "poster": "https://image.tmdb.org/t/p/w500/l01tfkunPY0LEVZiENIvVF9XOyr.jpg",
-      "description": "Meet modern-day treasure hunter Drew Pritchard. With demanding customers, high turnover, and one of the biggest decorative salvage yards in the UK, Drew is constantly on the road, crisscrossing the country in search of derelict gems and forgotten remnants. Drew loves the thrill of the hunt and while he gets his hands dirty in the country's architectural backwaters, his crack team of restorers is back at the shop giving old and rare finds a new lease on life.",
-      "releaseInfo": "2011",
+      "name": "WWE Rivals",
+      "poster": "https://image.tmdb.org/t/p/w500/hfI96xQVkTOIhlLARf6LKxgCGqW.jpg",
+      "description": "Actor and former WWE writer Freddie Prinze Jr. leads a roundtable discussion of WWE luminaries to delve into the storylines and dynamic characters behind the epic battles that built WWE. Each one-hour episode features archival footage from WWE’s library as well as interviews with the Legends involved and the Superstars who watched these rivalries unfold.",
+      "releaseInfo": "2022",
       "imdbRating": "7.8"
     },
     {
-      "id": "tt12574336",
+      "id": "tt0213372",
       "type": "series",
-      "name": "Homemade",
-      "poster": "https://image.tmdb.org/t/p/w500/26GU1SxoQ70jTdLxje0spWjRo0V.jpg",
-      "description": "Acclaimed filmmakers from around the world channel their creativity during COVID-19 isolation with this diverse, genre-spanning collection of short films.",
-      "releaseInfo": "2020",
-      "imdbRating": "6.1"
+      "name": "That's Life!",
+      "poster": "https://image.tmdb.org/t/p/w500/w92eGLtdxJ037OQm80uZnkQ9G6W.jpg",
+      "description": "A magazine-style television series on BBC1 which was broadcast from May 1973 to June 1994, presented by Esther Rantzen, with various changes of co-presenters. The show presented hard-hitting investigations alongside satire and occasional light entertainment.",
+      "releaseInfo": "1973",
+      "imdbRating": "7.0"
     },
     {
       "id": "tt2169245",
@@ -879,22 +672,229 @@
       "imdbRating": "7.6"
     },
     {
-      "id": "tt0094415",
+      "id": "tt0299368",
       "type": "series",
-      "name": "America's Most Wanted",
-      "poster": "https://image.tmdb.org/t/p/w500/7ICJgQPSkf7ppVBD15teVuEL9iD.jpg",
-      "description": "Presented by Walsh, the show profiles and assist law enforcement in the apprehension of fugitives wanted for numerous crimes, including murder, rape, kidnapping, child molestation, white-collar crime, organized crime, armed robbery, gang violence, and terrorism, and also many of whom are currently on the FBI Ten Most Wanted Fugitives list.",
-      "releaseInfo": "1988",
+      "name": "Project Greenlight",
+      "poster": "https://image.tmdb.org/t/p/w500/btfaO49QyHr2v73A0c7WpTfGxpD.jpg",
+      "description": "Project Greenlight is a television series focusing on first-time filmmakers being given the chance to direct a feature film. It was created by Alex Keledjian, developed by Eli Holzman and produced by Ben Affleck, Matt Damon, Sean Bailey, and Chris Moore through their production company LivePlanet, along with Miramax Films. Project Greenlight first aired on HBO for two seasons before moving to Bravo for season three.",
+      "releaseInfo": "2001",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt0475900",
+      "type": "series",
+      "name": "Anthony Bourdain: No Reservations",
+      "poster": "https://image.tmdb.org/t/p/w500/97ZIHh3HfiiS0KNrScRRhxOVzPg.jpg",
+      "description": "Anthony Bourdain uncovers the best cuisine across the world. At each location, Tony dives headfirst into life's colorful and rich pageant, bringing his intellectual curiosity, empathy, wit and boundless appetite.",
+      "releaseInfo": "2005",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt0484243",
+      "type": "series",
+      "name": "A Haunting",
+      "poster": "https://image.tmdb.org/t/p/w500/c7GMWnH8Bl9UCZYQ5UzExiYqkD8.jpg",
+      "description": "These are the true stories of the innocent and the unimaginable. Based on true events, A Haunting dramatises some of the scariest stories, revealing a world in which tragedy, suicide and murder have left psychic impressions so powerful that innocent people become forced to deal with them decades later. Through mesmerizing first-person accounts, the mystery and origin of each haunting is powerfully revealed and leaves a lingering sense that life—and death—are much stronger then anyone could have possibly imagined.",
+      "releaseInfo": "2005",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt0108700",
+      "type": "series",
+      "name": "Baseball",
+      "poster": "https://image.tmdb.org/t/p/w500/A7ipomak3AXCgQuhJR8fUMLFfdV.jpg",
+      "description": "The history of the sport of baseball in America, told through archival photos, film footage, and the words of those who contributed to the game in each era. Writers, historians, players, baseball personnel, and fans review key events and the significance of the game in America's history.",
+      "releaseInfo": "1994",
+      "imdbRating": "9.2"
+    },
+    {
+      "id": "tt16124372",
+      "type": "series",
+      "name": "Behind the Bastards",
+      "poster": "https://image.tmdb.org/t/p/w500/k9bbO4oIl1xMFatWAbIDIcCGh6J.jpg",
+      "description": "There’s a reason the History Channel has produced hundreds of documentaries about Hitler but only a few about Dwight D. Eisenhower. Bad guys (and gals) are eternally fascinating. Behind the Bastards dives in past the Cliffs Notes of the worst humans in history and exposes the bizarre realities of their lives. Listeners will learn about the young adult novels that helped Hitler form his monstrous ideology, the founder of Blackwater’s insane quest to build his own Air Force, the bizarre lives of the sons and daughters of dictators and Saddam Hussein’s side career as a trashy romance novelist.",
+      "releaseInfo": "2018",
+      "imdbRating": "9.3"
+    },
+    {
+      "id": "tt9253866",
+      "type": "series",
+      "name": "Hành tinh của chúng ta",
+      "poster": "https://image.tmdb.org/t/p/w500/wRSnArnQBmeUYb5GWDU595bGsBr.jpg",
+      "description": "Loạt phim tài liệu đầy tham vọng với phạm vi ấn tượng đưa ta trải nghiệm vẻ đẹp tự nhiên của Trái đất và nghiên cứu cách khí hậu thay đổi tác động lên mọi sinh vật sống.",
+      "releaseInfo": "2019",
+      "imdbRating": "9.2"
+    },
+    {
+      "id": "tt5737432",
+      "type": "series",
+      "name": "The Nineties",
+      "poster": "https://image.tmdb.org/t/p/w500/c342XIOS93CIB5uafzOUDGIVqwe.jpg",
+      "description": "Hit rewind and explore the most iconic moments and influential people of The Nineties, the decade that gave us the Internet, DVDs, and other cultural and political milestones.",
+      "releaseInfo": "2017",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0207933",
+      "type": "series",
+      "name": "Twice in a Lifetime",
+      "poster": "https://image.tmdb.org/t/p/w500/Idn583Aa0knxM5P4SWqellWNUb.jpg",
+      "description": "Prematurely deceased people are given the opportunity to correct something that went wrong in their lives and thus change them for the better.",
+      "releaseInfo": "1999",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0398474",
+      "type": "series",
+      "name": "Get Out",
+      "poster": "https://image.tmdb.org/t/p/w500/4enKx01RBR2Z3eZKXI9RrS0lRdN.jpg",
+      "description": "Join gorgeous hosts of today's best travel series, as they take viewers to exciting locations to experience all of the local color, fun, and nightlife from famous cities around the world. From South Beach to the Bahamas, Get Out! traverses the globe looking for the hip, trendy, and cool!",
+      "releaseInfo": "2003",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt5491994",
+      "type": "series",
+      "name": "Hành Tinh Trái Đất 2",
+      "poster": "https://image.tmdb.org/t/p/w500/5maYKYzWpE68ycxGh1luu4P2LOS.jpg",
+      "description": "Trải nghiệm thế giới từ góc nhìn của chính động vật. Từ những cảnh tượng kỳ diệu của động vật hoang dã đến những cuộc chạm trán bất ngờ, Hành Tinh Trái Đất 2 mang đến cho bạn trải nghiệm gần gũi hơn bao giờ hết.",
+      "releaseInfo": "2016",
+      "imdbRating": "9.4"
+    },
+    {
+      "id": "tt4038774",
+      "type": "series",
+      "name": "The Heartland Series",
+      "poster": "https://image.tmdb.org/t/p/w500/tPe4fnuEOMHbSzomOulMnjQif6k.jpg",
+      "description": "The Heartland Series is a series of television programs about the culture of Appalachia, produced by WBIR-TV of Knoxville, Tennessee, over the 25-year period 1984 through 2009. The series has been produced on a limited basis since 2010.",
+      "releaseInfo": "1984",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt2912216",
+      "type": "series",
+      "name": "Fatal Attraction",
+      "poster": "https://image.tmdb.org/t/p/w500/2n9YUEkAUbkrPVXmsqg2PlmheoS.jpg",
+      "description": "Each pulse-pounding hour-long episode centers around an incredible and dangerous romance. Shocking crime, kidnapping or even murder is only half of the story! In the end, the “true love” that draws these couples together isn’t the kind that celebrates silver anniversaries – instead it leads to cross-country manhunts, bizarre cover-ups and dramatic trials. Driven by powerful, real-life stories, Fatal Attraction weaves together intimate, first-person interviews, exclusive interrogation footage and rare archival material. Along the way, it gives you a glimpse into the dark heart of a dangerous romance. Listen as the key players, family of the survivors and those that investigated the horrific crimes reveal the secrets to each sordid tale. Fatal Attraction… because love doesn’t just hurt, it can kill!",
+      "releaseInfo": "2013",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt6079604",
+      "type": "series",
+      "name": "Ambulance",
+      "poster": "https://image.tmdb.org/t/p/w500/lDCMZPoPaMeNnHfqBjLyI05i9ug.jpg",
+      "description": "Insight into the London, West Midlands and North West of England ambulance services, from the highly-pressurised control room to the crews on the streets. Ambulance provides an honest 360-degree snapshot of the daily dilemmas and pressures.",
+      "releaseInfo": "2016",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0159156",
+      "type": "series",
+      "name": "Behind the Music",
+      "poster": "https://image.tmdb.org/t/p/w500/pMnNFb6eFKF5edRh62Km2IqfdAG.jpg",
+      "description": "An intimate look into the personal lives of pop music's greatest and most influential artists.",
+      "releaseInfo": "1997",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt2908778",
+      "type": "series",
+      "name": "Core Kyoto",
+      "poster": "https://image.tmdb.org/t/p/w500/A0Ql5qMOpBzKKgw0yNm68ckfPZt.jpg",
+      "description": "The timeless heart of Japan's ancient capital. Against its rich backdrop of culture and tradition, today's Kyoto continues to innovate and inspire.",
+      "releaseInfo": "2013",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt0244912",
+      "type": "series",
+      "name": "MotorWeek",
+      "poster": "https://image.tmdb.org/t/p/w500/7fcKYElBFrNe3INyI3DiHIqo0e6.jpg",
+      "description": "This award-winning weekly automotive magazine provides unbiased, consumer-oriented car news with feature stories on related topics.",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt0362355",
+      "type": "series",
+      "name": "Most Haunted",
+      "poster": "https://image.tmdb.org/t/p/w500/x5GYZMx8QM5y5ca6EdUIsCpyRJm.jpg",
+      "description": "Most Haunted is a British paranormal mystery documentary reality television series. The series was first shown on 25 May, 2002 and ended on 21 July, 2010. Led by Yvette Fielding, the programme investigated purported paranormal activity in many locations in the United Kingdom, Republic of Ireland and other countries. It was produced by Antix Productions and broadcast on the satellite and cable channels Living TV, Livingit, and Channel One. In the United States it was broadcast on the Travel Channel.\n\nIt is now on Pluto TV with new episodes.",
+      "releaseInfo": "2002",
+      "imdbRating": "5.0"
+    },
+    {
+      "id": "tt0429466",
+      "type": "series",
+      "name": "Who Do You Think You Are?",
+      "poster": "https://image.tmdb.org/t/p/w500/v7vzsmEDVDzUgEuiMAMRdyh0abW.jpg",
+      "description": "A British genealogy documentary series in which celebrities trace their ancestry, discovering secrets and surprises from their past.",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt0421099",
+      "type": "series",
+      "name": "Grand Designs",
+      "poster": "https://image.tmdb.org/t/p/w500/4UiJCgR77N7cd8eJ4tolxhs8fGX.jpg",
+      "description": "British television series which features unusual and often elaborate architectural homebuilding projects.",
+      "releaseInfo": "1999",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt2223298",
+      "type": "series",
+      "name": "Salvage Hunters",
+      "poster": "https://image.tmdb.org/t/p/w500/l01tfkunPY0LEVZiENIvVF9XOyr.jpg",
+      "description": "Meet modern-day treasure hunter Drew Pritchard. With demanding customers, high turnover, and one of the biggest decorative salvage yards in the UK, Drew is constantly on the road, crisscrossing the country in search of derelict gems and forgotten remnants. Drew loves the thrill of the hunt and while he gets his hands dirty in the country's architectural backwaters, his crack team of restorers is back at the shop giving old and rare finds a new lease on life.",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt22060992",
+      "type": "series",
+      "name": "On Patrol: First Shift",
+      "poster": "https://image.tmdb.org/t/p/w500/9WYmejW5eaiDpeC4vzSDZKZYAS.jpg",
+      "description": "Dan Abrams, Sean \"Sticks\" Larkin and Curtis Wilson discuss what's in store for the upcoming episode of On Patrol: Live and provide a sneak peak of the departments and officers that the cameras will be following. The hosts will also look back at the most memorable moments from past episodes including everything from police pursuits to encounters with unforgettable suspects, as well as inspiring acts of heroism and courage under fire.",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5"
+    },
+    {
+      "id": "tt0224884",
+      "type": "series",
+      "name": "Heritage Minutes",
+      "poster": "https://image.tmdb.org/t/p/w500/AbCdDJTjzSGP0jfMe1SySSlAJuy.jpg",
+      "description": "Heritage Minutes, also known officially as Historica Minutes: History by the Minute, are a series of sixty-second short films, each illustrating an important moment in Canadian history. They appear frequently on Canadian television and in cinemas before movies and are now also sold on DVD. The Minutes were first introduced on March 31, 1991 as part of a one-off heavily-promoted history quiz show hosted by Rex Murphy.\n\nThe thirteen original short films were broken up and run between shows on CBC Television and CTV Network. The continued broadcast of the Minutes and the production of new ones was pioneered by Charles Bronfman's CRB Foundation, Canada Post Power Broadcasting, and the National Film Board. They were devised, developed and largely narrated by noted Canadian broadcaster Patrick Watson, while the producer of the series was Robert Guy Scully. In 2009 Historica merged with The Dominion Institute to become The Historica-Dominion Institute.\n\nWhile the foundations have not paid networks to air Minutes, they have made them freely available, and in the early years paid to have them run in cinemas across the country. The Canadian Radio-television and Telecommunications Commission has ruled that Heritage Minutes are an \"on-going dramatic series\" thus each minute counts as ninety-seconds of a station's Canadian content requirements.",
+      "releaseInfo": "1991",
       "imdbRating": "7.2"
     },
     {
-      "id": "tt14361280",
+      "id": "tt2078690",
       "type": "series",
-      "name": "Half as Interesting",
-      "poster": "https://image.tmdb.org/t/p/w500/monyketekdOcuLDxxbqt6t2BYDo.jpg",
-      "description": "Half as Interesting is an entertaining, fact-based, educational series covering diverse topics of general interest presented in a somewhat humorous, quirky style. Topics range from curious to weird and are rarely important to know unless you're looking for some lunch room or coffee break conversation starters.",
-      "releaseInfo": "2017",
-      "imdbRating": "8.0"
+      "name": "Brain Games",
+      "poster": "https://image.tmdb.org/t/p/w500/7AQXFOcF1if3hSuzrv1UqHxQzmr.jpg",
+      "description": "Get ready to have your mind messed with! \"Brain Games\" is a groundbreaking series that uses interactive experiments, misdirection and tricks to demonstrate how our brains create the illusion of seamless reality through our memory, through our sensory perception, and how we focus our attention.",
+      "releaseInfo": "2011",
+      "imdbRating": "8.2"
+    },
+    {
+      "id": "tt1051155",
+      "type": "series",
+      "name": "The Universe",
+      "poster": "https://image.tmdb.org/t/p/w500/wbtVDGQbzvNSbAqXIVE1X7BUtq2.jpg",
+      "description": "From the planets to the stars and out to the edge of the unknown, history and science collide in a wondrous yet deadly adventure through space and time.",
+      "releaseInfo": "2007",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt9130692",
+      "type": "series",
+      "name": "Các Triều Đại",
+      "poster": "https://image.tmdb.org/t/p/w500/qEu1jJ2VariPLN8JZVxTtmY3IG2.jpg",
+      "description": "Ngài David Attenborough mang đến cho bạn loạt phim về thế giới tự nhiên với tên gọi Các Triều Đại, một loạt phim cho ra mắt tháng 11 năm 2018 từ BBC Earth.\n\nChúng ta sẽ cùng được theo dõi những câu chuyện có thật về năm loài động vật nổi tiếng nhất, nhưng cũng đang có nguy cơ tuyệt chủng cao nhất trên thế giới. Đó là: Chim cánh cụt, tinh tinh, sư tử, chó hoang Châu Phi và hổ. Mỗi loài đều đang trong một cuộc đấu tranh khốc liệt chống lại các đối thủ và chống lại các thế lực tự nhiên, các gia đình này chiến đấu cho sự sống còn của chính chúng và cho tương lai của các triều đại của chúng",
+      "releaseInfo": "2018",
+      "imdbRating": "9.1"
     }
   ]
 }
