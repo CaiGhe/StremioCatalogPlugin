@@ -10,6 +10,15 @@
       "imdbRating": "7.9"
     },
     {
+      "id": "tt20425026",
+      "type": "movie",
+      "name": "Spider-Man: All Roads Lead to No Way Home",
+      "poster": "https://image.tmdb.org/t/p/w500/e2LLmI5wKIrWGAy9Of3yyWu7Szn.jpg",
+      "description": "JB Smoove and Martin Starr host a celebration of 20 years of \"Spider-Man\" movies, from the Sam Raimi trilogy to Marc Webb's movies and the trio from Jon Watts.",
+      "releaseInfo": "2022",
+      "imdbRating": "6.4"
+    },
+    {
       "id": "tt44766123",
       "type": "movie",
       "name": "NAZA",
@@ -27,11 +36,37 @@
       "releaseInfo": "1920"
     },
     {
+      "id": "tt2033981",
+      "type": "movie",
+      "name": "Downloaded",
+      "poster": "https://image.tmdb.org/t/p/w500/xxc7xbBOFqZEE57q375UZu0JsqZ.jpg",
+      "description": "A documentary that explores the downloading revolution; the kids that created it, the bands and the businesses that were affected by it, and its impact on the world at large.",
+      "releaseInfo": "2013",
+      "imdbRating": "6.8"
+    },
+    {
       "id": "tt1598579",
       "type": "movie",
       "name": "Martyred Cities",
       "poster": "https://live.metahub.space/poster/small/tt1598579/img",
       "description": "Released on April 4th, 1920. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
+    },
+    {
+      "id": "tt39150288",
+      "type": "movie",
+      "name": "Chinh Phục Cột Mốc Cuối Cùng: K2 Giữa Mùa Đông - The Last First: Winter K2",
+      "poster": "https://image.tmdb.org/t/p/w500/3tVlpbM5fBdH2NKwJmb04JMcwM9.jpg",
+      "description": "Cuộc đua lịch sử để tiên phong lên đỉnh K2 vào mùa đông đã biến thành thảm kịch, phơi bày tham vọng, cái tôi và khát vọng vinh quang cũng có thể chết chóc như chính ngọn núi ấy.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt1648950",
+      "type": "movie",
+      "name": "Artistic Antwerp",
+      "poster": "https://live.metahub.space/poster/small/tt1648950/img",
+      "description": "Released on May 16th, 1920. Produced by Burton Holmes.",
       "releaseInfo": "1920"
     },
     {
@@ -44,12 +79,21 @@
       "imdbRating": "6.9"
     },
     {
-      "id": "tt1648950",
+      "id": "tt1009432",
       "type": "movie",
-      "name": "Artistic Antwerp",
-      "poster": "https://live.metahub.space/poster/small/tt1648950/img",
-      "description": "Released on May 16th, 1920. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
+      "name": "The Dark Side of Porn: The Real Animal Farm",
+      "poster": "https://image.tmdb.org/t/p/w500/gwQwfHmUm170V14LpLg3f6GN6N9.jpg",
+      "description": "A look at the story behind the bestiality tape ANIMAL FARM. From its production in early 70's Denmark, to when it was smuggled to the UK and distributed in 1981.",
+      "releaseInfo": "2006",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt37379455",
+      "type": "movie",
+      "name": "The Trust",
+      "poster": "https://image.tmdb.org/t/p/w500/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
+      "description": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.",
+      "releaseInfo": "2026"
     },
     {
       "id": "tt1593656",
@@ -57,31 +101,6 @@
       "name": "Bustling Brussels",
       "poster": "https://live.metahub.space/poster/small/tt1593656/img",
       "description": "Released on March 7th, 1920. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
-    },
-    {
-      "id": "tt20425026",
-      "type": "movie",
-      "name": "Spider-Man: All Roads Lead to No Way Home",
-      "poster": "https://image.tmdb.org/t/p/w500/e2LLmI5wKIrWGAy9Of3yyWu7Szn.jpg",
-      "description": "JB Smoove and Martin Starr host a celebration of 20 years of \"Spider-Man\" movies, from the Sam Raimi trilogy to Marc Webb's movies and the trio from Jon Watts.",
-      "releaseInfo": "2022",
-      "imdbRating": "6.4"
-    },
-    {
-      "id": "tt37379455",
-      "type": "movie",
-      "name": "The King's Trust",
-      "poster": "https://image.tmdb.org/t/p/w500/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
-      "description": "Sir Idris Elba joins forces with His Majesty King Charles III to mark 50 years of The King’s Trust and reflect on how the charity is changing young lives in the United Kingdom and beyond, just as it once transformed his.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt1614397",
-      "type": "movie",
-      "name": "Strassburg Redeemed",
-      "poster": "https://live.metahub.space/poster/small/tt1614397/img",
-      "description": "Released on March 21st, 1920. Produced by Burton Holmes.",
       "releaseInfo": "1920"
     },
     {
@@ -93,22 +112,12 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt39150288",
+      "id": "tt1614397",
       "type": "movie",
-      "name": "Chinh Phục Cột Mốc Cuối Cùng: K2 Giữa Mùa Đông - The Last First: Winter K2",
-      "poster": "https://image.tmdb.org/t/p/w500/3tVlpbM5fBdH2NKwJmb04JMcwM9.jpg",
-      "description": "Cuộc đua lịch sử để tiên phong lên đỉnh K2 vào mùa đông đã biến thành thảm kịch, phơi bày tham vọng, cái tôi và khát vọng vinh quang cũng có thể chết chóc như chính ngọn núi ấy.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt1009432",
-      "type": "movie",
-      "name": "The Dark Side of Porn: The Real Animal Farm",
-      "poster": "https://image.tmdb.org/t/p/w500/gwQwfHmUm170V14LpLg3f6GN6N9.jpg",
-      "description": "A look at the story behind the bestiality tape ANIMAL FARM. From its production in early 70's Denmark, to when it was smuggled to the UK and distributed in 1981.",
-      "releaseInfo": "2006",
-      "imdbRating": "7.0"
+      "name": "Strassburg Redeemed",
+      "poster": "https://live.metahub.space/poster/small/tt1614397/img",
+      "description": "Released on March 21st, 1920. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
     },
     {
       "id": "tt1222815",
@@ -129,22 +138,13 @@
       "imdbRating": "6.0"
     },
     {
-      "id": "tt0983889",
+      "id": "tt39307872",
       "type": "movie",
-      "name": "Luzon Lingerie",
-      "poster": "https://image.tmdb.org/t/p/w500/uURYaf57gQ0MNjGn0cmSHl5ofMG.jpg",
-      "description": "A sophisticated puff piece for Phillipine embroidering industry, showing men designing the patterns and hordes of women embroidering the cloth.",
-      "releaseInfo": "1920",
-      "imdbRating": "5.3"
-    },
-    {
-      "id": "tt30134880",
-      "type": "movie",
-      "name": "Every Little Thing",
-      "poster": "https://image.tmdb.org/t/p/w500/oTYWhcx5CNngnX1OKUp3RxwTTzQ.jpg",
-      "description": "Amid the glamour of Hollywood, Los Angeles, a woman finds herself on a transformative journey as she nurtures wounded hummingbirds, unraveling a visually captivating and magical tale of love, fragility, healing, and the delicate beauty in tiny acts of greatness.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2"
+      "name": "Cuộc phiêu lưu cuối: Hậu trường Cậu bé mất tích 5",
+      "poster": "https://image.tmdb.org/t/p/w500/iX3ccl1TUNZgu4cNUm1pRLcevww.jpg",
+      "description": "Khám phá những năm tháng dày công và tài nghệ làm phim đằng sau mùa cuối cùng của loạt phim định hình cả một thế hệ do anh em nhà Duffer thực hiện.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1"
     },
     {
       "id": "tt0103767",
@@ -156,13 +156,22 @@
       "imdbRating": "8.5"
     },
     {
-      "id": "tt39307872",
+      "id": "tt30134880",
       "type": "movie",
-      "name": "Cuộc phiêu lưu cuối: Hậu trường Cậu bé mất tích 5",
-      "poster": "https://image.tmdb.org/t/p/w500/iX3ccl1TUNZgu4cNUm1pRLcevww.jpg",
-      "description": "Khám phá những năm tháng dày công và tài nghệ làm phim đằng sau mùa cuối cùng của loạt phim định hình cả một thế hệ do anh em nhà Duffer thực hiện.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1"
+      "name": "Every Little Thing",
+      "poster": "https://image.tmdb.org/t/p/w500/oTYWhcx5CNngnX1OKUp3RxwTTzQ.jpg",
+      "description": "Amid the glamour of Hollywood, Los Angeles, a woman finds herself on a transformative journey as she nurtures wounded hummingbirds, unraveling a visually captivating and magical tale of love, fragility, healing, and the delicate beauty in tiny acts of greatness.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2"
+    },
+    {
+      "id": "tt0983889",
+      "type": "movie",
+      "name": "Luzon Lingerie",
+      "poster": "https://image.tmdb.org/t/p/w500/uURYaf57gQ0MNjGn0cmSHl5ofMG.jpg",
+      "description": "A sophisticated puff piece for Phillipine embroidering industry, showing men designing the patterns and hordes of women embroidering the cloth.",
+      "releaseInfo": "1920",
+      "imdbRating": "5.3"
     },
     {
       "id": "tt6211764",
@@ -174,31 +183,6 @@
       "imdbRating": "7.7"
     },
     {
-      "id": "tt27041231",
-      "type": "movie",
-      "name": "Musk",
-      "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-      "description": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt39316472",
-      "type": "movie",
-      "name": "Jackass: Chơi Lớn Lần Cuối",
-      "poster": "https://image.tmdb.org/t/p/w500/tfgccePxnswMqhmtxafliLlcCVR.jpg",
-      "description": "The fifth and final installment to Jackass franchise where the crew go on one last insane crusade.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2"
-    },
-    {
-      "id": "tt0988736",
-      "type": "movie",
-      "name": "Spanish Holidays",
-      "poster": "https://live.metahub.space/poster/small/tt0988736/img",
-      "description": "Released in August of 1921. Produced by Burton Holmes.",
-      "releaseInfo": "1921"
-    },
-    {
       "id": "tt39640040",
       "type": "movie",
       "name": "The Hotline",
@@ -206,6 +190,32 @@
       "description": "Portrait of an anonymous overdose hotline where people call before using, and volunteers stay on the line, racing against time, forging collective hope amid addiction.",
       "releaseInfo": "2026",
       "imdbRating": "7.0"
+    },
+    {
+      "id": "tt6333054",
+      "type": "movie",
+      "name": "Rạn San Hô",
+      "poster": "https://image.tmdb.org/t/p/w500/AvRHRqI4ahmEwscylU10iaNo5RY.jpg",
+      "description": "Phim Rạn San Hô - Chasing Coral 2017: Rạn san hô trên khắp thế giới đang biến mất ở một tỷ lệ chưa từng thấy. Một nhóm thợ lặn, nhiếp ảnh gia và các nhà khoa học đã bắt đầu cuộc phiêu lưu thú vị để khám phá lý do tại sao và để lộ bí ẩn dưới nước cho thế giới.",
+      "releaseInfo": "2017",
+      "imdbRating": "8.0"
+    },
+    {
+      "id": "tt7775622",
+      "type": "movie",
+      "name": "Chinh Phục Vách Núi El Captain",
+      "poster": "https://image.tmdb.org/t/p/w500/v4QfYZMACODlWul9doN9RxE99ag.jpg",
+      "description": "Free Solo khiến khán giả hồi hộp khi thưởng thức vì phải chờ xem điều gì sẽ xảy đến tiếp theo trong câu chuyện nghẹt thở về vận động viên leo núi chuyên nghiệp Alex Honnold khi anh tay không chinh phục El Capitan - một vách núi đá granite cao 914.4m tại công viên quốc gia Yosemite. Leo lên vách đá dựng nổi tiếng nhất thế giới không dùng dây và thiết bị an toàn là một kỳ tích chưa từng có. Honnold sẽ thách thức giới hạn chịu đựng của con người cả về mặt thể chất và tinh thần.\r Giành giải #Oscar cho Phim tài liệu xuất sắc nhất và nhận được cơn mưa lời khen, được đánh giá là một trong những bộ phim tài liệu thành công nhất mọi thời đại.",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt3464182",
+      "type": "movie",
+      "name": "Endless Abilities",
+      "poster": "https://image.tmdb.org/t/p/w500/5ploE4mPuKzeBVpwPB811QXpEPa.jpg",
+      "description": "Our single purpose of Endless Abilities is to empower the lives of the physically disabled. Regardless of disability, age, gender, location, access, and wealth, we seek to educate and inspire our audiences through the power of sport. Confronting physical disability can present many challenges, but support from communities and advancement in technology has started a new era of ability. All across the country, more and more individuals are overcoming their disability through sports. Whether you've been an amputee for forty years, or in a wheelchair for forty minutes, this film will show that you have what it takes to become physically active.",
+      "releaseInfo": "2013"
     },
     {
       "id": "tt16116174",
@@ -217,22 +227,56 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt9617716",
+      "id": "tt27041231",
       "type": "movie",
-      "name": "Everybody’s Everything",
-      "poster": "https://image.tmdb.org/t/p/w500/wbMkjkNX8VylPVLmQ2Dp6i5iayY.jpg",
-      "description": "The story of artist Lil Peep from his birth in Long Island and meteoric rise as a genre blending pop star & style icon, to his death due to an accidental opioid overdose in Arizona at just 21 years of age.",
-      "releaseInfo": "2019",
-      "imdbRating": "7.5"
+      "name": "Musk",
+      "poster": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+      "description": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live.",
+      "releaseInfo": "2026"
     },
     {
-      "id": "tt49820155",
+      "id": "tt11394170",
       "type": "movie",
-      "name": "The Experiment",
-      "poster": "https://image.tmdb.org/t/p/w500/kkGnrUEKWzpxy5HhuAstDNrKjOH.jpg",
-      "description": "Mat Fraser and Sophie Morgan invite members of the public to take part in a provocative experiment inside a brand new “progressive” residential facility. Visitors are encouraged to take a closer look, meet the residents, and discover a very different type of care. But as the experiment unfolds, nothing is quite as it seems. As events take an increasingly unsettling turn and troubling ideas begin to emerge, will anyone question what’s really going on?",
+      "name": "Coded Bias",
+      "poster": "https://image.tmdb.org/t/p/w500/2PknXfJbjxIkrC5RqiNEmywSPOY.jpg",
+      "description": "Exploring the fallout of MIT Media Lab researcher Joy Buolamwini's startling discovery that facial recognition does not see dark-skinned faces accurately, and her journey to push for the first-ever legislation in the U.S. to govern against bias in the algorithms that impact us all.",
+      "releaseInfo": "2020",
+      "imdbRating": "6.7"
+    },
+    {
+      "id": "tt0983843",
+      "type": "movie",
+      "name": "Constantinople",
+      "poster": "https://live.metahub.space/poster/small/tt0983843/img",
+      "description": "Released in March of 1920. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
+    },
+    {
+      "id": "tt39316472",
+      "type": "movie",
+      "name": "Jackass: Chơi Lớn Lần Cuối",
+      "poster": "https://image.tmdb.org/t/p/w500/tfgccePxnswMqhmtxafliLlcCVR.jpg",
+      "description": "The fifth and final installment to Jackass franchise where the crew go on one last insane crusade.",
       "releaseInfo": "2026",
-      "imdbRating": "7.5"
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt30210397",
+      "type": "movie",
+      "name": "Silverback",
+      "poster": "https://image.tmdb.org/t/p/w500/iCtWM6zaAnh0jP5ceBXx9lUPLpN.jpg",
+      "description": "Feature-length documentary following award-winning wildlife cameraman Vianet Djenguet as he documents a gruelling but vital mission to ‘habituate’ a notoriously protective 450lb silverback, in a last-ditch effort to save the critically endangered eastern lowland gorillas from extinction.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt5119260",
+      "type": "movie",
+      "name": "Orange Sunshine",
+      "poster": "https://image.tmdb.org/t/p/w500/ryfqmgUav76zn2zzVbm0fUPcetT.jpg",
+      "description": "The never-before-told story of the Brotherhood of Eternal Love – a spiritual group of surfers and hippies in Southern California that became the largest suppliers of psychedelic drugs in the world during the 1960s and early 1970s. Bonded by their dreams to fight social injustice and spread peace, this unlikely band of free-spirited idealists quickly transformed into a drug-smuggling empire and at the same time inadvertently invented the modern illegal drug trade. At the head of the Brotherhood, and the heart of this story, is the anti-capitalistic husband and wife team, who made it their mission to change the world through LSD.",
+      "releaseInfo": "2016",
+      "imdbRating": "7.3"
     },
     {
       "id": "tt39150234",
@@ -252,39 +296,13 @@
       "releaseInfo": "1996"
     },
     {
-      "id": "tt7775622",
+      "id": "tt0109508",
       "type": "movie",
-      "name": "Chinh Phục Vách Núi El Captain",
-      "poster": "https://image.tmdb.org/t/p/w500/v4QfYZMACODlWul9doN9RxE99ag.jpg",
-      "description": "Free Solo khiến khán giả hồi hộp khi thưởng thức vì phải chờ xem điều gì sẽ xảy đến tiếp theo trong câu chuyện nghẹt thở về vận động viên leo núi chuyên nghiệp Alex Honnold khi anh tay không chinh phục El Capitan - một vách núi đá granite cao 914.4m tại công viên quốc gia Yosemite. Leo lên vách đá dựng nổi tiếng nhất thế giới không dùng dây và thiết bị an toàn là một kỳ tích chưa từng có. Honnold sẽ thách thức giới hạn chịu đựng của con người cả về mặt thể chất và tinh thần.\r Giành giải #Oscar cho Phim tài liệu xuất sắc nhất và nhận được cơn mưa lời khen, được đánh giá là một trong những bộ phim tài liệu thành công nhất mọi thời đại.",
-      "releaseInfo": "2018",
-      "imdbRating": "8.1"
-    },
-    {
-      "id": "tt38691481",
-      "type": "movie",
-      "name": "Everest: The Other Side",
-      "poster": "https://image.tmdb.org/t/p/w500/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
-      "description": "An intimate portrait of two people bound by love, ambition, and the pursuit of the impossible. Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Mount Everest—the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth—something only a handful have ever achieved, and no one has successfully skied down.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt6333054",
-      "type": "movie",
-      "name": "Rạn San Hô",
-      "poster": "https://image.tmdb.org/t/p/w500/AvRHRqI4ahmEwscylU10iaNo5RY.jpg",
-      "description": "Phim Rạn San Hô - Chasing Coral 2017: Rạn san hô trên khắp thế giới đang biến mất ở một tỷ lệ chưa từng thấy. Một nhóm thợ lặn, nhiếp ảnh gia và các nhà khoa học đã bắt đầu cuộc phiêu lưu thú vị để khám phá lý do tại sao và để lộ bí ẩn dưới nước cho thế giới.",
-      "releaseInfo": "2017",
+      "name": "Crumb",
+      "poster": "https://image.tmdb.org/t/p/w500/9ocTHdBCJdwJ65Tubg3lYlfMxEY.jpg",
+      "description": "This movie chronicles the life and times of R. Crumb. Robert Crumb is the cartoonist/artist who drew Keep On Truckin', Fritz the Cat, and played a major pioneering role in the genesis of underground comix. Through interviews with his mother, two brothers, wife, ex-wife and ex-girlfriends, as well as selections from his vast quantity of graphic art, we are treated to a darkly comic ride through one man's subconscious mind.",
+      "releaseInfo": "1995",
       "imdbRating": "8.0"
-    },
-    {
-      "id": "tt3464182",
-      "type": "movie",
-      "name": "Endless Abilities",
-      "poster": "https://image.tmdb.org/t/p/w500/5ploE4mPuKzeBVpwPB811QXpEPa.jpg",
-      "description": "Our single purpose of Endless Abilities is to empower the lives of the physically disabled. Regardless of disability, age, gender, location, access, and wealth, we seek to educate and inspire our audiences through the power of sport. Confronting physical disability can present many challenges, but support from communities and advancement in technology has started a new era of ability. All across the country, more and more individuals are overcoming their disability through sports. Whether you've been an amputee for forty years, or in a wheelchair for forty minutes, this film will show that you have what it takes to become physically active.",
-      "releaseInfo": "2013"
     },
     {
       "id": "tt0417904",
@@ -296,6 +314,23 @@
       "imdbRating": "7.1"
     },
     {
+      "id": "tt0988736",
+      "type": "movie",
+      "name": "Spanish Holidays",
+      "poster": "https://live.metahub.space/poster/small/tt0988736/img",
+      "description": "Released in August of 1921. Produced by Burton Holmes.",
+      "releaseInfo": "1921"
+    },
+    {
+      "id": "tt9617716",
+      "type": "movie",
+      "name": "Everybody’s Everything",
+      "poster": "https://image.tmdb.org/t/p/w500/wbMkjkNX8VylPVLmQ2Dp6i5iayY.jpg",
+      "description": "The story of artist Lil Peep from his birth in Long Island and meteoric rise as a genre blending pop star & style icon, to his death due to an accidental opioid overdose in Arizona at just 21 years of age.",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5"
+    },
+    {
       "id": "tt39367996",
       "type": "movie",
       "name": "Phoenix Jones: The Rise and Fall of a Real Life Superhero",
@@ -303,275 +338,6 @@
       "description": "A masked vigilante in Seattle gains fame fighting crime with his superhero team, until police expose his identity. Years later, during civil unrest, he returns despite controversy over his true motives and character.",
       "releaseInfo": "2026",
       "imdbRating": "6.0"
-    },
-    {
-      "id": "tt30210397",
-      "type": "movie",
-      "name": "Silverback",
-      "poster": "https://image.tmdb.org/t/p/w500/iCtWM6zaAnh0jP5ceBXx9lUPLpN.jpg",
-      "description": "Feature-length documentary following award-winning wildlife cameraman Vianet Djenguet as he documents a gruelling but vital mission to ‘habituate’ a notoriously protective 450lb silverback, in a last-ditch effort to save the critically endangered eastern lowland gorillas from extinction.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt11394170",
-      "type": "movie",
-      "name": "Coded Bias",
-      "poster": "https://image.tmdb.org/t/p/w500/2PknXfJbjxIkrC5RqiNEmywSPOY.jpg",
-      "description": "Exploring the fallout of MIT Media Lab researcher Joy Buolamwini's startling discovery that facial recognition does not see dark-skinned faces accurately, and her journey to push for the first-ever legislation in the U.S. to govern against bias in the algorithms that impact us all.",
-      "releaseInfo": "2020",
-      "imdbRating": "6.7"
-    },
-    {
-      "id": "tt39389429",
-      "type": "movie",
-      "name": "Hannah Montana 20th Anniversary Special",
-      "poster": "https://image.tmdb.org/t/p/w500/2BZ0bij5ORSvfDepCDD8CqVcpaG.jpg",
-      "description": "Filmed in front of a live studio audience and hosted by Alex Cooper of 'Call Her Daddy' fame, Miley Cyrus reflects on the creation and impact of the series with never-before-seen archival footage, all the while interacting and reminiscing on some of the show's most memorable sets 'brought back to life' — including the Stewart family living room and the legendary Hannah Montana closet.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3"
-    },
-    {
-      "id": "tt0983843",
-      "type": "movie",
-      "name": "Constantinople",
-      "poster": "https://live.metahub.space/poster/small/tt0983843/img",
-      "description": "Released in March of 1920. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
-    },
-    {
-      "id": "tt51547873",
-      "type": "movie",
-      "name": "A Deadly Affair: The Pamela Smart Story",
-      "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
-      "description": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt39314348",
-      "type": "movie",
-      "name": "Câu chuyện khỉ đột: Qua lời kể của David Attenborough",
-      "poster": "https://image.tmdb.org/t/p/w500/5X6VyjG0YYMbJu94l6xEY2YQvss.jpg",
-      "description": "Nhà tự nhiên học kỳ cựu David Attenborough kể lại câu chuyện về một đàn khỉ đột đặc biệt, từ lần đầu ông gặp chúng vào thập niên 70 cho đến hiện tại.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tt37738006",
-      "type": "movie",
-      "name": "1000 Men and Me: The Bonnie Blue Story",
-      "poster": "https://image.tmdb.org/t/p/w500/5dcgoyf8nt6Xt4VSR6Nrn6nwhuz.jpg",
-      "description": "Adult content creator Bonnie Blue announced that she’d slept with 1057 men in 12 hours. Exploring the polarising debate around Bonnie and the pornification of our society, the film follows her over the most eye-opening six months of her life.",
-      "releaseInfo": "2025",
-      "imdbRating": "4.2"
-    },
-    {
-      "id": "tt51227859",
-      "type": "movie",
-      "name": "Untold: One Giant Upset",
-      "poster": "https://image.tmdb.org/t/p/w500/wEjt5Hxb0YxQDrOIs4zLXhh9mzE.jpg",
-      "description": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt11790780",
-      "type": "movie",
-      "name": "Nhà leo núi Alps",
-      "poster": "https://image.tmdb.org/t/p/w500/tYbSGAVbyACEExptLu63CxCGm4O.jpg",
-      "description": "Marc-André Leclerc, nhà leo núi một mình táo bạo nhưng ẩn dật, trở thành người hùng bất đắc dĩ khi leo lên những độ cao băng giá, đáng sợ nhất trên thế giới.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.9"
-    },
-    {
-      "id": "tt50415883",
-      "type": "movie",
-      "name": "Weeping Rocks",
-      "poster": "https://image.tmdb.org/t/p/w500/hC2QioP4gONeWzEE4sGuP0ekMqN.jpg",
-      "description": "Weeping Rocks follows Art, an entomologist nearing the end of his life, who has spent over five decades walking the same ten trails counting butterflies. His eccentric practice has uncovered patterns of environmental decline that went unnoticed for years. As time reshapes the landscape and species fade, Art’s journey becomes a meditation on mortality, change, and the beauty of what remains.",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt39162904",
-      "type": "movie",
-      "name": "Nữ Hoàng Cờ Vua",
-      "poster": "https://image.tmdb.org/t/p/w500/ag5TZNcK3vHdCCpZIY8syjwzgfr.jpg",
-      "description": "Trong bộ phim tài liệu này, thiên tài cờ vua Judit Polgár đối mặt với sự hoài nghi, định kiến giới và nhà vô địch Garry Kasparov để khẳng định vị thế giữa những kỳ thủ vĩ đại nhất.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt39150922",
-      "type": "movie",
-      "name": "Nuisance Bear",
-      "poster": "https://image.tmdb.org/t/p/w500/g423nvfrVSgVi6rQLG91VxYjMUb.jpg",
-      "description": "A polar bear is forced to navigate a human world of tourists, wildlife officers, and hunters as its ancient migration collides with modern life. When a sacred predator is branded a nuisance, it becomes unclear who truly belongs in this shared landscape.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt33095547",
-      "type": "movie",
-      "name": "Breaking Waves",
-      "poster": "https://image.tmdb.org/t/p/w500/vfikIFErajK72vSxEmQspsrALOY.jpg",
-      "description": "Breaking Waves tells the story of Kelda Wood, a British adaptive adventurer who is the first para-athlete to row solo across the Atlantic Ocean. It's not about saying 'I Can't', it's about saying 'How Can I?'",
-      "releaseInfo": "2025"
-    },
-    {
-      "id": "tt12473034",
-      "type": "movie",
-      "name": "Transvestite Wives",
-      "poster": "https://image.tmdb.org/t/p/w500/xoEawil0ka4yznYxgm4fBBZ5gMD.jpg",
-      "description": "In Britain it is estimated that over 250,000 men dress in women's clothes. This documentary looks at three transvestite relationships through the eyes of their wives.",
-      "releaseInfo": "2008"
-    },
-    {
-      "id": "tt48604736",
-      "type": "movie",
-      "name": "Water Cooler",
-      "poster": "https://image.tmdb.org/t/p/w500/qA8GJ2TDA0shf6yYsj5GjoGZSrM.jpg",
-      "description": "The Trump administration has turned immigration courts into deportation traps. As ICE agents wait to arrest their targets outside of courtrooms, their banal conversations clash with the severity of their actions. Filmed in New York's Federal Plaza from November 2025 through January 2026, this documentary short captures the virulent callousness of ICE agents detaining migrants simply trying to stay in the United States legally.",
-      "releaseInfo": "2026",
-      "imdbRating": "5.5"
-    },
-    {
-      "id": "tt13393128",
-      "type": "movie",
-      "name": "The Princess",
-      "poster": "https://image.tmdb.org/t/p/w500/kNU8gzCuoYuZr1hl36xAlCAxFwF.jpg",
-      "description": "Decades after her untimely death, Princess Diana continues to evoke mystery, glamour, and the quintessential modern fairy tale gone wrong. As a symbol of both the widening fissures weakening the British monarchy and the destructive machinery of the press, the Princess of Wales navigated an unparalleled rise to fame and the corrosive challenges that came alongside it. Crafted entirely from immersive archival footage and free from the distraction of retrospective voices, this hypnotic and audaciously revealing documentary takes a distinctive formal approach, allowing the story of the People’s Princess to unfold before us like never before.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt0109508",
-      "type": "movie",
-      "name": "Crumb",
-      "poster": "https://image.tmdb.org/t/p/w500/9ocTHdBCJdwJ65Tubg3lYlfMxEY.jpg",
-      "description": "This movie chronicles the life and times of R. Crumb. Robert Crumb is the cartoonist/artist who drew Keep On Truckin', Fritz the Cat, and played a major pioneering role in the genesis of underground comix. Through interviews with his mother, two brothers, wife, ex-wife and ex-girlfriends, as well as selections from his vast quantity of graphic art, we are treated to a darkly comic ride through one man's subconscious mind.",
-      "releaseInfo": "1995",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt0479487",
-      "type": "movie",
-      "name": "Kamet Conquered",
-      "poster": "https://image.tmdb.org/t/p/w500/wjsudlVtow9mCf02RVN6LfcVJ0o.jpg",
-      "description": "Following in the footsteps of Captain John Noel and his immensely popular documentaries taken on the Mount Everest expeditions of the 1920s (\"Climbing Mount Everest\"/\"The Epic of Everest\"), Frank Smythe hoped to help finance his 1931 attempt on Kamet, another Himalayan peak, by bringing back film footage of a successful ascent including summit shots which were at that time the highest ever taken in the world.",
-      "releaseInfo": "1933"
-    },
-    {
-      "id": "tt40792117",
-      "type": "movie",
-      "name": "Vụ đụng xe thảm khốc",
-      "poster": "https://image.tmdb.org/t/p/w500/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
-      "description": "Thiếu nữ nọ lao xe vào một tòa nhà, khiến bạn trai và bạn của anh thiệt mạng. Tưởng chỉ là tai nạn thương tâm, nhưng hóa ra lại là một vụ án mạng trong bộ phim tài liệu này.",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5"
-    },
-    {
-      "id": "tt36150957",
-      "type": "movie",
-      "name": "Oasis: Don't Look Back in Anger",
-      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-      "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
-      "releaseInfo": "2026",
-      "imdbRating": "8.6"
-    },
-    {
-      "id": "tt39847629",
-      "type": "movie",
-      "name": "Lorne",
-      "poster": "https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
-      "description": "An unprecedented, behind-the-scenes glimpse at the man who built the inimitable empire of comedy, shaping television and culture for generations. The documentary features exclusive footage, archival treasures, and candid interviews with the show’s most iconic cast members and writers including Tina Fey, Maya Rudolph, John Mulaney, Andy Samberg, Conan O’Brien, Chris Rock and many more.",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt28620587",
-      "type": "movie",
-      "name": "I Am: Celine Dion",
-      "poster": "https://image.tmdb.org/t/p/w500/v0zvMBdwzgSAj9xCufxDuq1WoJO.jpg",
-      "description": "A raw and honest behind-the-scenes look at the iconic superstar's struggle with a life-altering illness. Serving as a love letter to her fans, this inspirational documentary highlights the music that has guided her life while also showcasing the resilience of the human spirit.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.7"
-    },
-    {
-      "id": "tt0088178",
-      "type": "movie",
-      "name": "Stop Making Sense",
-      "poster": "https://image.tmdb.org/t/p/w500/mRa1g477WrlltUzuxh6t27OXtdX.jpg",
-      "description": "A concert film documenting Talking Heads at the height of their popularity, on tour for their 1983 album \"Speaking in Tongues\". The band takes the stage one by one and is joined by a cadre of guest musicians for a career-spanning and cinematic performance that features creative choreography and visuals.",
-      "releaseInfo": "1984",
-      "imdbRating": "8.7"
-    },
-    {
-      "id": "tt0770802",
-      "type": "movie",
-      "name": "Luân Hồi",
-      "poster": "https://image.tmdb.org/t/p/w500/jgHfMWmHqPATIIpJ6VQGJpuwmWa.jpg",
-      "description": "Được quay trong gần 5 năm tại 25 quốc gia trên năm lục địa và được quay trên thước phim dài bảy mươi milimét, Samsara đưa chúng ta đến những thế giới đa dạng của các khu đất thiêng, khu thảm họa, khu liên hợp công nghiệp và các kỳ quan thiên nhiên.",
-      "releaseInfo": "2011",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt0276515",
-      "type": "movie",
-      "name": "Southern Comfort",
-      "poster": "https://image.tmdb.org/t/p/w500/zGdTQTCHx3BjyCSDWOfRfxJvq4Q.jpg",
-      "description": "This moving documentary chronicles the last year in the life of Robert Eads, a trans man dying of ovarian cancer. We're introduced to several prominent figures in Robert's life -- most importantly, his life partner and caretaker Lola Cola, who is also trans. The two prepare to lead a panel at the annual Southern Comfort conference, a yearly event created for transgender individuals.",
-      "releaseInfo": "2001",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt14731254",
-      "type": "movie",
-      "name": "Val",
-      "poster": "https://image.tmdb.org/t/p/w500/vWJKmfmjpkFeTbUGep6t7w5TexA.jpg",
-      "description": "For over 40 years Val Kilmer, one of Hollywood's most mercurial and/or misunderstood actors, has been documenting his own life and craft through film and video. He has amassed thousands of hours of footage, from 16mm home movies made with his brothers, to time spent in iconic roles for blockbuster movies like Top Gun, The Doors, Tombstone, and Batman Forever. This raw, wildly original and unflinching documentary reveals a life lived to extremes and a heart-filled, sometimes hilarious look at what it means to be an artist and a complex man.",
-      "releaseInfo": "2021",
-      "imdbRating": "7.6"
-    },
-    {
-      "id": "tt1591099",
-      "type": "movie",
-      "name": "The Yankee Watch on the Rhine",
-      "poster": "https://live.metahub.space/poster/small/tt1591099/img",
-      "description": "Released on February 29th, 1920. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
-    },
-    {
-      "id": "tt1603284",
-      "type": "movie",
-      "name": "From Blarney to Broadstairs",
-      "poster": "https://live.metahub.space/poster/small/tt1603284/img",
-      "description": "Released on January 25th. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
-    },
-    {
-      "id": "tt1564943",
-      "type": "movie",
-      "name": "The Royal Ballet of Bangkok",
-      "poster": "https://live.metahub.space/poster/small/tt1564943/img",
-      "description": "Released on January 18th, 1920. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
-    },
-    {
-      "id": "tt4461838",
-      "type": "movie",
-      "name": "X-Rated: The Greatest Adult Movies of All Time",
-      "poster": "https://image.tmdb.org/t/p/w500/uYzHkzZPp84B7nHOKaJZWjyGFUL.jpg",
-      "description": "The evolution of adult cinema through the most influential films in history, a journey that begins in the 1970s and ends nowadays. An in-depth analysis of the success of the most prestigious erotic films, their impact on industry and society, and their influence on cinema and contemporary culture.",
-      "releaseInfo": "2015",
-      "imdbRating": "5.6"
-    },
-    {
-      "id": "tt14152756",
-      "type": "movie",
-      "name": "Sự thật về nghề cá bền vững",
-      "poster": "https://image.tmdb.org/t/p/w500/iFNri0fwn1WfCoxf3H3v1z8dCm4.jpg",
-      "description": "Mê đời sống đại dương, một nhà làm phim bắt đầu ghi lại tác hại mà con người gây ra cho các loài sinh vật biển – và lật mở những vấn nạn đáng báo động trên toàn cầu.",
-      "releaseInfo": "2021",
-      "imdbRating": "8.1"
     },
     {
       "id": "tt0469051",
@@ -583,12 +349,443 @@
       "imdbRating": "8.2"
     },
     {
-      "id": "tt5119260",
+      "id": "tt49820155",
       "type": "movie",
-      "name": "Orange Sunshine",
-      "poster": "https://image.tmdb.org/t/p/w500/ryfqmgUav76zn2zzVbm0fUPcetT.jpg",
-      "description": "The never-before-told story of the Brotherhood of Eternal Love – a spiritual group of surfers and hippies in Southern California that became the largest suppliers of psychedelic drugs in the world during the 1960s and early 1970s. Bonded by their dreams to fight social injustice and spread peace, this unlikely band of free-spirited idealists quickly transformed into a drug-smuggling empire and at the same time inadvertently invented the modern illegal drug trade. At the head of the Brotherhood, and the heart of this story, is the anti-capitalistic husband and wife team, who made it their mission to change the world through LSD.",
-      "releaseInfo": "2016",
+      "name": "The Experiment",
+      "poster": "https://image.tmdb.org/t/p/w500/kkGnrUEKWzpxy5HhuAstDNrKjOH.jpg",
+      "description": "Mat Fraser and Sophie Morgan invite members of the public to take part in a provocative experiment inside a brand new “progressive” residential facility. Visitors are encouraged to take a closer look, meet the residents, and discover a very different type of care. But as the experiment unfolds, nothing is quite as it seems. As events take an increasingly unsettling turn and troubling ideas begin to emerge, will anyone question what’s really going on?",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt0276515",
+      "type": "movie",
+      "name": "Southern Comfort",
+      "poster": "https://image.tmdb.org/t/p/w500/zGdTQTCHx3BjyCSDWOfRfxJvq4Q.jpg",
+      "description": "This moving documentary chronicles the last year in the life of Robert Eads, a trans man dying of ovarian cancer. We're introduced to several prominent figures in Robert's life -- most importantly, his life partner and caretaker Lola Cola, who is also trans. The two prepare to lead a panel at the annual Southern Comfort conference, a yearly event created for transgender individuals.",
+      "releaseInfo": "2001",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt39314348",
+      "type": "movie",
+      "name": "Câu chuyện khỉ đột: Qua lời kể của David Attenborough",
+      "poster": "https://image.tmdb.org/t/p/w500/5X6VyjG0YYMbJu94l6xEY2YQvss.jpg",
+      "description": "Nhà tự nhiên học kỳ cựu David Attenborough kể lại câu chuyện về một đàn khỉ đột đặc biệt, từ lần đầu ông gặp chúng vào thập niên 70 cho đến hiện tại.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt48604736",
+      "type": "movie",
+      "name": "Water Cooler",
+      "poster": "https://image.tmdb.org/t/p/w500/qA8GJ2TDA0shf6yYsj5GjoGZSrM.jpg",
+      "description": "The Trump administration has turned immigration courts into deportation traps. As ICE agents wait to arrest their targets outside of courtrooms, their banal conversations clash with the severity of their actions. Filmed in New York's Federal Plaza from November 2025 through January 2026, this documentary short captures the virulent callousness of ICE agents detaining migrants simply trying to stay in the United States legally.",
+      "releaseInfo": "2026",
+      "imdbRating": "5.5"
+    },
+    {
+      "id": "tt50415883",
+      "type": "movie",
+      "name": "Weeping Rocks",
+      "poster": "https://image.tmdb.org/t/p/w500/hC2QioP4gONeWzEE4sGuP0ekMqN.jpg",
+      "description": "Weeping Rocks follows Art, an entomologist nearing the end of his life, who has spent over five decades walking the same ten trails counting butterflies. His eccentric practice has uncovered patterns of environmental decline that went unnoticed for years. As time reshapes the landscape and species fade, Art’s journey becomes a meditation on mortality, change, and the beauty of what remains.",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt51227859",
+      "type": "movie",
+      "name": "Untold: One Giant Upset",
+      "poster": "https://image.tmdb.org/t/p/w500/wEjt5Hxb0YxQDrOIs4zLXhh9mzE.jpg",
+      "description": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt1591099",
+      "type": "movie",
+      "name": "The Yankee Watch on the Rhine",
+      "poster": "https://live.metahub.space/poster/small/tt1591099/img",
+      "description": "Released on February 29th, 1920. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
+    },
+    {
+      "id": "tt38691481",
+      "type": "movie",
+      "name": "Everest: The Other Side",
+      "poster": "https://image.tmdb.org/t/p/w500/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+      "description": "An intimate portrait of two people bound by love, ambition, and the pursuit of the impossible. Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Mount Everest—the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth—something only a handful have ever achieved, and no one has successfully skied down.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt12473034",
+      "type": "movie",
+      "name": "Transvestite Wives",
+      "poster": "https://image.tmdb.org/t/p/w500/xoEawil0ka4yznYxgm4fBBZ5gMD.jpg",
+      "description": "In Britain it is estimated that over 250,000 men dress in women's clothes. This documentary looks at three transvestite relationships through the eyes of their wives.",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt4461838",
+      "type": "movie",
+      "name": "X-Rated: The Greatest Adult Movies of All Time",
+      "poster": "https://image.tmdb.org/t/p/w500/uYzHkzZPp84B7nHOKaJZWjyGFUL.jpg",
+      "description": "The evolution of adult cinema through the most influential films in history, a journey that begins in the 1970s and ends nowadays. An in-depth analysis of the success of the most prestigious erotic films, their impact on industry and society, and their influence on cinema and contemporary culture.",
+      "releaseInfo": "2015",
+      "imdbRating": "5.6"
+    },
+    {
+      "id": "tt40792117",
+      "type": "movie",
+      "name": "Vụ đụng xe thảm khốc",
+      "poster": "https://image.tmdb.org/t/p/w500/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+      "description": "Thiếu nữ nọ lao xe vào một tòa nhà, khiến bạn trai và bạn của anh thiệt mạng. Tưởng chỉ là tai nạn thương tâm, nhưng hóa ra lại là một vụ án mạng trong bộ phim tài liệu này.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5"
+    },
+    {
+      "id": "tt51547873",
+      "type": "movie",
+      "name": "A Deadly Affair: The Pamela Smart Story",
+      "poster": "https://image.tmdb.org/t/p/w500/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+      "description": "When Pamela Smart's husband is murdered, her relationship with a teenage student becomes central to a case that grips the nation.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt39389429",
+      "type": "movie",
+      "name": "Hannah Montana 20th Anniversary Special",
+      "poster": "https://image.tmdb.org/t/p/w500/2BZ0bij5ORSvfDepCDD8CqVcpaG.jpg",
+      "description": "Filmed in front of a live studio audience and hosted by Alex Cooper of 'Call Her Daddy' fame, Miley Cyrus reflects on the creation and impact of the series with never-before-seen archival footage, all the while interacting and reminiscing on some of the show's most memorable sets 'brought back to life' — including the Stewart family living room and the legendary Hannah Montana closet.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3"
+    },
+    {
+      "id": "tt33095547",
+      "type": "movie",
+      "name": "Breaking Waves",
+      "poster": "https://image.tmdb.org/t/p/w500/vfikIFErajK72vSxEmQspsrALOY.jpg",
+      "description": "Breaking Waves tells the story of Kelda Wood, a British adaptive adventurer who is the first para-athlete to row solo across the Atlantic Ocean. It's not about saying 'I Can't', it's about saying 'How Can I?'",
+      "releaseInfo": "2025"
+    },
+    {
+      "id": "tt1603284",
+      "type": "movie",
+      "name": "From Blarney to Broadstairs",
+      "poster": "https://live.metahub.space/poster/small/tt1603284/img",
+      "description": "Released on January 25th. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
+    },
+    {
+      "id": "tt37738006",
+      "type": "movie",
+      "name": "1000 Men and Me: The Bonnie Blue Story",
+      "poster": "https://image.tmdb.org/t/p/w500/5dcgoyf8nt6Xt4VSR6Nrn6nwhuz.jpg",
+      "description": "Adult content creator Bonnie Blue announced that she’d slept with 1057 men in 12 hours. Exploring the polarising debate around Bonnie and the pornification of our society, the film follows her over the most eye-opening six months of her life.",
+      "releaseInfo": "2025",
+      "imdbRating": "4.2"
+    },
+    {
+      "id": "tt14152756",
+      "type": "movie",
+      "name": "Sự thật về nghề cá bền vững",
+      "poster": "https://image.tmdb.org/t/p/w500/iFNri0fwn1WfCoxf3H3v1z8dCm4.jpg",
+      "description": "Mê đời sống đại dương, một nhà làm phim bắt đầu ghi lại tác hại mà con người gây ra cho các loài sinh vật biển – và lật mở những vấn nạn đáng báo động trên toàn cầu.",
+      "releaseInfo": "2021",
+      "imdbRating": "8.1"
+    },
+    {
+      "id": "tt0105644",
+      "type": "movie",
+      "name": "Tropical Rainforest",
+      "poster": "https://image.tmdb.org/t/p/w500/mq1NJ6Ry3nQJVB6P7KaMktdSepG.jpg",
+      "description": "The story of the evolution of tropical rain forests, their recent and rapid destruction, and the intense efforts of scientists to understand them even as they disappear. This film gives viewers a better appreciation of the importance of tropical rain forests on a global scale.",
+      "releaseInfo": "1992",
+      "imdbRating": "5.9"
+    },
+    {
+      "id": "tt0088178",
+      "type": "movie",
+      "name": "Stop Making Sense",
+      "poster": "https://image.tmdb.org/t/p/w500/mRa1g477WrlltUzuxh6t27OXtdX.jpg",
+      "description": "A concert film documenting Talking Heads at the height of their popularity, on tour for their 1983 album \"Speaking in Tongues\". The band takes the stage one by one and is joined by a cadre of guest musicians for a career-spanning and cinematic performance that features creative choreography and visuals.",
+      "releaseInfo": "1984",
+      "imdbRating": "8.7"
+    },
+    {
+      "id": "tt13123256",
+      "type": "movie",
+      "name": "Black Thoughts",
+      "poster": "https://image.tmdb.org/t/p/w500/z3mhfRcyt3pnAXU7fO0Z2P6Ed98.jpg",
+      "description": "A man that is a stranger, is an incredibly easy man to hate.  However, walking in a stranger’s shoes, even for a short while, can transform a perceived adversary into an ally.  Power is found in coming to know our neighbor’s hearts.  For in the darkness of ignorance, enemies are made and wars are waged, but in the light of understanding, family extends beyond blood lines and legacies of hatred crumble.",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt11790780",
+      "type": "movie",
+      "name": "Nhà leo núi Alps",
+      "poster": "https://image.tmdb.org/t/p/w500/tYbSGAVbyACEExptLu63CxCGm4O.jpg",
+      "description": "Marc-André Leclerc, nhà leo núi một mình táo bạo nhưng ẩn dật, trở thành người hùng bất đắc dĩ khi leo lên những độ cao băng giá, đáng sợ nhất trên thế giới.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9"
+    },
+    {
+      "id": "tt0479487",
+      "type": "movie",
+      "name": "Kamet Conquered",
+      "poster": "https://image.tmdb.org/t/p/w500/wjsudlVtow9mCf02RVN6LfcVJ0o.jpg",
+      "description": "Following in the footsteps of Captain John Noel and his immensely popular documentaries taken on the Mount Everest expeditions of the 1920s (\"Climbing Mount Everest\"/\"The Epic of Everest\"), Frank Smythe hoped to help finance his 1931 attempt on Kamet, another Himalayan peak, by bringing back film footage of a successful ascent including summit shots which were at that time the highest ever taken in the world.",
+      "releaseInfo": "1933"
+    },
+    {
+      "id": "tt36150957",
+      "type": "movie",
+      "name": "Oasis: Don't Look Back in Anger",
+      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+      "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6"
+    },
+    {
+      "id": "tt0322802",
+      "type": "movie",
+      "name": "Jackass",
+      "poster": "https://image.tmdb.org/t/p/w500/9Rb659hvGfmef1xm0mMvDHEBqmf.jpg",
+      "description": "Johnny Knoxville and his band of maniacs perform a variety of stunts and gross-out gags on the big screen for the first time. They wander around Japan in panda outfits, wreak havoc on a once civilized golf course, they even do stunts involving LIVE alligators, and so on.",
+      "releaseInfo": "2002",
+      "imdbRating": "6.6"
+    },
+    {
+      "id": "tt39162904",
+      "type": "movie",
+      "name": "Nữ Hoàng Cờ Vua",
+      "poster": "https://image.tmdb.org/t/p/w500/ag5TZNcK3vHdCCpZIY8syjwzgfr.jpg",
+      "description": "Trong bộ phim tài liệu này, thiên tài cờ vua Judit Polgár đối mặt với sự hoài nghi, định kiến giới và nhà vô địch Garry Kasparov để khẳng định vị thế giữa những kỳ thủ vĩ đại nhất.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt48434154",
+      "type": "movie",
+      "name": "Jim Bakker: Truyền giáo giờ vàng",
+      "poster": "https://image.tmdb.org/t/p/w500/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
+      "description": "Người trong cuộc kể lại cách ba nhà truyền giáo qua truyền hình quyền lực nhất thập niên 80 bán sự cứu rỗi qua tivi đến khi lòng tham, dục vọng và cái tôi khiến họ đánh mất vị thế.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tt10883124",
+      "type": "movie",
+      "name": "Những Ông Bố - Dads",
+      "poster": "https://image.tmdb.org/t/p/w500/uziGG4OLRBFEtL6rPTp4hw1SIkO.jpg",
+      "description": "Phim tài liệu này như một cuộc khảo sát các ông bố trên khắp thế giới, từ danh hài đến người bình thường. Trải nghiệm chân thực của họ phản ánh đầy đủ vẻ đẹp, niềm vui và những khó khăn khi đảm nhận thiên chức làm bố trong thời hiện đại.",
+      "releaseInfo": "2019",
+      "imdbRating": "6.9"
+    },
+    {
+      "id": "tt36971084",
+      "type": "movie",
+      "name": "Sự trỗi dậy của Red Hot Chili Peppers: Người anh em, Hillel",
+      "poster": "https://image.tmdb.org/t/p/w500/lKYNvV3I3V77cdxNwJRU8sWZoX7.jpg",
+      "description": "Bộ phim tài liệu chân thực này dõi theo những năm tháng hình thành của Red Hot Chili Peppers và ảnh hưởng sâu sắc của thành viên sáng lập Hillel Slovak.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5"
+    },
+    {
+      "id": "tt14731254",
+      "type": "movie",
+      "name": "Val",
+      "poster": "https://image.tmdb.org/t/p/w500/vWJKmfmjpkFeTbUGep6t7w5TexA.jpg",
+      "description": "For over 40 years Val Kilmer, one of Hollywood's most mercurial and/or misunderstood actors, has been documenting his own life and craft through film and video. He has amassed thousands of hours of footage, from 16mm home movies made with his brothers, to time spent in iconic roles for blockbuster movies like Top Gun, The Doors, Tombstone, and Batman Forever. This raw, wildly original and unflinching documentary reveals a life lived to extremes and a heart-filled, sometimes hilarious look at what it means to be an artist and a complex man.",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6"
+    },
+    {
+      "id": "tt1629403",
+      "type": "movie",
+      "name": "The Franco-British Rhine",
+      "poster": "https://live.metahub.space/poster/small/tt1629403/img",
+      "description": "Released on April 11th, 1920. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
+    },
+    {
+      "id": "tt1564943",
+      "type": "movie",
+      "name": "The Royal Ballet of Bangkok",
+      "poster": "https://live.metahub.space/poster/small/tt1564943/img",
+      "description": "Released on January 18th, 1920. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
+    },
+    {
+      "id": "tt0934578",
+      "type": "movie",
+      "name": "Southern Italy",
+      "poster": "https://live.metahub.space/poster/small/tt0934578/img",
+      "description": "Travelogue released on October 16th, 1916. Produced by Burton Holmes.",
+      "releaseInfo": "1916"
+    },
+    {
+      "id": "tt13622130",
+      "type": "movie",
+      "name": "Dưới Lòng Đại Dương - Fathom",
+      "poster": "https://image.tmdb.org/t/p/w500/aSWKHx99rCyVX7jvSPzZS1w2IsZ.jpg",
+      "description": "Hai nhà sinh vật học tìm cách giải mã sự giao tiếp phức tạp của loài cá voi khổng lồ. Tiến sĩ Michelle Fournet và Tiến sĩ Ellen Garland nghiên cứu đại dương ở hai bán cầu đối lập với sứ mệnh khám phá một nền văn hóa lâu đời hơn cả nền văn minh nhân loại.",
+      "releaseInfo": "2021",
+      "imdbRating": "5.6"
+    },
+    {
+      "id": "tt1424432",
+      "type": "movie",
+      "name": "Senna",
+      "poster": "https://image.tmdb.org/t/p/w500/nZbLCbRoP6iJq5sr8daHQzjnzFh.jpg",
+      "description": "Bộ phim tài liệu tiết tấu nhanh kể về Ayrton Senna, một trong những tay đua cừ khôi nhất trong lịch sử giải Công thức Một và cũng là một người hùng tại quê hương Brazil.",
+      "releaseInfo": "2010",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt5740866",
+      "type": "movie",
+      "name": "Whitney",
+      "poster": "https://image.tmdb.org/t/p/w500/j1c6dTycYBMZs2T1wKA6bknLLa6.jpg",
+      "description": "Examines the life and career of singer Whitney Houston. Features never-before-seen archival footage, exclusive recordings, rare performances and interviews with the people who knew her best.",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt33038092",
+      "type": "movie",
+      "name": "Cuộc sống bí mật của đười ươi",
+      "poster": "https://image.tmdb.org/t/p/w500/eGgIaLPJZkLk7jKjONL2FQ11Tu.jpg",
+      "description": "Theo chân một gia đình đười ươi nhiều thế hệ qua những thăng trầm trên ngọn cây trong bộ phim tài liệu sống động này do David Attenborough dẫn chuyện.",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt51012870",
+      "type": "movie",
+      "name": "Tranny Jackass",
+      "poster": "https://image.tmdb.org/t/p/w500/ohec6u1sykzo5MPJkfOGCMteMkL.jpg",
+      "description": "An all-trans group of friends engaging in some of the signature Jackass antics, putting their bodies through a series of physical stunts, gags and pranks.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7"
+    },
+    {
+      "id": "tt10731386",
+      "type": "movie",
+      "name": "Audrey",
+      "poster": "https://image.tmdb.org/t/p/w500/ikAgImz1rkedYM2mW0TeGZP1xdi.jpg",
+      "description": "An unprecedented and intimate look at the life, work and enduring legacy of British actress Audrey Hepburn (1929-1993).",
+      "releaseInfo": "2020",
+      "imdbRating": "7.1"
+    },
+    {
+      "id": "tt32217838",
+      "type": "movie",
+      "name": "Mountain Wildflowers",
+      "poster": "https://image.tmdb.org/t/p/w500/9RAzGay6kW4EqzamtNNE1o4Y7lt.jpg",
+      "description": "Mountain wildflowers in a dense fog.",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt0188677",
+      "type": "movie",
+      "name": "Hyperland",
+      "poster": "https://image.tmdb.org/t/p/w500/7HwOIYR9p4mxDutsNAzMTBHBV0U.jpg",
+      "description": "This made-for-TV documentary introduces the layperson to concepts and technologies that were emerging in computer interface design in the late 1980s and early 1990s: hypertext, multimedia, virtual assistants, interactive video, 3D animation, and virtual reality.",
+      "releaseInfo": "1990",
+      "imdbRating": "7.8"
+    },
+    {
+      "id": "tt32307524",
+      "type": "movie",
+      "name": "Shark Whisperer",
+      "poster": "https://image.tmdb.org/t/p/w500/v0WEubJKWTfqYX8laBGIPI07Z7t.jpg",
+      "description": "Marine conservationist and social media activist Ocean Ramsey fearlessly swims with sharks in this documentary about her risky mission to protect them.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt0770802",
+      "type": "movie",
+      "name": "Luân Hồi",
+      "poster": "https://image.tmdb.org/t/p/w500/jgHfMWmHqPATIIpJ6VQGJpuwmWa.jpg",
+      "description": "Được quay trong gần 5 năm tại 25 quốc gia trên năm lục địa và được quay trên thước phim dài bảy mươi milimét, Samsara đưa chúng ta đến những thế giới đa dạng của các khu đất thiêng, khu thảm họa, khu liên hợp công nghiệp và các kỳ quan thiên nhiên.",
+      "releaseInfo": "2011",
+      "imdbRating": "8.4"
+    },
+    {
+      "id": "tt37660887",
+      "type": "movie",
+      "name": "Che đậy",
+      "poster": "https://image.tmdb.org/t/p/w500/3kVAkwPrNNw3kxe2yJVatj86QKo.jpg",
+      "description": "Ông đã cống hiến cả sự nghiệp để vạch trần những câu chuyện mà giới quyền lực muốn chôn vùi. Từ Mỹ Lai đến Abu Ghraib, hãy khám phá sự nghiệp cả đời của phóng viên Seymour Hersh.",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4"
+    },
+    {
+      "id": "tt0138471",
+      "type": "movie",
+      "name": "A Gold Star Pilgrimage",
+      "poster": "https://live.metahub.space/poster/small/tt0138471/img",
+      "description": "Released on May 30th, 1920. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
+    },
+    {
+      "id": "tt1448626",
+      "type": "movie",
+      "name": "Zamboanga",
+      "poster": "https://live.metahub.space/poster/small/tt1448626/img",
+      "description": "Released on March 30th, 1919. Produced by Burton Holmes.",
+      "releaseInfo": "1919"
+    },
+    {
+      "id": "tt43704183",
+      "type": "movie",
+      "name": "They're Here",
+      "poster": "https://image.tmdb.org/t/p/w500/gpcNqdjdLHsApnNxKXJ2f1chrso.jpg",
+      "description": "Edén Villa (pseudonym) narrates the horror of traveling to work while attempting to evade ICE in Minneapolis, Minnesota during \"Operation Metro Surge,\" when ICE agents seized thousands of immigrants from their homes and vehicles, and federal agents killed Renée Good and Alex Pretti.",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1"
+    },
+    {
+      "id": "tt1556004",
+      "type": "movie",
+      "name": "Oriental College Boys and Co-Eds",
+      "poster": "https://live.metahub.space/poster/small/tt1556004/img",
+      "description": "Released on February 22nd, 1920. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
+    },
+    {
+      "id": "tt13829268",
+      "type": "movie",
+      "name": "Eternity Interrupted",
+      "poster": "https://image.tmdb.org/t/p/w500/yUZ6Dx4UAwLybeqcVCJeDxpr8Uu.jpg",
+      "description": "The personal collaboration between Kiran Acharya and Clint Mansell is an early combination of documentary film and augmented reality.",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt39150922",
+      "type": "movie",
+      "name": "Nuisance Bear",
+      "poster": "https://image.tmdb.org/t/p/w500/g423nvfrVSgVi6rQLG91VxYjMUb.jpg",
+      "description": "A polar bear is forced to navigate a human world of tourists, wildlife officers, and hunters as its ancient migration collides with modern life. When a sacred predator is branded a nuisance, it becomes unclear who truly belongs in this shared landscape.",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0"
+    },
+    {
+      "id": "tt1636428",
+      "type": "movie",
+      "name": "Battlefields of France",
+      "poster": "https://live.metahub.space/poster/small/tt1636428/img",
+      "description": "Released on May 30th, 1920. Produced by Burton Holmes.",
+      "releaseInfo": "1920"
+    },
+    {
+      "id": "tt21819250",
+      "type": "movie",
+      "name": "Selena Gomez: My Mind & Me",
+      "poster": "https://image.tmdb.org/t/p/w500/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
+      "description": "Sau nhiều năm hoạt động nghệ thuật, Selena Gomez đã đạt đến vị thế ngôi sao đặc biệt. Nhưng ngay khi vươn tới đỉnh cao mới, một biến cố bất ngờ đã kéo cô vào bóng tối. Bộ phim tài liệu độc đáo này đem tới cái nhìn chân thực và gần gũi về sáu năm hành trình của cô.",
+      "releaseInfo": "2022",
       "imdbRating": "7.3"
     },
     {
@@ -601,160 +798,13 @@
       "imdbRating": "8.0"
     },
     {
-      "id": "tt10883124",
+      "id": "tt0361596",
       "type": "movie",
-      "name": "Những Ông Bố - Dads",
-      "poster": "https://image.tmdb.org/t/p/w500/uziGG4OLRBFEtL6rPTp4hw1SIkO.jpg",
-      "description": "Phim tài liệu này như một cuộc khảo sát các ông bố trên khắp thế giới, từ danh hài đến người bình thường. Trải nghiệm chân thực của họ phản ánh đầy đủ vẻ đẹp, niềm vui và những khó khăn khi đảm nhận thiên chức làm bố trong thời hiện đại.",
-      "releaseInfo": "2019",
-      "imdbRating": "6.9"
-    },
-    {
-      "id": "tt1629403",
-      "type": "movie",
-      "name": "The Franco-British Rhine",
-      "poster": "https://live.metahub.space/poster/small/tt1629403/img",
-      "description": "Released on April 11th, 1920. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
-    },
-    {
-      "id": "tt37660887",
-      "type": "movie",
-      "name": "Che đậy",
-      "poster": "https://image.tmdb.org/t/p/w500/3kVAkwPrNNw3kxe2yJVatj86QKo.jpg",
-      "description": "Ông đã cống hiến cả sự nghiệp để vạch trần những câu chuyện mà giới quyền lực muốn chôn vùi. Từ Mỹ Lai đến Abu Ghraib, hãy khám phá sự nghiệp cả đời của phóng viên Seymour Hersh.",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4"
-    },
-    {
-      "id": "tt36971084",
-      "type": "movie",
-      "name": "Sự trỗi dậy của Red Hot Chili Peppers: Người anh em, Hillel",
-      "poster": "https://image.tmdb.org/t/p/w500/lKYNvV3I3V77cdxNwJRU8sWZoX7.jpg",
-      "description": "Bộ phim tài liệu chân thực này dõi theo những năm tháng hình thành của Red Hot Chili Peppers và ảnh hưởng sâu sắc của thành viên sáng lập Hillel Slovak.",
-      "releaseInfo": "2026",
+      "name": "Fahrenheit 9/11",
+      "poster": "https://image.tmdb.org/t/p/w500/9Fha6OFqFBL9bPRLJPhJFmAwib6.jpg",
+      "description": "Michael Moore's view on how the Bush administration allegedly used the tragic events on 9/11 to push forward its agenda for unjust wars in Afghanistan and Iraq.",
+      "releaseInfo": "2004",
       "imdbRating": "7.5"
-    },
-    {
-      "id": "tt13123256",
-      "type": "movie",
-      "name": "Black Thoughts",
-      "poster": "https://image.tmdb.org/t/p/w500/z3mhfRcyt3pnAXU7fO0Z2P6Ed98.jpg",
-      "description": "A man that is a stranger, is an incredibly easy man to hate.  However, walking in a stranger’s shoes, even for a short while, can transform a perceived adversary into an ally.  Power is found in coming to know our neighbor’s hearts.  For in the darkness of ignorance, enemies are made and wars are waged, but in the light of understanding, family extends beyond blood lines and legacies of hatred crumble.",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tt0386032",
-      "type": "movie",
-      "name": "Sicko",
-      "poster": "https://image.tmdb.org/t/p/w500/8PxUhW78Oy4DWZNRyUkKYmhGUaH.jpg",
-      "description": "A documentary about the corrupt health care system in The United States whose main goal is to make profit even if it means losing people’s lives. \"The more people you deny health insurance, the more money we make\" is the business model for health care providers in America.",
-      "releaseInfo": "2007",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt13819486",
-      "type": "movie",
-      "name": "Planet Lockdown",
-      "poster": "https://image.tmdb.org/t/p/w500/Xkn4GuKg6Fyb4na7fUdFHdeJ3O.jpg",
-      "description": "Planet Lockdown is a documentary on the situation the world finds itself in. We spoke to some of the brightest and bravest minds in the world including epidemiologists, scientists, doctors, lawyers, protesters a statesman and a prince. These brave souls had the courage to speak truth against all odds and inspire us to do the same. We must have the courage to overcome our fears. Once we do, it gets easier every time.",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0"
-    },
-    {
-      "id": "tt1556004",
-      "type": "movie",
-      "name": "Oriental College Boys and Co-Eds",
-      "poster": "https://live.metahub.space/poster/small/tt1556004/img",
-      "description": "Released on February 22nd, 1920. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
-    },
-    {
-      "id": "tt0934578",
-      "type": "movie",
-      "name": "Southern Italy",
-      "poster": "https://live.metahub.space/poster/small/tt0934578/img",
-      "description": "Travelogue released on October 16th, 1916. Produced by Burton Holmes.",
-      "releaseInfo": "1916"
-    },
-    {
-      "id": "tt21819250",
-      "type": "movie",
-      "name": "Selena Gomez: My Mind & Me",
-      "poster": "https://image.tmdb.org/t/p/w500/oMpsswJv8x4vnOnIKqs4xJs2Kn3.jpg",
-      "description": "Sau nhiều năm hoạt động nghệ thuật, Selena Gomez đã đạt đến vị thế ngôi sao đặc biệt. Nhưng ngay khi vươn tới đỉnh cao mới, một biến cố bất ngờ đã kéo cô vào bóng tối. Bộ phim tài liệu độc đáo này đem tới cái nhìn chân thực và gần gũi về sáu năm hành trình của cô.",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt0138471",
-      "type": "movie",
-      "name": "A Gold Star Pilgrimage",
-      "poster": "https://live.metahub.space/poster/small/tt0138471/img",
-      "description": "Released on May 30th, 1920. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
-    },
-    {
-      "id": "tt1424432",
-      "type": "movie",
-      "name": "Senna",
-      "poster": "https://image.tmdb.org/t/p/w500/nZbLCbRoP6iJq5sr8daHQzjnzFh.jpg",
-      "description": "Bộ phim tài liệu tiết tấu nhanh kể về Ayrton Senna, một trong những tay đua cừ khôi nhất trong lịch sử giải Công thức Một và cũng là một người hùng tại quê hương Brazil.",
-      "releaseInfo": "2010",
-      "imdbRating": "8.4"
-    },
-    {
-      "id": "tt10731386",
-      "type": "movie",
-      "name": "Audrey",
-      "poster": "https://image.tmdb.org/t/p/w500/ikAgImz1rkedYM2mW0TeGZP1xdi.jpg",
-      "description": "An unprecedented and intimate look at the life, work and enduring legacy of British actress Audrey Hepburn (1929-1993).",
-      "releaseInfo": "2020",
-      "imdbRating": "7.1"
-    },
-    {
-      "id": "tt1636428",
-      "type": "movie",
-      "name": "Battlefields of France",
-      "poster": "https://live.metahub.space/poster/small/tt1636428/img",
-      "description": "Released on May 30th, 1920. Produced by Burton Holmes.",
-      "releaseInfo": "1920"
-    },
-    {
-      "id": "tt5740866",
-      "type": "movie",
-      "name": "Whitney",
-      "poster": "https://image.tmdb.org/t/p/w500/j1c6dTycYBMZs2T1wKA6bknLLa6.jpg",
-      "description": "Examines the life and career of singer Whitney Houston. Features never-before-seen archival footage, exclusive recordings, rare performances and interviews with the people who knew her best.",
-      "releaseInfo": "2018",
-      "imdbRating": "7.3"
-    },
-    {
-      "id": "tt32430683",
-      "type": "movie",
-      "name": "Messi Mania",
-      "poster": "https://image.tmdb.org/t/p/w500/6l2Z8ZVobW0Q9T3nabXNxgdiT37.jpg",
-      "description": "Go inside Leo Messi's transformative move to Inter Miami CF and the ripple effect it sent through the world of soccer. Witness the media craze that followed and how the 'Greatest of All Time', with all the hype, all the viewers, all the pressure - met the moment.",
-      "releaseInfo": "2023",
-      "imdbRating": "8.3"
-    },
-    {
-      "id": "tt28254460",
-      "type": "movie",
-      "name": "Sly",
-      "poster": "https://image.tmdb.org/t/p/w500/1utWajLPvv1R9ZwkD98s2ZEngS.jpg",
-      "description": "Đam mê điện ảnh của ông bắt đầu như một lối thoát khỏi tuổi thơ chông gai. Từ kẻ lép vế hóa huyền thoại Hollywood, Sylvester Stallone kể chuyện của mình trong bộ phim tài liệu này.",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0"
-    },
-    {
-      "id": "tt0105644",
-      "type": "movie",
-      "name": "Tropical Rainforest",
-      "poster": "https://image.tmdb.org/t/p/w500/mq1NJ6Ry3nQJVB6P7KaMktdSepG.jpg",
-      "description": "The story of the evolution of tropical rain forests, their recent and rapid destruction, and the intense efforts of scientists to understand them even as they disappear. This film gives viewers a better appreciation of the importance of tropical rain forests on a global scale.",
-      "releaseInfo": "1992",
-      "imdbRating": "5.9"
     },
     {
       "id": "tt54013341",
@@ -765,38 +815,13 @@
       "releaseInfo": "2026"
     },
     {
-      "id": "tt0361596",
+      "id": "tt7949222",
       "type": "movie",
-      "name": "Fahrenheit 9/11",
-      "poster": "https://image.tmdb.org/t/p/w500/9Fha6OFqFBL9bPRLJPhJFmAwib6.jpg",
-      "description": "Michael Moore's view on how the Bush administration allegedly used the tragic events on 9/11 to push forward its agenda for unjust wars in Afghanistan and Iraq.",
-      "releaseInfo": "2004",
-      "imdbRating": "7.5"
-    },
-    {
-      "id": "tt1448626",
-      "type": "movie",
-      "name": "Zamboanga",
-      "poster": "https://live.metahub.space/poster/small/tt1448626/img",
-      "description": "Released on March 30th, 1919. Produced by Burton Holmes.",
-      "releaseInfo": "1919"
-    },
-    {
-      "id": "tt0039767",
-      "type": "movie",
-      "name": "Il richiamo dell'Alpe splendente",
-      "poster": "https://image.tmdb.org/t/p/w500/oXD5JeSCNHG3NZM8Q3hWW9UqCjC.jpg",
-      "description": "To honor the memory of the famous guide Luigi Comici, two climbers climb a sixth grade wall of one of the Tre Cime di Lavaredo. The adventure of the two climbers, forced to stay overnight on the rocks, sometimes takes on dramatic aspects. During the break, one of the two mountaineers tells the other an episode of the First World War, which took place in those mountains. Two Italian Alpines, attacked by two Alpenjäger armed with hand grenades, repulsed them with stones. The film, originally titled 'Il richiamo dell'Alpe splendente' was distributed in 1949 by the Metro Goldwyn Mayer under the title of 'Cavalieri della montagna'.",
-      "releaseInfo": "1946"
-    },
-    {
-      "id": "tt33038092",
-      "type": "movie",
-      "name": "Cuộc sống bí mật của đười ươi",
-      "poster": "https://image.tmdb.org/t/p/w500/eGgIaLPJZkLk7jKjONL2FQ11Tu.jpg",
-      "description": "Theo chân một gia đình đười ươi nhiều thế hệ qua những thăng trầm trên ngọn cây trong bộ phim tài liệu sống động này do David Attenborough dẫn chuyện.",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3"
+      "name": "Biosludged",
+      "poster": "https://image.tmdb.org/t/p/w500/cqLqvoRk7bDhcUiTzDnp4SZNmWg.jpg",
+      "description": "Biosludged reveals how the EPA is committing science fraud to allow the ongoing poisoning of our world with toxic sewage sludge that's being spread on food crops. Features former top government scientist and EPA whistleblower Dr. David Lewis.",
+      "releaseInfo": "2018",
+      "imdbRating": "6.9"
     },
     {
       "id": "tt1477715",
@@ -808,61 +833,39 @@
       "imdbRating": "7.2"
     },
     {
-      "id": "tt43682722",
+      "id": "tt13393128",
       "type": "movie",
-      "name": "Tu chính án thứ 14",
-      "poster": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
-      "description": "Từ Ava DuVernay, ứng viên giải Oscar, bộ phim tài liệu đầy tính thời sự này khám phá những nguyên tắc của Tu chính án thứ 14 và đặt ra câu hỏi: Ai được quyền thuộc về?",
+      "name": "The Princess",
+      "poster": "https://image.tmdb.org/t/p/w500/kNU8gzCuoYuZr1hl36xAlCAxFwF.jpg",
+      "description": "Decades after her untimely death, Princess Diana continues to evoke mystery, glamour, and the quintessential modern fairy tale gone wrong. As a symbol of both the widening fissures weakening the British monarchy and the destructive machinery of the press, the Princess of Wales navigated an unparalleled rise to fame and the corrosive challenges that came alongside it. Crafted entirely from immersive archival footage and free from the distraction of retrospective voices, this hypnotic and audaciously revealing documentary takes a distinctive formal approach, allowing the story of the People’s Princess to unfold before us like never before.",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3"
+    },
+    {
+      "id": "tt2085910",
+      "type": "movie",
+      "name": "Room 237",
+      "poster": "https://image.tmdb.org/t/p/w500/wPXxJSz36VjAkxa4MZ0C28uOdwA.jpg",
+      "description": "A subjective documentary that explores various theories about hidden meanings in Stanley Kubrick's classic film The Shining. Five very different points of view are illuminated through voice over, film clips, animation and dramatic reenactments.",
+      "releaseInfo": "2012",
+      "imdbRating": "6.2"
+    },
+    {
+      "id": "tt35291758",
+      "type": "movie",
+      "name": "Melania",
+      "poster": "https://image.tmdb.org/t/p/w500/ba6Silct0Y4pyvrSv0Tj0Urmx9f.jpg",
+      "description": "Offering unprecedented access to the 20 days leading up to the 2025 Presidential Inauguration — through the eyes of the First Lady-elect herself — step inside Melania Trump's world as she orchestrates inauguration plans, navigates the complexities of the White House transition, and reenters public life with her family. With exclusive footage capturing critical meetings, private conversations, and never-before-seen environments, Mrs. Trump returns to one of the world's most powerful roles.",
       "releaseInfo": "2026"
     },
     {
-      "id": "tt0983870",
+      "id": "tt28254460",
       "type": "movie",
-      "name": "In Shanghai and Macao",
-      "poster": "https://live.metahub.space/poster/small/tt0983870/img",
-      "description": "Released in August of 1921. Produced by Burton Holmes.",
-      "releaseInfo": "1921"
-    },
-    {
-      "id": "tt13829268",
-      "type": "movie",
-      "name": "Eternity Interrupted",
-      "poster": "https://image.tmdb.org/t/p/w500/yUZ6Dx4UAwLybeqcVCJeDxpr8Uu.jpg",
-      "description": "The personal collaboration between Kiran Acharya and Clint Mansell is an early combination of documentary film and augmented reality.",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tt0322802",
-      "type": "movie",
-      "name": "Jackass",
-      "poster": "https://image.tmdb.org/t/p/w500/9Rb659hvGfmef1xm0mMvDHEBqmf.jpg",
-      "description": "Johnny Knoxville and his band of maniacs perform a variety of stunts and gross-out gags on the big screen for the first time. They wander around Japan in panda outfits, wreak havoc on a once civilized golf course, they even do stunts involving LIVE alligators, and so on.",
-      "releaseInfo": "2002",
-      "imdbRating": "6.6"
-    },
-    {
-      "id": "tt11989890",
-      "type": "movie",
-      "name": "David Attenborough: Một Cuộc Đời Trên Trái Đất",
-      "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
-      "description": "Phát thanh viên kể lại cuộc đời mình và cả lịch sử tiến hóa của sự sống trên Trái Đất. Qua đó, ông xót xa trước thiệt hại về thiên nhiên và phác họa viễn cảnh tương lai.",
-      "releaseInfo": "2020",
-      "imdbRating": "8.9"
-    },
-    {
-      "id": "tt31523183",
-      "type": "movie",
-      "name": "Adapted",
-      "poster": "https://image.tmdb.org/t/p/w500/28CMt6Jn0gJkHzWWGY1VwGIIskr.jpg",
-      "description": "Driven by an unbreakable will power, three athletes with spinal cord injuries attempt three daring adventures in search of something they lost. Along the way they discover resilience, and a renewed bond with nature."
-    },
-    {
-      "id": "tt48434154",
-      "type": "movie",
-      "name": "Jim Bakker: Truyền giáo giờ vàng",
-      "poster": "https://image.tmdb.org/t/p/w500/pnMVyfJevpBCpElzKglYb8pD3hf.jpg",
-      "description": "Người trong cuộc kể lại cách ba nhà truyền giáo qua truyền hình quyền lực nhất thập niên 80 bán sự cứu rỗi qua tivi đến khi lòng tham, dục vọng và cái tôi khiến họ đánh mất vị thế.",
-      "releaseInfo": "2026"
+      "name": "Sly",
+      "poster": "https://image.tmdb.org/t/p/w500/1utWajLPvv1R9ZwkD98s2ZEngS.jpg",
+      "description": "Đam mê điện ảnh của ông bắt đầu như một lối thoát khỏi tuổi thơ chông gai. Từ kẻ lép vế hóa huyền thoại Hollywood, Sylvester Stallone kể chuyện của mình trong bộ phim tài liệu này.",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0"
     }
   ]
 }
